@@ -243,16 +243,26 @@ L = {
     'title': 'Gite da Sorrento in barca: Capri, Positano e Amalfi (2027)',
     'desc': 'Gite in barca da Sorrento a confronto: giornate a Capri, crociere in Costiera fino a Positano e Amalfi, barche private, prezzi e consigli.',
     'h1': 'Gite in barca da Sorrento', 'lead': 'Sorrento ha più partenze di tutti e la traversata più breve verso Capri.',
-    'answer': 'Da Sorrento una gita condivisa a Capri ti dà più tempo sull\'isola a parità di prezzo. Se vuoi vedere la Costiera Amalfitana, scegli la giornata in barca a Positano e Amalfi invece della strada costiera.',
+    'answer': 'Da Sorrento le gite in barca sono di due tipi: Capri (7–8 ore, circa 80–150 € a persona, traversata di 30–50 minuti) oppure la Costiera Amalfitana con soste a Positano e Amalfi (7–8 ore, circa 90–160 €). Con un solo giorno quasi tutti scelgono Capri; la barca privata conviene da sei persone in su.',
     'body': '''<h2>Da dove partono le barche</h2>
 <p>La maggior parte delle gite parte da Marina Piccola, sotto il centro, raggiungibile a piedi con le scale o con l'ascensore dalla Villa Comunale. Alcune includono il ritiro negli hotel della penisola sorrentina.</p>
 <h2>Due giornate molto diverse</h2>
 <p><b>Capri</b> è a meno di un'ora, quindi una <a href="{tour:capri-sorrento}">gita a Capri da Sorrento</a> passa più tempo intorno all'isola. <b>La Costiera Amalfitana</b> è dall'altra parte della penisola: una <a href="{tour:coast-sorrento}">giornata in barca a Positano e Amalfi</a> doppia Punta Campanella ed evita la lenta strada costiera.</p>
+<h2>Prezzi e durata delle gite in barca da Sorrento</h2>
+<table><tr><th>Gita</th><th>Durata</th><th>Prezzo indicativo</th></tr>
+<tr><td><a href="{tour:capri-sorrento}">Capri in barca da Sorrento</a> (condivisa)</td><td>7–8 ore</td><td>80–150 € a persona</td></tr>
+<tr><td><a href="{tour:coast-sorrento}">Costiera Amalfitana: Positano e Amalfi</a> (condivisa)</td><td>7–8 ore</td><td>90–160 € a persona</td></tr>
+<tr><td><a href="{tour:private-capri}">Barca privata a Capri</a></td><td>6–8 ore</td><td>900–2.200 € a barca</td></tr>
+<tr><td><a href="{tour:private-coast}">Barca privata in Costiera</a></td><td>3–8 ore</td><td>450–1.500 € a barca</td></tr></table>
+<p>Prezzi indicativi della stagione: cambiano con data, barca e numero di persone. Controlla sempre il prezzo aggiornato per il tuo giorno.</p>
+<h2>Cosa si vede in barca da Sorrento</h2>
+<p>Quasi tutte le gite passano da Punta Campanella, la punta della penisola davanti a Capri, dentro l'area marina protetta. Verso Capri si fa il giro dell'isola: Faraglioni, grotta verde e grotta bianca, faro di Punta Carena e Grotta Azzurra quando è aperta. Verso la Costiera si passa dalla baia di Ieranto e da Nerano, poi gli isolotti di Li Galli prima di arrivare a Positano.</p>
 <h2>Quale prima?</h2>
 <p>Con un solo giorno, la maggior parte sceglie Capri. Con due, fai entrambe, Capri per prima nel caso serva un giorno di riserva per il meteo.</p>
 <h2>Consigli</h2>
 <p>A Sorrento ci sono molti operatori: confronta bene dimensione del gruppo e servizi inclusi. Verifica che nel percorso ci siano l'area marina di Punta Campanella e la baia di Ieranto: sono tra i punti più belli per fare il bagno.</p>''',
-    'faq': [('Quanto ci vuole da Sorrento a Capri in barca?', 'Circa 30–50 minuti a seconda della barca.'),
+    'faq': [('Quanto costa una gita in barca da Sorrento?', 'Le gite condivise di un giorno costano circa 80–150 € a persona per Capri e 90–160 € per la Costiera Amalfitana. Una barca privata parte da circa 450 € per qualche ora in costiera.'),
+            ('Quanto ci vuole da Sorrento a Capri in barca?', 'Circa 30–50 minuti a seconda della barca.'),
             ('Meglio vedere la Costiera in barca o in bus da Sorrento?', 'In barca se puoi: eviti il traffico e vedi Positano dal mare, come nelle foto classiche.'),
             ('Le gite da Sorrento includono il ritiro in hotel?', 'Alcune sì. Controlla i dettagli dell\'annuncio prima di prenotare.')]},
  'capri-blue-grotto': {
