@@ -69,7 +69,7 @@ L = {
     ],
 },
 'best': {
-    'title': 'Best Amalfi Coast Boat Tours 2027, Ranked by Real Criteria',
+    'title': 'Best Amalfi Coast Boat Tours 2027: Capri, Private & Luxury, Ranked',
     'desc': 'Our ranking of Amalfi Coast and Capri boat tours, scored on scenery, value, time, comfort and family-friendliness. Transparent method, no fake reviews.',
     'h1': 'The best Amalfi Coast and Capri boat tours, ranked',
     'lead': 'We scored the eight types of boat tour you can book on the Amalfi Coast on five criteria. Here is the ranking, who each tour suits and what to watch out for.',
@@ -85,6 +85,7 @@ L = {
         ('Are these rankings based on reviews?', 'No. They are editorial scores built on five published criteria. Customer ratings appear separately in the GetYourGuide listings, which come from verified bookings.'),
         ('Is Capri or the Amalfi Coast better by boat?', 'Capri has the more famous sights (Faraglioni, Blue Grotto) and lets you go ashore. The coast route is calmer, shorter and better for swimming in quiet coves. With one day, most people choose Capri.'),
         ('Which tour is best for a honeymoon?', 'A private boat, either a full day to Capri or a half day along the coast ending at sunset off Positano.'),
+        ('What is the most luxurious boat tour on the Amalfi Coast?', 'A private motor yacht with crew for the day to Capri, from about €2,000 per boat. A private wooden gozzo with lunch at a beach club is the classic, more affordable alternative.'),
     ],
 },
 'guides_index': {'title': 'Amalfi Coast Boat Tour Guides: Plan Your Day at Sea',
@@ -273,6 +274,13 @@ L = {
 <p><b>Capri</b> is under an hour away, so a <a href="{tour:capri-sorrento}">Sorrento Capri tour</a> spends more time around the island. <b>The Amalfi Coast</b> is on the other side of the peninsula: a <a href="{tour:coast-sorrento}">boat day to Positano and Amalfi</a> rounds Punta Campanella and avoids the slow coast road.</p>
 <h2>Which first?</h2>
 <p>If you only have one day, most people choose Capri. With two, do both, Capri first in case you need a spare day for weather.</p>
+<h2>Sorrento boat trips: prices and duration</h2>
+<table><tr><th>Trip</th><th>Duration</th><th>Typical price</th></tr>
+<tr><td><a href="{tour:capri-sorrento}">Capri boat tour from Sorrento</a> (shared)</td><td>7–8 h</td><td>€80–150 per person</td></tr>
+<tr><td><a href="{tour:coast-sorrento}">Amalfi Coast: Positano and Amalfi</a> (shared)</td><td>7–8 h</td><td>€90–160 per person</td></tr>
+<tr><td><a href="{tour:private-capri}">Private boat to Capri</a></td><td>6–8 h</td><td>€900–2,200 per boat</td></tr>
+<tr><td><a href="{tour:private-coast}">Private coast cruise</a></td><td>3–8 h</td><td>€450–1,500 per boat</td></tr></table>
+<p>Indicative ranges for the season; check the live price for your date.</p>
 <h2>Tips</h2>
 <p>Sorrento has many operators, so compare group size and inclusions carefully. Check whether the Punta Campanella marine reserve and the Bay of Ieranto are on the route: they are some of the most beautiful swim spots in the area.</p>''',
     'faq': [('How long does it take to get from Sorrento to Capri by boat?', 'About 30 to 50 minutes depending on the boat.'),
@@ -460,7 +468,9 @@ L['best'].update({
 <ul><li>First time here, normal budget: a shared Capri trip from wherever you are staying.</li>
 <li>Kids, a group of six or more, or a special occasion: a private boat. Capri if you have the whole day, the coast if you do not.</li>
 <li>Only one free evening: the sunset trip out of Positano.</li>
-<li>Already on Capri for the day: the round-the-island boat from Marina Grande, then lunch.</li></ul>''',
+<li>Already on Capri for the day: the round-the-island boat from Marina Grande, then lunch.</li></ul>
+<h2>Luxury boat tours on the Amalfi Coast</h2>
+<p>"Luxury" here usually means a private boat with a skipper, not a bigger shared one. The top end is a motor yacht with a cabin, toilet and crew, from about €2,000 a day; a classic wooden gozzo with a sun canopy and lunch at a beach club in Capri or Nerano gives a similar feel for less. Ask what is included: fuel, drinks, towels and snorkel gear are standard on good private boats, lunch and the Blue Grotto entry are usually extra. Start with our <a href="{tour:private-capri}">private boat to Capri</a> or the <a href="{tour:private-coast}">private coast cruise</a>, ending at sunset off Positano.</p>''',
 })
 L['guides']['private-vs-group']['lead'] = 'Most people decide this first, and it changes everything else about the day.'
 L['guides']['with-kids']['lead'] = 'Children usually love the boat and hate the waiting. Pick a format with short legs, shade and somewhere to swim.'
