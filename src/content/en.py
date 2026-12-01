@@ -19,13 +19,13 @@ L = {
     'nav_guides': 'Guides', 'nav_contact': 'Contact', 'nav_about': 'How we rate', 'nav_privacy': 'Privacy & cookies',
     'site': 'Site', 'language': 'Language', 'cookie_settings': 'Cookie settings', 'updated': 'Updated',
     'footer_about': 'An independent comparison guide to boat tours on the Amalfi Coast and to Capri. We explain the options, score them openly and link to booking partners.',
-    'disclosure': 'Some links are affiliate links (GetYourGuide, Viator): if you book, we may earn a commission at no extra cost to you. It never changes our scores.',
+    'disclosure': 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you. It never changes our scores.',
     'how_we_rate': 'How we rate', 'wa_short': 'Ask us', 'wa_msg': 'Hi! I would like help choosing a boat tour on the Amalfi Coast',
-    'consent_text': 'We use cookies for visit statistics (Google Analytics) and to show live tours from GetYourGuide. Accept to allow them, or keep browsing without.',
+    'consent_text': 'We use cookies for visit statistics (Google Analytics) and to show live tours from our booking partners. Accept to allow them, or keep browsing without.',
     'consent_yes': 'Accept', 'consent_no': 'No thanks',
-    'widget_consent': 'Live tours, prices and verified customer ratings from GetYourGuide load here once you accept their cookies.',
-    'widget_show': 'Show live tours', 'open_gyg': 'Open on GetYourGuide',
-    'check_gyg': 'See prices on GetYourGuide', 'check_viator': 'Compare on Viator', 'ask_wa': 'Ask on WhatsApp',
+    'widget_consent': 'Live tours, prices and verified customer ratings load here once you accept their cookies.',
+    'widget_show': 'Show live tours', 'open_gyg': 'See tours and prices',
+    'check_gyg': 'See prices', 'check_viator': 'Compare prices', 'ask_wa': 'Ask on WhatsApp',
     'per_person': 'per person', 'per_boat': 'per boat', 'hours': 'h', 'private': 'Private', 'shared': 'Shared',
     'our_score': 'Our editorial score out of 10', 'from': 'From', 'duration': 'Duration', 'typical_price': 'Typical price',
     'details': 'Route & details', 'details_map': 'Route map & details', 'faq': 'Frequently asked questions',
@@ -40,7 +40,7 @@ L = {
     'map_label': 'Map of the boat route', 'map_note': 'Indicative route. The skipper adapts it to sea conditions and timing.',
     'route': 'Typical route', 'key_facts': 'Key facts', 'our_rating': 'Our rating', 'related_guides': 'Related guides',
     'live_options': 'Live options and real customer ratings',
-    'live_options_p': 'These are bookable tours shown by GetYourGuide, with their verified customer ratings and current prices.',
+    'live_options_p': 'These are bookable tours, with verified customer ratings and current prices.',
     'similar': 'Similar tours to compare', 'byline': 'By the Amalfi Coast Boat Guide team',
     'short_answer': 'Short answer:', 'tours_for_this': 'Tours that fit', 'more_guides': 'More planning guides',
     'criteria_h': 'Our five criteria', 'nf_h1': 'Page not found', 'nf_p': 'This page sailed away. Try the comparison or the ranking.',
@@ -53,14 +53,14 @@ L = {
     'compare_h2': 'Compare boat tours on the Amalfi Coast and Capri',
     'compare_intro': 'Filter by where you are staying, the kind of boat and what you want to see. Scores are ours and explained on <a href="{about}">how we rate</a>.',
     'live_h2': 'Bookable tours right now',
-    'live_intro': 'Live listings from GetYourGuide, with prices for your dates and their verified customer ratings.',
+    'live_intro': 'Live listings with prices for your dates and verified customer ratings.',
     'live_q': 'Amalfi Coast boat tour',
     'guides_h2': 'Plan your boat day',
     'body': '''<h2>How boat tours on the Amalfi Coast work</h2>
 <p>Almost every boat day here is a variation on two routes. The first heads west to <b>Capri</b>: you cross past the Li Galli islands and Punta Campanella, circle the island (Faraglioni rocks, the green and white grottoes, the lighthouse at Punta Carena, the <b>Blue Grotto</b> when it is open) and get a few hours ashore. The second stays on <b>the coast itself</b>: Positano, Praiano, the Furore fjord, the Emerald Grotto, Amalfi and Atrani, with swim stops in coves you cannot reach by road.</p>
 <p>The real choices are three. <b>Shared or private</b>: a shared seat costs far less per person, a private boat lets you set the pace and is often cheaper per head for groups of six or more. <b>Where you start</b>: Sorrento is closest to Capri, Positano is the classic middle ground, Amalfi adds about an hour of sailing each way. <b>How long</b>: a two hour sunset trip, a half day along the coast or a full day to Capri.</p>
 <h2>Why this guide exists</h2>
-<p>Search results for these tours are full of near-identical listings. We group them into the eight tour types that really exist, explain what each one includes, score them on five published criteria and show the route on a map. We do not write fake reviews: customer ratings you see come straight from GetYourGuide.</p>''',
+<p>Search results for these tours are full of near-identical listings. We group them into the eight tour types that really exist, explain what each one includes, score them on five published criteria and show the route on a map. We do not write fake reviews: customer ratings you see come straight from verified bookings.</p>''',
     'faq': [
         ('What is the best boat tour on the Amalfi Coast?', 'For most first-time visitors, a small-group Capri boat tour from Positano gives the best mix of sights, swim stops and price. Families and groups of six or more usually do better with a private boat. See our <a href="{best}">full ranking</a>.'),
         ('How much does a boat tour on the Amalfi Coast cost?', 'Shared full-day tours to Capri typically cost €80–180 per person depending on the starting town and season. Private boats start around €450 for a few hours on the coast and reach €900–2,200 per boat for a full day to Capri. Details in our <a href="{guide:prices}">price guide</a>.'),
@@ -74,7 +74,7 @@ L = {
     'h1': 'The best Amalfi Coast and Capri boat tours, ranked',
     'lead': 'We scored the eight types of boat tour you can book on the Amalfi Coast on five criteria. Here is the ranking, who each tour suits and what to watch out for.',
     'method_short': 'Scores out of 10 are editorial judgements based on routes, inclusions, typical group sizes and prices across listings, weighted as explained on our method page. They are not customer reviews.',
-    'live_h2': 'Verified customer ratings', 'live_p': 'Want to see what travellers say? These live GetYourGuide listings show their verified ratings and prices for your dates.',
+    'live_h2': 'Verified customer ratings', 'live_p': 'Want to see what travellers say? These live listings show verified ratings and prices for your dates.',
     'live_q': 'Capri boat tour',
     'body': '''<h2>How to choose in one minute</h2>
 <ul><li><b>First visit, normal budget:</b> shared Capri tour from your base town.</li>
@@ -82,7 +82,7 @@ L = {
 <li><b>Only one evening free:</b> the Positano sunset cruise.</li>
 <li><b>Already on Capri:</b> the island boat tour from Marina Grande, then lunch ashore.</li></ul>''',
     'faq': [
-        ('Are these rankings based on reviews?', 'No. They are editorial scores built on five published criteria. Customer ratings appear separately in the GetYourGuide listings, which come from verified bookings.'),
+        ('Are these rankings based on reviews?', 'No. They are editorial scores built on five published criteria. Customer ratings appear separately in the live listings, which come from verified bookings.'),
         ('Is Capri or the Amalfi Coast better by boat?', 'Capri has the more famous sights (Faraglioni, Blue Grotto) and lets you go ashore. The coast route is calmer, shorter and better for swimming in quiet coves. With one day, most people choose Capri.'),
         ('Which tour is best for a honeymoon?', 'A private boat, either a full day to Capri or a half day along the coast ending at sunset off Positano.'),
         ('What is the most luxurious boat tour on the Amalfi Coast?', 'A private motor yacht with crew for the day to Capri, from about €2,000 per boat. A private wooden gozzo with lunch at a beach club is the classic, more affordable alternative.'),
@@ -422,7 +422,7 @@ L = {
 <h2>What we score</h2>
 <p>We do not score individual listings that change every week. We score the <b>eight types of boat tour</b> that actually exist on the Amalfi Coast and Capri, based on their routes, typical inclusions, group sizes and price ranges across many listings. Each type gets a score out of 10 on five criteria, combined with fixed weights.</p>
 <h2>No fake reviews</h2>
-<p>We never write or invent customer reviews. Where you see customer ratings, they come directly from GetYourGuide's live listings of verified bookings.</p>
+<p>We never write or invent customer reviews. Where you see customer ratings, they come directly from our booking partners' live listings of verified bookings.</p>
 <h2>How we earn money</h2>
 <p>Some links are affiliate links with GetYourGuide and Viator. If you book through them we may earn a commission, at no extra cost to you. Commissions never change our scores or rankings. Photos come from Unsplash or from our partners' widgets.</p>
 <h2>Corrections</h2>
@@ -460,7 +460,7 @@ L['home'].update({
 <p>The second stays on <b>the coast</b>. Positano from the water, Praiano, the fjord at Furore with its bridge, the Emerald Grotto, Amalfi and tiny Atrani next door. Shorter, calmer, more swimming.</p>
 <p>After that it comes down to who is on board and how long you have. Two people on a budget are fine on a shared boat. A family of five, or anyone celebrating something, should at least get a price for a private gozzo. It is often closer than people expect.</p>
 <h2>About the scores</h2>
-<p>We score tour types, not individual listings, using the criteria on our <a href="{about}">method page</a>. We do not write reviews. The customer ratings you see in the GetYourGuide boxes come from their verified bookings.</p>''',
+<p>We score tour types, not individual listings, using the criteria on our <a href="{about}">method page</a>. We do not write reviews. The customer ratings you see in the live listings come from verified bookings.</p>''',
 })
 L['best'].update({
     'lead': 'Eight kinds of boat day, ranked. Scores are ours, the reasons are written out under each one.',
@@ -479,7 +479,7 @@ L['about']['body'] = '''<p>amalficoastboatguide.com is a small independent site.
 <h2>What we score</h2>
 <p>Listings change every week, so we do not score them one by one. We score the eight kinds of trip that actually exist on the Amalfi Coast and around Capri, looking at the route, what is usually included, typical group size and the prices we see across many listings. Each kind gets a mark out of 10 on five criteria, and a fixed weighting turns those into one score.</p>
 <h2>Reviews</h2>
-<p>We do not write or invent customer reviews. Customer ratings on this site come only from GetYourGuide's live listings, which are tied to real bookings.</p>
+<p>We do not write or invent customer reviews. Customer ratings on this site come only from our booking partners' live listings, which are tied to real bookings.</p>
 <h2>Money</h2>
 <p>Some links are affiliate links to GetYourGuide and Viator. If you book through them we may earn a commission and you pay the same price. That does not change our scores. Photos come from Unsplash or from our partners' widgets.</p>
 <h2>Something wrong?</h2>

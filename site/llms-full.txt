@@ -191,7 +191,7 @@ After that it comes down to who is on board and how long you have. Two people on
 
 About the scores
 
-We score tour types, not individual listings, using the criteria on our method page. We do not write reviews. The customer ratings you see in the GetYourGuide boxes come from their verified bookings.
+We score tour types, not individual listings, using the criteria on our method page. We do not write reviews. The customer ratings you see in the live listings come from verified bookings.
 
 Frequently asked questions
 What is the best boat tour on the Amalfi Coast?
@@ -439,7 +439,7 @@ Luxury boat tours on the Amalfi Coast
 
 Frequently asked questions
 Are these rankings based on reviews?
-No. They are editorial scores built on five published criteria. Customer ratings appear separately in the GetYourGuide listings, which come from verified bookings.
+No. They are editorial scores built on five published criteria. Customer ratings appear separately in the live listings, which come from verified bookings.
 Is Capri or the Amalfi Coast better by boat?
 Capri has the more famous sights (Faraglioni, Blue Grotto) and lets you go ashore. The coast route is calmer, shorter and better for swimming in quiet coves. With one day, most people choose Capri.
 Which tour is best for a honeymoon?
@@ -468,7 +468,7 @@ Listings change every week, so we do not score them one by one. We score the eig
 
 Reviews
 
-We do not write or invent customer reviews. Customer ratings on this site come only from GetYourGuide's live listings, which are tied to real bookings.
+We do not write or invent customer reviews. Customer ratings on this site come only from our booking partners' live listings, which are tied to real bookings.
 
 Money
 

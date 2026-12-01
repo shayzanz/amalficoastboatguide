@@ -18,13 +18,13 @@ L = {
     'nav_guides': 'Guías', 'nav_contact': 'Contacto', 'nav_about': 'Cómo valoramos', 'nav_privacy': 'Privacidad y cookies',
     'site': 'Sitio', 'language': 'Idioma', 'cookie_settings': 'Ajustes de cookies', 'updated': 'Actualizado',
     'footer_about': 'Una guía comparativa independiente de las excursiones en barco por la Costa Amalfitana y a Capri. Explicamos las opciones, las puntuamos con transparencia y enlazamos con socios de reserva fiables.',
-    'disclosure': 'Algunos enlaces son de afiliado (GetYourGuide, Viator): si reservas, podemos recibir una comisión sin coste extra para ti. Nunca cambia nuestras puntuaciones.',
+    'disclosure': 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin coste extra para ti. Nunca cambia nuestras puntuaciones.',
     'how_we_rate': 'Cómo valoramos', 'wa_short': 'Escríbenos', 'wa_msg': '¡Hola! Me gustaría ayuda para elegir una excursión en barco por la Costa Amalfitana',
-    'consent_text': 'Usamos cookies para estadísticas de visitas (Google Analytics) y para mostrar excursiones en directo de GetYourGuide. Acepta para activarlas o sigue navegando sin ellas.',
+    'consent_text': 'Usamos cookies para estadísticas de visitas (Google Analytics) y para mostrar excursiones en directo de nuestros socios de reservas. Acepta para activarlas o sigue navegando sin ellas.',
     'consent_yes': 'Aceptar', 'consent_no': 'No, gracias',
-    'widget_consent': 'Aquí aparecen excursiones, precios y valoraciones verificadas de clientes de GetYourGuide cuando aceptas sus cookies.',
-    'widget_show': 'Mostrar excursiones', 'open_gyg': 'Abrir en GetYourGuide',
-    'check_gyg': 'Ver precios en GetYourGuide', 'check_viator': 'Comparar en Viator', 'ask_wa': 'Preguntar por WhatsApp',
+    'widget_consent': 'Aquí aparecen excursiones, precios y valoraciones verificadas de clientes cuando aceptas sus cookies.',
+    'widget_show': 'Mostrar excursiones', 'open_gyg': 'Ver excursiones y precios',
+    'check_gyg': 'Ver precios', 'check_viator': 'Comparar precios', 'ask_wa': 'Preguntar por WhatsApp',
     'per_person': 'por persona', 'per_boat': 'por barco', 'hours': 'h', 'private': 'Privada', 'shared': 'Compartida',
     'our_score': 'Nuestra puntuación editorial sobre 10', 'from': 'Salida', 'duration': 'Duración', 'typical_price': 'Precio habitual',
     'details': 'Ruta y detalles', 'details_map': 'Mapa y detalles', 'faq': 'Preguntas frecuentes',
@@ -39,7 +39,7 @@ L = {
     'map_label': 'Mapa de la ruta en barco', 'map_note': 'Ruta orientativa. El patrón la adapta al estado del mar y a los horarios.',
     'route': 'Ruta habitual', 'key_facts': 'Datos clave', 'our_rating': 'Nuestra valoración', 'related_guides': 'Guías relacionadas',
     'live_options': 'Opciones en directo y valoraciones reales de clientes',
-    'live_options_p': 'Excursiones reservables que muestra GetYourGuide, con valoraciones verificadas de clientes y precios actuales.',
+    'live_options_p': 'Excursiones reservables, con valoraciones verificadas de clientes y precios actuales.',
     'similar': 'Excursiones similares para comparar', 'byline': 'Por el equipo de Amalfi Coast Boat Guide',
     'short_answer': 'En resumen:', 'tours_for_this': 'Excursiones que encajan', 'more_guides': 'Más guías para planificar',
     'criteria_h': 'Nuestros cinco criterios', 'nf_h1': 'Página no encontrada', 'nf_p': 'Esta página se ha hecho a la mar. Prueba el comparador o el ranking.',
@@ -52,14 +52,14 @@ L = {
     'compare_h2': 'Compara excursiones en barco por la Costa Amalfitana y Capri',
     'compare_intro': 'Filtra por lugar de salida, tipo de barco y lo que quieres ver. Las puntuaciones son nuestras y se explican en <a href="{about}">cómo valoramos</a>.',
     'live_h2': 'Excursiones reservables ahora',
-    'live_intro': 'Anuncios en directo de GetYourGuide, con precios para tus fechas y valoraciones verificadas de clientes.',
+    'live_intro': 'Anuncios en directo con precios para tus fechas y valoraciones verificadas de clientes.',
     'live_q': 'excursión en barco Costa Amalfitana',
     'guides_h2': 'Planifica tu día en barco',
     'body': '''<h2>Cómo funcionan las excursiones en barco por la Costa Amalfitana</h2>
 <p>Casi todos los días en barco son una variante de dos rutas. La primera va hacia el oeste hasta <b>Capri</b>: se pasa junto a las islas Li Galli y Punta Campanella, se rodea la isla (los Farallones, las grutas Verde y Blanca, el faro de Punta Carena, la <b>Gruta Azul</b> cuando está abierta) y se baja a tierra unas horas. La segunda se queda en <b>la propia costa</b>: Positano, Praiano, el fiordo de Furore, la Gruta Esmeralda, Amalfi y Atrani, con paradas para bañarse en calas a las que no se llega por carretera.</p>
 <p>Las decisiones reales son tres. <b>Compartida o privada</b>: una plaza compartida cuesta mucho menos por persona; un barco privado te deja marcar el ritmo y, para grupos de seis o más, a menudo sale casi igual por cabeza. <b>Desde dónde sales</b>: Sorrento es la más cercana a Capri, Positano es el punto intermedio clásico y desde Amalfi se suma una hora de navegación por trayecto. <b>Cuánto tiempo</b>: dos horas al atardecer, media jornada por la costa o un día completo en Capri.</p>
 <h2>Por qué existe esta guía</h2>
-<p>Los resultados de búsqueda están llenos de anuncios casi idénticos. Los agrupamos en los ocho tipos de excursión que existen de verdad, explicamos qué incluye cada uno, los puntuamos con cinco criterios públicos y mostramos la ruta en un mapa. No escribimos reseñas falsas: las valoraciones de clientes que ves vienen directamente de GetYourGuide.</p>''',
+<p>Los resultados de búsqueda están llenos de anuncios casi idénticos. Los agrupamos en los ocho tipos de excursión que existen de verdad, explicamos qué incluye cada uno, los puntuamos con cinco criterios públicos y mostramos la ruta en un mapa. No escribimos reseñas falsas: las valoraciones de clientes que ves vienen directamente de reservas verificadas.</p>''',
     'faq': [
         ('¿Cuál es la mejor excursión en barco por la Costa Amalfitana?', 'Para quien va por primera vez, una excursión a Capri en grupo reducido desde Positano ofrece el mejor equilibrio entre lugares, baños y precio. Familias y grupos de seis o más suelen estar mejor en un barco privado. Consulta el <a href="{best}">ranking completo</a>.'),
         ('¿Cuánto cuesta una excursión en barco por la Costa Amalfitana?', 'Las excursiones compartidas de día completo a Capri suelen costar 80–180 € por persona según el puerto de salida y la temporada. Los barcos privados empiezan en unos 450 € por unas horas en la costa y llegan a 900–2.200 € por barco para un día en Capri. Más detalles en la <a href="{guide:prices}">guía de precios</a>.'),
@@ -73,7 +73,7 @@ L = {
     'h1': 'Las mejores excursiones en barco por la Costa Amalfitana y Capri',
     'lead': 'Hemos puntuado los ocho tipos de excursión en barco que se pueden reservar en la Costa Amalfitana con cinco criterios. Este es el ranking, a quién le conviene cada una y qué tener en cuenta.',
     'method_short': 'Las notas sobre 10 son valoraciones editoriales basadas en rutas, servicios incluidos, tamaño habitual de los grupos y precios observados en los anuncios, ponderadas como explicamos en la página del método. No son reseñas de clientes.',
-    'live_h2': 'Valoraciones verificadas de clientes', 'live_p': '¿Quieres saber qué opinan los viajeros? Estos anuncios en directo de GetYourGuide muestran sus valoraciones verificadas y los precios para tus fechas.',
+    'live_h2': 'Valoraciones verificadas de clientes', 'live_p': '¿Quieres saber qué opinan los viajeros? Estos anuncios en directo muestran valoraciones verificadas y los precios para tus fechas.',
     'live_q': 'excursión en barco Capri',
     'body': '''<h2>Cómo elegir en un minuto</h2>
 <ul><li><b>Primera visita, presupuesto normal:</b> excursión compartida a Capri desde tu localidad.</li>
@@ -81,7 +81,7 @@ L = {
 <li><b>Solo tienes una tarde:</b> el paseo al atardecer desde Positano.</li>
 <li><b>Ya estás en Capri:</b> la vuelta a la isla desde Marina Grande y luego comida en tierra.</li></ul>''',
     'faq': [
-        ('¿Este ranking se basa en reseñas?', 'No. Son puntuaciones editoriales basadas en cinco criterios públicos. Las valoraciones de clientes aparecen por separado en los anuncios de GetYourGuide, que proceden de reservas verificadas.'),
+        ('¿Este ranking se basa en reseñas?', 'No. Son puntuaciones editoriales basadas en cinco criterios públicos. Las valoraciones de clientes aparecen por separado en los anuncios en directo, que proceden de reservas verificadas.'),
         ('¿Mejor Capri o la Costa Amalfitana en barco?', 'Capri tiene los lugares más famosos (Farallones, Gruta Azul) y permite bajar a tierra. La ruta por la costa es más tranquila, más corta y mejor para bañarse en calas solitarias. Con un solo día, la mayoría elige Capri.'),
         ('¿Cuál es la mejor excursión para una luna de miel?', 'Un barco privado: un día completo a Capri o media jornada por la costa terminando al atardecer frente a Positano.'),
     ],
@@ -350,7 +350,7 @@ L = {
 <h2>Qué puntuamos</h2>
 <p>No puntuamos anuncios concretos que cambian cada semana. Puntuamos los <b>ocho tipos de excursión en barco</b> que existen realmente en la Costa Amalfitana y Capri, según sus rutas, servicios habituales, tamaño de los grupos y rangos de precio observados en muchos anuncios. Cada tipo recibe una nota sobre 10 en cinco criterios, combinados con pesos fijos.</p>
 <h2>Sin reseñas falsas</h2>
-<p>Nunca escribimos ni inventamos reseñas de clientes. Cuando ves valoraciones de clientes, proceden directamente de los anuncios en directo de GetYourGuide de reservas verificadas.</p>
+<p>Nunca escribimos ni inventamos reseñas de clientes. Cuando ves valoraciones de clientes, proceden directamente de los anuncios en directo de nuestros socios, de reservas verificadas.</p>
 <h2>Cómo ganamos dinero</h2>
 <p>Algunos enlaces son de afiliado con GetYourGuide y Viator. Si reservas a través de ellos podemos recibir una comisión, sin coste extra para ti. Las comisiones nunca cambian nuestras puntuaciones ni el ranking. Las fotos proceden de Unsplash o de los widgets de nuestros socios.</p>
 <h2>Correcciones</h2>
@@ -388,7 +388,7 @@ L['home'].update({
 <p>La segunda se queda en <b>la costa</b>. Positano desde el agua, Praiano, el fiordo de Furore con su puente, la Gruta Esmeralda, Amalfi y la diminuta Atrani al lado. Más corta, más tranquila, más baños.</p>
 <p>A partir de ahí depende de quién va a bordo y del tiempo que tengas. Dos personas con presupuesto normal están bien en un barco compartido. Una familia de cinco, o quien celebra algo, debería al menos pedir precio de un gozzo privado: la diferencia suele ser menor de lo que se cree.</p>
 <h2>Sobre las puntuaciones</h2>
-<p>Puntuamos tipos de excursión, no anuncios sueltos, con los criterios de nuestra <a href="{about}">página de método</a>. No escribimos reseñas. Las valoraciones de clientes en los recuadros de GetYourGuide vienen de sus reservas verificadas.</p>''',
+<p>Puntuamos tipos de excursión, no anuncios sueltos, con los criterios de nuestra <a href="{about}">página de método</a>. No escribimos reseñas. Las valoraciones de clientes en los anuncios en directo vienen de reservas verificadas.</p>''',
 })
 L['best'].update({
     'lead': 'Ocho tipos de día en barco, ordenados. Las notas son nuestras y debajo de cada una explicamos por qué.',
@@ -405,7 +405,7 @@ L['about']['body'] = '''<p>amalficoastboatguide.com es una web pequeña e indepe
 <h2>Qué puntuamos</h2>
 <p>Los anuncios cambian cada semana, así que no los puntuamos uno a uno. Puntuamos los ocho tipos de excursión que existen de verdad en la Costa Amalfitana y alrededor de Capri, mirando la ruta, lo que suele incluir, el tamaño habitual del grupo y los precios que vemos en muchos anuncios. Cada tipo recibe una nota sobre 10 en cinco criterios, y un peso fijo los combina en una sola nota.</p>
 <h2>Reseñas</h2>
-<p>No escribimos ni inventamos reseñas. Las valoraciones de clientes de esta web vienen solo de los anuncios en directo de GetYourGuide, ligados a reservas reales.</p>
+<p>No escribimos ni inventamos reseñas. Las valoraciones de clientes de esta web vienen solo de los anuncios en directo de nuestros socios, ligados a reservas reales.</p>
 <h2>Dinero</h2>
 <p>Algunos enlaces son de afiliado a GetYourGuide y Viator. Si reservas a través de ellos podemos cobrar una comisión y tú pagas lo mismo. Eso no cambia nuestras notas. Las fotos vienen de Unsplash o de los widgets de nuestros socios.</p>
 <h2>¿Algo no cuadra?</h2>

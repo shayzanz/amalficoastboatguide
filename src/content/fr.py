@@ -18,13 +18,13 @@ L = {
     'nav_guides': 'Guides', 'nav_contact': 'Contact', 'nav_about': 'Notre méthode', 'nav_privacy': 'Confidentialité et cookies',
     'site': 'Site', 'language': 'Langue', 'cookie_settings': 'Paramètres des cookies', 'updated': 'Mis à jour',
     'footer_about': 'Un guide comparatif indépendant des excursions en bateau sur la côte amalfitaine et à Capri. Nous expliquons les options, les notons en toute transparence et renvoyons vers des partenaires de réservation fiables.',
-    'disclosure': 'Certains liens sont affiliés (GetYourGuide, Viator) : si vous réservez, nous pouvons toucher une commission sans surcoût pour vous. Cela ne change jamais nos notes.',
+    'disclosure': 'Certains liens sont affiliés : si vous réservez, nous pouvons toucher une commission sans surcoût pour vous. Cela ne change jamais nos notes.',
     'how_we_rate': 'Notre méthode', 'wa_short': 'Écrivez-nous', 'wa_msg': 'Bonjour ! J\'aimerais de l\'aide pour choisir une excursion en bateau sur la côte amalfitaine',
-    'consent_text': 'Nous utilisons des cookies pour des statistiques de visite (Google Analytics) et pour afficher les excursions en direct de GetYourGuide. Acceptez pour les autoriser, ou continuez sans.',
+    'consent_text': 'Nous utilisons des cookies pour des statistiques de visite (Google Analytics) et pour afficher les excursions en direct de nos partenaires de réservation. Acceptez pour les autoriser, ou continuez sans.',
     'consent_yes': 'Accepter', 'consent_no': 'Non merci',
-    'widget_consent': 'Les excursions, prix et avis clients vérifiés de GetYourGuide s\'affichent ici une fois leurs cookies acceptés.',
-    'widget_show': 'Afficher les excursions', 'open_gyg': 'Ouvrir sur GetYourGuide',
-    'check_gyg': 'Voir les prix sur GetYourGuide', 'check_viator': 'Comparer sur Viator', 'ask_wa': 'Demander sur WhatsApp',
+    'widget_consent': 'Les excursions, prix et avis clients vérifiés s\'affichent ici une fois leurs cookies acceptés.',
+    'widget_show': 'Afficher les excursions', 'open_gyg': 'Voir les excursions et les prix',
+    'check_gyg': 'Voir les prix', 'check_viator': 'Comparer les prix', 'ask_wa': 'Demander sur WhatsApp',
     'per_person': 'par personne', 'per_boat': 'par bateau', 'hours': 'h', 'private': 'Privée', 'shared': 'Partagée',
     'our_score': 'Notre note éditoriale sur 10', 'from': 'Départ', 'duration': 'Durée', 'typical_price': 'Prix habituel',
     'details': 'Itinéraire et détails', 'details_map': 'Carte et détails', 'faq': 'Questions fréquentes',
@@ -39,7 +39,7 @@ L = {
     'map_label': 'Carte de l\'itinéraire en bateau', 'map_note': 'Itinéraire indicatif. Le skipper l\'adapte à l\'état de la mer et aux horaires.',
     'route': 'Itinéraire habituel', 'key_facts': 'L\'essentiel', 'our_rating': 'Notre évaluation', 'related_guides': 'Guides associés',
     'live_options': 'Offres en direct et vrais avis clients',
-    'live_options_p': 'Excursions réservables affichées par GetYourGuide, avec leurs avis clients vérifiés et les prix actuels.',
+    'live_options_p': 'Excursions réservables, avec leurs avis clients vérifiés et les prix actuels.',
     'similar': 'Excursions similaires à comparer', 'byline': 'Par l\'équipe d\'Amalfi Coast Boat Guide',
     'short_answer': 'En bref :', 'tours_for_this': 'Les excursions adaptées', 'more_guides': 'Autres guides pratiques',
     'criteria_h': 'Nos cinq critères', 'nf_h1': 'Page introuvable', 'nf_p': 'Cette page a pris le large. Essayez le comparateur ou le classement.',
@@ -52,14 +52,14 @@ L = {
     'compare_h2': 'Comparez les excursions en bateau sur la côte amalfitaine et à Capri',
     'compare_intro': 'Filtrez par lieu de départ, type de bateau et ce que vous voulez voir. Les notes sont les nôtres et expliquées dans <a href="{about}">notre méthode</a>.',
     'live_h2': 'Excursions réservables maintenant',
-    'live_intro': 'Offres en direct de GetYourGuide, avec les prix pour vos dates et leurs avis clients vérifiés.',
+    'live_intro': 'Offres en direct avec les prix pour vos dates et leurs avis clients vérifiés.',
     'live_q': 'excursion bateau côte amalfitaine',
     'guides_h2': 'Préparez votre journée en bateau',
     'body': '''<h2>Comment fonctionnent les excursions en bateau sur la côte amalfitaine</h2>
 <p>Presque toutes les journées en bateau sont une variante de deux itinéraires. Le premier part vers l'ouest jusqu'à <b>Capri</b> : on longe les îles Li Galli et la Punta Campanella, on fait le tour de l'île (les Faraglioni, les grottes Verte et Blanche, le phare de Punta Carena, la <b>Grotte Bleue</b> quand elle est ouverte) et on passe quelques heures à terre. Le second reste sur <b>la côte elle-même</b> : Positano, Praiano, le fjord de Furore, la grotte d'Émeraude, Amalfi et Atrani, avec des baignades dans des criques inaccessibles par la route.</p>
 <p>Les vrais choix sont au nombre de trois. <b>Partagée ou privée</b> : une place partagée coûte bien moins cher par personne ; un bateau privé vous laisse choisir le rythme et, dès six personnes, revient souvent presque au même prix par tête. <b>D'où vous partez</b> : Sorrente est la plus proche de Capri, Positano est le compromis classique, et depuis Amalfi il faut compter environ une heure de navigation de plus par trajet. <b>Combien de temps</b> : deux heures au coucher du soleil, une demi-journée sur la côte ou une journée entière à Capri.</p>
 <h2>Pourquoi ce guide existe</h2>
-<p>Les résultats de recherche sont remplis d'offres presque identiques. Nous les regroupons en huit types d'excursion qui existent réellement, expliquons ce que comprend chacun, les notons selon cinq critères publiés et montrons l'itinéraire sur une carte. Nous n'écrivons pas de faux avis : les avis clients que vous voyez proviennent directement de GetYourGuide.</p>''',
+<p>Les résultats de recherche sont remplis d'offres presque identiques. Nous les regroupons en huit types d'excursion qui existent réellement, expliquons ce que comprend chacun, les notons selon cinq critères publiés et montrons l'itinéraire sur une carte. Nous n'écrivons pas de faux avis : les avis clients que vous voyez proviennent directement de réservations vérifiées.</p>''',
     'faq': [
         ('Quelle est la meilleure excursion en bateau sur la côte amalfitaine ?', 'Pour une première visite, une excursion à Capri en petit groupe au départ de Positano offre le meilleur équilibre entre sites, baignades et prix. Les familles et les groupes de six personnes ou plus seront souvent mieux en bateau privé. Voir notre <a href="{best}">classement complet</a>.'),
         ('Combien coûte une excursion en bateau sur la côte amalfitaine ?', 'Les excursions partagées d\'une journée à Capri coûtent généralement 80 à 180 € par personne selon le port de départ et la saison. Les bateaux privés commencent vers 450 € pour quelques heures sur la côte et atteignent 900 à 2 200 € par bateau pour une journée à Capri. Détails dans notre <a href="{guide:prices}">guide des prix</a>.'),
@@ -73,7 +73,7 @@ L = {
     'h1': 'Les meilleures excursions en bateau sur la côte amalfitaine et à Capri',
     'lead': 'Nous avons noté les huit types d\'excursion en bateau réservables sur la côte amalfitaine selon cinq critères. Voici le classement, à qui chaque excursion convient et ce qu\'il faut savoir.',
     'method_short': 'Les notes sur 10 sont des jugements éditoriaux fondés sur les itinéraires, les prestations incluses, la taille habituelle des groupes et les prix relevés sur de nombreuses offres, pondérés comme expliqué sur notre page méthode. Ce ne sont pas des avis clients.',
-    'live_h2': 'Avis clients vérifiés', 'live_p': 'Vous voulez savoir ce qu\'en disent les voyageurs ? Ces offres en direct de GetYourGuide affichent leurs avis vérifiés et les prix pour vos dates.',
+    'live_h2': 'Avis clients vérifiés', 'live_p': 'Vous voulez savoir ce qu\'en disent les voyageurs ? Ces offres en direct affichent leurs avis vérifiés et les prix pour vos dates.',
     'live_q': 'excursion bateau Capri',
     'body': '''<h2>Choisir en une minute</h2>
 <ul><li><b>Première visite, budget normal :</b> excursion partagée à Capri depuis votre lieu de séjour.</li>
@@ -81,7 +81,7 @@ L = {
 <li><b>Une seule soirée de libre :</b> la sortie au coucher du soleil depuis Positano.</li>
 <li><b>Déjà à Capri :</b> le tour de l'île depuis Marina Grande, puis déjeuner à terre.</li></ul>''',
     'faq': [
-        ('Ce classement repose-t-il sur des avis ?', 'Non. Ce sont des notes éditoriales fondées sur cinq critères publiés. Les avis clients apparaissent séparément dans les offres GetYourGuide, issus de réservations vérifiées.'),
+        ('Ce classement repose-t-il sur des avis ?', 'Non. Ce sont des notes éditoriales fondées sur cinq critères publiés. Les avis clients apparaissent séparément dans les offres en direct, issus de réservations vérifiées.'),
         ('Capri ou la côte amalfitaine en bateau ?', 'Capri offre les sites les plus célèbres (Faraglioni, Grotte Bleue) et permet de descendre à terre. L\'itinéraire côtier est plus calme, plus court et meilleur pour se baigner dans des criques tranquilles. Avec une seule journée, la plupart choisissent Capri.'),
         ('Quelle excursion pour un voyage de noces ?', 'Un bateau privé : une journée à Capri ou une demi-journée sur la côte en terminant au coucher du soleil devant Positano.'),
     ],
@@ -350,7 +350,7 @@ L = {
 <h2>Ce que nous notons</h2>
 <p>Nous ne notons pas des offres individuelles qui changent chaque semaine. Nous notons les <b>huit types d'excursion en bateau</b> qui existent réellement sur la côte amalfitaine et à Capri, d'après leurs itinéraires, leurs prestations habituelles, la taille des groupes et les fourchettes de prix relevées sur de nombreuses offres. Chaque type reçoit une note sur 10 selon cinq critères, combinés avec des pondérations fixes.</p>
 <h2>Aucun faux avis</h2>
-<p>Nous n'écrivons ni n'inventons jamais d'avis clients. Les avis clients que vous voyez proviennent directement des offres en direct de GetYourGuide, issues de réservations vérifiées.</p>
+<p>Nous n'écrivons ni n'inventons jamais d'avis clients. Les avis clients que vous voyez proviennent directement des offres en direct de nos partenaires, issues de réservations vérifiées.</p>
 <h2>Comment nous gagnons de l'argent</h2>
 <p>Certains liens sont affiliés à GetYourGuide et Viator. Si vous réservez par leur intermédiaire, nous pouvons toucher une commission, sans surcoût pour vous. Les commissions ne modifient jamais nos notes ni notre classement. Les photos proviennent d'Unsplash ou des widgets de nos partenaires.</p>
 <h2>Corrections</h2>
@@ -388,7 +388,7 @@ L['home'].update({
 <p>Le second reste sur <b>la côte</b>. Positano vue de l'eau, Praiano, le fjord de Furore et son pont, la grotte d'Émeraude, Amalfi et la minuscule Atrani juste à côté. Plus court, plus calme, plus de baignade.</p>
 <p>Après, tout dépend de qui monte à bord et du temps dont vous disposez. Deux personnes avec un budget normal seront très bien sur un bateau partagé. Une famille de cinq, ou ceux qui fêtent quelque chose, devraient au moins demander le prix d'un gozzo privé : l'écart est souvent plus faible qu'on ne le pense.</p>
 <h2>À propos des notes</h2>
-<p>Nous notons des types d'excursion, pas des offres isolées, selon les critères de notre <a href="{about}">page méthode</a>. Nous n'écrivons pas d'avis. Les avis clients dans les encadrés GetYourGuide viennent de leurs réservations vérifiées.</p>''',
+<p>Nous notons des types d'excursion, pas des offres isolées, selon les critères de notre <a href="{about}">page méthode</a>. Nous n'écrivons pas d'avis. Les avis clients dans les offres en direct viennent de réservations vérifiées.</p>''',
 })
 L['best'].update({
     'lead': 'Huit types de journée en bateau, classés. Les notes sont les nôtres, et la raison est écrite sous chacune.',
@@ -405,7 +405,7 @@ L['about']['body'] = '''<p>amalficoastboatguide.com est un petit site indépenda
 <h2>Ce que nous notons</h2>
 <p>Les offres changent chaque semaine, alors nous ne les notons pas une par une. Nous notons les huit types de sortie qui existent vraiment sur la côte amalfitaine et autour de Capri, en regardant l'itinéraire, ce qui est inclus d'habitude, la taille habituelle des groupes et les prix relevés sur de nombreuses offres. Chaque type reçoit une note sur 10 pour cinq critères, et une pondération fixe en fait une note unique.</p>
 <h2>Avis</h2>
-<p>Nous n'écrivons ni n'inventons d'avis clients. Les avis clients de ce site viennent uniquement des offres en direct de GetYourGuide, liées à de vraies réservations.</p>
+<p>Nous n'écrivons ni n'inventons d'avis clients. Les avis clients de ce site viennent uniquement des offres en direct de nos partenaires, liées à de vraies réservations.</p>
 <h2>Argent</h2>
 <p>Certains liens sont affiliés à GetYourGuide et Viator. Si vous réservez par ces liens, nous pouvons toucher une commission et vous payez le même prix. Cela ne change pas nos notes. Les photos viennent d'Unsplash ou des widgets de nos partenaires.</p>
 <h2>Une erreur ?</h2>
