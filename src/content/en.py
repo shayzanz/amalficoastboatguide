@@ -94,15 +94,34 @@ L = {
 'tours': {
  'capri-positano': {
     'slug': 'capri-boat-tour-from-positano', 'name': 'Capri boat tour from Positano (shared)',
-    'title': 'Capri Boat Tour from Positano: Route, Price & Tips (2027)',
-    'desc': 'Shared Capri boat tour from Positano: route map, Blue Grotto, swim stops, free time on Capri, typical price and what to watch out for.',
     'short': 'The classic full day: Li Galli, a lap of Capri with swim stops and free time on the island.',
     'long': '<p>Boats leave from the pier on Positano\'s main beach in the morning, pass the Li Galli islands and cross to Capri past Punta Campanella. Most of the morning is a slow lap of the island: the Faraglioni rocks and the arch, the green and white grottoes, the Punta Carena lighthouse, and a stop outside the Blue Grotto if it is open. You then get two to four hours ashore at Marina Grande to ride the funicular up to the Piazzetta or have lunch, before sailing back in the late afternoon.</p><p>Small-group boats (roughly 10 to 15 people) are noticeably more pleasant than large ones. Drinks and snorkelling gear are often included, lunch on Capri usually is not.</p>',
     'highlights': ['Covers almost every Capri highlight in one day', 'Positano is close enough to Capri for an easy crossing',
                    'Several swim stops in clear water', 'Good value per person'],
     'watch': ['Blue Grotto entry is extra and depends on the sea', 'Free time on Capri is busy in July and August',
               'Large boats mean less flexibility'],
-    'best_for': 'first-time visitors staying in Positano'},
+    'best_for': 'first-time visitors staying in Positano',
+    'title': 'Capri Boat Tour from Positano (2027): Times, Price & Day Plan',
+    'desc': 'Shared Capri boat tour from Positano: a typical day hour by hour, 45 to 60 minute crossing, €95–170 per person, Blue Grotto, what is included and what to bring.',
+    'more': '''<h3>A typical day, hour by hour</h3>
+<table><thead><tr><th>Time</th><th>What happens</th></tr></thead><tbody>
+<tr><td>9:00–9:30</td><td>Meet at the ticket kiosks on Spiaggia Grande, board from the pier</td></tr>
+<tr><td>9:30–10:30</td><td>Past the Li Galli islands and Punta Campanella, crossing to Capri</td></tr>
+<tr><td>10:30–12:30</td><td>Lap of Capri: Faraglioni, green and white grottoes, Punta Carena, swim stops, Blue Grotto if open</td></tr>
+<tr><td>12:30–16:00</td><td>Free time from Marina Grande: funicular to the Piazzetta, lunch, Anacapri</td></tr>
+<tr><td>16:00–17:30</td><td>Back to Positano, often with one more swim on the way</td></tr>
+</tbody></table>
+<p>Times shift by half an hour or so between operators, and the order of the island lap depends on the wind. The crossing itself takes 45 to 60 minutes each way.</p>
+<h3>What is included and what costs extra</h3>
+<p>Shared tours cost about €95–170 per person. The price usually covers the boat, skipper, fuel, water, soft drinks and snorkel masks; some add prosecco and a snack. Lunch on Capri, the funicular (about €2.40 each way) and the Blue Grotto entry are extra. The grotto costs around €20 per person, paid on the spot to the rowing boats, plus a tip for the rower. If the sea is rough the grotto closes and there is no refund for that part, since you never paid for it.</p>
+<h3>What to bring</h3>
+<p>Swimsuit on under your clothes, a towel, sunscreen and a hat, as most boats have only a small canopy. Bring some cash for the Blue Grotto and the funicular. Leave heels at the hotel: you climb in and out from a small pier and a ladder.</p>
+<h3>Tour, ferry or private boat?</h3>
+<p>The ferry from Positano to Capri is cheaper but drops you at a crowded port with no lap of the island and no swimming. A private boat costs €900–2,200 for the whole boat and lets you set the times; for six or more people it can work out close to the shared price. Our <a href="{guide:from-positano}">Positano guide</a> compares all three, and the <a href="{tour:private-capri}">private Capri boat</a> page has the details.</p>''',
+    'faq': [('How long is the boat ride from Positano to Capri?', 'About 45 to 60 minutes each way on a tour boat. The whole tour lasts 7 to 8 hours including the island lap and free time on Capri.'),
+            ('How much is a boat tour from Positano to Capri?', 'Shared small-group tours cost about €95–170 per person in season. A private boat for the day costs about €900–2,200 for the whole boat.'),
+            ('Is the Blue Grotto included in the Capri boat tour from Positano?', 'The boat usually stops outside it, but the entry (around €20 per person, cash) is paid separately to the rowing boats, and the grotto closes when the sea is rough.'),
+            ('What happens if the weather is bad?', 'Operators cancel when the sea is too rough and normally offer another date or a full refund. Ask about the policy before you book.')]},
  'capri-amalfi': {
     'slug': 'capri-boat-tour-from-amalfi', 'name': 'Capri boat tour from Amalfi (shared)',
     'title': 'Capri Boat Tour from Amalfi: Route, Price & Tips (2027)',

@@ -121,13 +121,29 @@ L = {
     'best_for': 'chi alloggia a Sorrento o arriva da Napoli'},
  'coast-sorrento': {
     'slug': 'gita-in-barca-costiera-amalfitana-da-sorrento', 'name': 'Gita in barca in Costiera da Sorrento (Positano e Amalfi)',
-    'title': 'Gita in barca da Sorrento a Positano e Amalfi',
-    'desc': 'Giornata in barca da Sorrento lungo la Costiera Amalfitana con soste a Positano e Amalfi: mappa, orari, fascia di prezzo e consigli.',
     'short': 'Evita la strada costiera: in barca a Positano e Amalfi con tempo libero in entrambe.',
     'long': '<p>La barca doppia Punta Campanella e segue la costa verso est passando Nerano e le isole Li Galli fino a Positano, dove di solito c\'è tempo per scendere, poi prosegue davanti a Praiano e al fiordo di Furore fino ad Amalfi per il pranzo e la visita al Duomo. Il ritorno segue lo stesso percorso con una sosta bagno.</p><p>Sostituisce la famosa ma trafficata strada costiera con una giornata molto più rilassante ed è il modo migliore per vedere le case di Positano dall\'angolazione delle cartoline.</p>',
     'highlights': ['Evita il traffico della strada costiera', 'Tempo libero a Positano e ad Amalfi', 'Viste da cartolina dal mare'],
     'watch': ['Lunga navigazione se il mare è mosso', 'Non include Capri', 'Soste brevi se la barca è in ritardo'],
-    'best_for': 'chi alloggia a Sorrento e vuole vedere Positano e Amalfi'},
+    'best_for': 'chi alloggia a Sorrento e vuole vedere Positano e Amalfi',
+    'title': 'Gita in barca da Sorrento a Positano e Amalfi (2027): orari e prezzi',
+    'desc': 'Gita in barca da Sorrento in Costiera Amalfitana: orari della giornata, soste a Positano e Amalfi, prezzo di circa 90–160 € a persona, cosa è incluso e consigli.',
+    'more': '''<h3>Come si svolge la giornata</h3>
+<table><thead><tr><th>Orario</th><th>Cosa succede</th></tr></thead><tbody>
+<tr><td>8:30–9:00</td><td>Imbarco al porto di Sorrento (Marina Piccola)</td></tr>
+<tr><td>9:00–10:30</td><td>Punta Campanella, Nerano e Li Galli, prima sosta bagno</td></tr>
+<tr><td>10:30–12:00</td><td>Tempo libero a Positano</td></tr>
+<tr><td>12:00–15:30</td><td>Praiano, fiordo di Furore, poi Amalfi per pranzo e Duomo</td></tr>
+<tr><td>15:30–17:30</td><td>Rientro a Sorrento, spesso con un altro bagno</td></tr>
+</tbody></table>
+<p>Gli orari cambiano di mezz'ora tra un operatore e l'altro. Alcuni fanno prima Amalfi e poi Positano al ritorno.</p>
+<h3>Quanto costa e cosa è incluso</h3>
+<p>In barca condivisa si spendono circa 90–160 € a persona. Di solito sono compresi skipper, carburante, acqua e una bibita, spesso anche maschera e boccaglio. Il pranzo ad Amalfi è a parte. Una barca privata per la stessa giornata costa più o meno 700–1.400 € a barca: per sei persone o più il conto a testa si avvicina a quello condiviso.</p>
+<h3>Barca o strada?</h3>
+<p>Il SITA da Sorrento ad Amalfi costa pochi euro ma d'estate impiega anche due ore, spesso in piedi e con le curve. In barca vedi Positano dal mare, fai il bagno e arrivi senza stress. Se vuoi Capri invece della Costiera, guarda la <a href="{tour:capri-sorrento}">gita a Capri da Sorrento</a>; tutte le opzioni sono nella <a href="{guide:from-sorrento}">guida alle gite da Sorrento</a>.</p>''',
+    'faq': [('Quanto dura la gita in barca da Sorrento a Positano e Amalfi?', 'Circa 7–8 ore, con tempo libero a Positano e ad Amalfi e una o due soste bagno.'),
+            ('Quanto costa una gita in barca da Sorrento in Costiera?', 'In barca condivisa circa 90–160 € a persona. Una barca privata costa all\'incirca 700–1.400 € per tutta la barca.'),
+            ('Meglio la barca o il pullman da Sorrento ad Amalfi?', 'Il pullman costa meno ma d\'estate è lento e affollato. La barca costa di più ma include le soste bagno e la vista di Positano dal mare.')]},
  'private-capri': {
     'slug': 'gita-in-barca-privata-a-capri', 'name': 'Gita in barca privata a Capri',
     'title': 'Gita in barca privata a Capri da Positano, Amalfi o Sorrento',
