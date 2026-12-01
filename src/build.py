@@ -500,7 +500,7 @@ def tour_page(l, t):
     buy_btn = ''.join(f'<a class="btn btn-primary btn-partner" rel="sponsored nofollow noopener" target="_blank" href="{esc(h_)}">{X[l]["check"]}{ICON["out"]}</a>'
                       for _, h_ in partner_links(l, t['q'], 'tour-' + t['id'], t['id'])[:1])
     pcls, pstyle, pe = photo_attrs(t['id'])
-    banner = f'<div class="tour-banner"{pstyle}>{credit_html(pe)}</div>' if pe else ''
+    banner = f'<div class="tour-banner" data-vq="{esc(t["q"])}" data-lang="{l}"{pstyle}>{credit_html(pe)}</div>' if pe else ''
     body = f'''<div class="wrap section">{crumbs}
 {banner}
 <div class="tour-head"><div>

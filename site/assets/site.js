@@ -94,6 +94,21 @@ if(form&&out){
     ['from','type'].forEach(function(k){form.elements[k].value=s.elements[k].value});render();
     document.getElementById('compare').scrollIntoView({behavior:'smooth'})});
 }
+/* Tour photo gallery from the Viator Partner API (via our Worker); keeps the stock photo if anything fails */
+var tb=document.querySelector('.tour-banner[data-vq]');
+if(tb&&window.fetch){
+  fetch('/api/viator/photos?q='+encodeURIComponent(tb.dataset.vq)+'&lang='+tb.dataset.lang).then(function(r){return r.ok?r.json():null}).then(function(d){
+    var ph=d&&d.photos||[];if(ph.length<3)return;
+    var g=document.createElement('div');g.className='gal';
+    ph.slice(0,5).forEach(function(p,i){
+      var a=document.createElement(p.url?'a':'div');
+      if(p.url){a.href=p.url;a.target='_blank';a.rel='sponsored nofollow noopener'}
+      var im=document.createElement('img');im.src=p.src;im.alt=p.title||'';im.loading=i?'lazy':'eager';im.decoding='async';
+      a.appendChild(im);g.appendChild(a)});
+    g.classList.add('gal-'+Math.min(ph.length,5));
+    tb.replaceWith(g);
+  }).catch(function(){});
+}
 /* Route map */
 var m=document.getElementById('map');
 if(m&&window.L){
