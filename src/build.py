@@ -39,6 +39,67 @@ LANG_LABEL = {'en': 'English', 'it': 'Italiano', 'es': 'Español', 'de': 'Deutsc
 
 esc = lambda s: html.escape(str(s), quote=True)
 
+# Redesign (2026-12): neutral call-to-action labels, Booking-style score words.
+X = {
+    'en': {'see': 'See availability', 'check': 'Check availability', 'price_from': 'From', 'show': 'Show tours',
+           'score_short': 'Our score', 'words': ('Excellent', 'Very good', 'Good'), 'top': 'Our top pick',
+           'leaving': 'Leaving from', 'boat': 'Type of boat', 'anywhere': 'Anywhere', 'either': 'Shared or private',
+           'list_h2': 'Amalfi Coast boat tours', 'route_details': 'Route and details',
+           'private_lbl': 'Only your group', 'shared_lbl': 'Shared boat',
+           'live_intro': 'Real listings with prices for your dates and ratings from verified bookings.'},
+    'it': {'see': 'Vedi disponibilità', 'check': 'Verifica disponibilità', 'price_from': 'Da', 'show': 'Mostra i tour',
+           'score_short': 'Il nostro voto', 'words': ('Eccellente', 'Molto buono', 'Buono'), 'top': 'La nostra scelta',
+           'leaving': 'Partenza da', 'boat': 'Tipo di barca', 'anywhere': 'Ovunque', 'either': 'Condivisa o privata',
+           'list_h2': 'Gite in barca in Costiera Amalfitana', 'route_details': 'Percorso e dettagli',
+           'private_lbl': 'Solo il tuo gruppo', 'shared_lbl': 'Barca condivisa',
+           'live_intro': 'Annunci reali con i prezzi per le tue date e le valutazioni di prenotazioni verificate.'},
+    'es': {'see': 'Ver disponibilidad', 'check': 'Comprobar disponibilidad', 'price_from': 'Desde', 'show': 'Ver excursiones',
+           'score_short': 'Nuestra nota', 'words': ('Excelente', 'Muy bueno', 'Bueno'), 'top': 'Nuestra favorita',
+           'leaving': 'Salida desde', 'boat': 'Tipo de barco', 'anywhere': 'Cualquiera', 'either': 'Compartido o privado',
+           'list_h2': 'Excursiones en barco por la Costa Amalfitana', 'route_details': 'Ruta y detalles',
+           'private_lbl': 'Solo tu grupo', 'shared_lbl': 'Barco compartido',
+           'live_intro': 'Anuncios reales con precios para tus fechas y valoraciones de reservas verificadas.'},
+    'de': {'see': 'Verfügbarkeit ansehen', 'check': 'Verfügbarkeit prüfen', 'price_from': 'Ab', 'show': 'Touren anzeigen',
+           'score_short': 'Unsere Note', 'words': ('Hervorragend', 'Sehr gut', 'Gut'), 'top': 'Unser Favorit',
+           'leaving': 'Abfahrt ab', 'boat': 'Art des Boots', 'anywhere': 'Überall', 'either': 'Geteilt oder privat',
+           'list_h2': 'Bootstouren an der Amalfiküste', 'route_details': 'Route und Details',
+           'private_lbl': 'Nur eure Gruppe', 'shared_lbl': 'Geteiltes Boot',
+           'live_intro': 'Echte Angebote mit Preisen für deine Reisedaten und Bewertungen aus verifizierten Buchungen.'},
+    'fr': {'see': 'Voir les disponibilités', 'check': 'Vérifier les disponibilités', 'price_from': 'À partir de', 'show': 'Voir les excursions',
+           'score_short': 'Notre note', 'words': ('Excellent', 'Très bien', 'Bien'), 'top': 'Notre coup de cœur',
+           'leaving': 'Départ de', 'boat': 'Type de bateau', 'anywhere': 'Partout', 'either': 'Partagé ou privé',
+           'list_h2': 'Excursions en bateau sur la côte amalfitaine', 'route_details': 'Itinéraire et détails',
+           'private_lbl': 'Votre groupe seulement', 'shared_lbl': 'Bateau partagé',
+           'live_intro': 'De vraies offres avec les prix pour vos dates et les avis de réservations vérifiées.'},
+}
+ICON = {
+    'pin': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>',
+    'clock': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+    'ppl': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg>',
+    'out': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>',
+}
+
+
+def score_word(l, v):
+    w = X[l]['words']
+    return w[0] if v >= 8.5 else w[1] if v >= 8.0 else w[2]
+
+
+def price_from(l, lo, unit):
+    u = C[l]['ui']
+    sep = {'en': ',', 'fr': '\u202f'}.get(l, '.')
+    n = f"{lo:,}".replace(',', sep)
+    return (f"€{n}" if l == 'en' else f"{n} €"), (u['per_person'] if unit == 'pp' else u['per_boat'])
+
+
+def price_html(l, t, cls='price'):
+    v, unit = price_from(l, t['price'][0], t['price'][2])
+    return f'<div class="{cls}"><small>{X[l]["price_from"]}</small><strong>{v}</strong> <small>{unit}</small></div>'
+
+
+def sc_html(l, v):
+    return f'<div class="sc"><span>{score_word(l, v)}<small>{X[l]["score_short"]}</small></span><b>{v:.1f}</b></div>'
+
 
 # ---------------------------------------------------------------- URLs
 def prefix(l):
@@ -68,10 +129,10 @@ def gyg_link(l, q, cmp):
     return f"https://{GYG_HOST[l]}/s/?q={quote(q)}&partner_id={GYG_PID}&cmp={quote(cmp)}"
 
 
-def viator_link(q):
+def viator_link(q, cmp=''):
     from urllib.parse import quote
     return (f"https://www.viator.com/searchResults/all?text={quote(q)}"
-            f"&pid={VIATOR_PID}&mcid={VIATOR_MCID}&medium=link")
+            f"&pid={VIATOR_PID}&mcid={VIATOR_MCID}&medium=link" + (f"&campaign={quote(cmp)}" if cmp else ''))
 
 
 def wa_link(l, extra=''):
@@ -110,22 +171,21 @@ def widget(l, q, cmp, n=3, tour=None):
     <p>{u['widget_consent']}</p>
     <button type="button" class="btn btn-primary js-gyg-accept">{u['widget_show']}</button>
     <a class="btn btn-ghost" rel="sponsored nofollow noopener" target="_blank" href="{esc(gyg_link(l, q, cmp))}">{u['open_gyg']}</a>
-    <p class="small">{u['via']} GetYourGuide{' · Viator' if vi else ''}</p>
   </div>
 </div>'''
 
 
 def partner_links(l, q, cmp, tid=None):
     ps = [TOUR_PARTNER[tid]] if tid in TOUR_PARTNER else PARTNER_ORDER[:1]
-    return [(p, gyg_link(l, q, cmp) if p == 'gyg' else viator_link(q)) for p in ps]
+    return [(p, gyg_link(l, q, cmp) if p == 'gyg' else viator_link(q, cmp)) for p in ps]
 
 
 def partner_buttons(l, q, cmp, tid=None):
     u = C[l]['ui']; out = []
     for i, (p, href) in enumerate(partner_links(l, q, cmp, tid)):
         cls = 'btn-primary' if i == 0 else 'btn-secondary'
-        label = u['book_now'] if i == 0 else u['compare_prices']
-        out.append(f'<a class="btn {cls} btn-partner" rel="sponsored nofollow noopener" target="_blank" href="{esc(href)}">{label}<small>{u["via"]} {PARTNER_NAME[p]}</small></a>')
+        label = X[l]['see'] if i == 0 else u['compare_prices']
+        out.append(f'<a class="btn {cls} btn-partner" rel="sponsored nofollow noopener" target="_blank" href="{esc(href)}">{label}{ICON["out"]}</a>')
     return '\n  '.join(out)
 
 
@@ -160,29 +220,31 @@ def photo_attrs(tid):
     return cls, style, e
 
 
-def tour_card(l, t):
+def tour_card(l, t, cmp='card'):
     u = C[l]['ui']
     tt = C[l]['tours'][t['id']]
-    tags = [u['private'] if t['private'] else u['shared']]
+    feats = [ICON['clock'] + dur(l, *t['hours']), ICON['ppl'] + (X[l]['private_lbl'] if t['private'] else X[l]['shared_lbl'])]
     if t['capri']:
-        tags.append('Capri')
+        feats.append('Capri')
     if t['grotto']:
-        tags.append(C[l]['stops']['grotto'])
-    tags_html = ''.join(f'<span class="tag">{esc(x)}</span>' for x in tags)
-    cls, style, _ = photo_attrs(t['id'])
-    return f'''<article class="card">
-  <a class="card-img {cls}"{style} href="{url(l, 'tour', t['id'])}" aria-label="{esc(tt['name'])}"><span class="score" title="{u['our_score']}">{overall(t):.1f}</span></a>
+        feats.append(esc(C[l]['stops']['grotto']))
+    _, style, _ = photo_attrs(t['id'])
+    cls, _, _ = photo_attrs(t['id'])
+    v = overall(t)
+    plo = t['price'][0] if t['price'][2] == 'pp' else t['price'][0] / 6
+    btn = ''.join(f'<a class="btn btn-primary btn-partner" rel="sponsored nofollow noopener" target="_blank" href="{esc(h_)}">{X[l]["see"]}{ICON["out"]}</a>'
+                  for _, h_ in partner_links(l, t['q'], f'{cmp}-{t["id"]}', t['id'])[:1])
+    return f'''<article class="card" data-from="{' '.join(t['from'])}" data-private="{int(t['private'])}" data-capri="{int(t['capri'])}" data-grotto="{int(t['grotto'])}" data-kids="{int(t['kids'])}" data-h="{t['hours'][0]}" data-score="{v:.2f}" data-price="{plo:.0f}">
+  <a class="card-img {cls}"{style} href="{url(l, 'tour', t['id'])}" aria-label="{esc(tt['name'])}"><span class="pick">{X[l]['top']}</span></a>
   <div class="card-body">
-  <div class="card-top">{tags_html}</div>
   <h3><a href="{url(l, 'tour', t['id'])}">{esc(tt['name'])}</a></h3>
-  <p>{esc(tt['short'])}</p>
-  <ul class="facts">
-    <li><span>{u['from']}</span>{esc(', '.join(C[l]['stops'][d] for d in t['from']))}</li>
-    <li><span>{u['duration']}</span>{dur(l, *t['hours'])}</li>
-    <li><span>{u['typical_price']}</span>{money(l, *t['price'])}</li>
-  </ul>
-  <a class="btn btn-ghost" href="{url(l, 'tour', t['id'])}">{u['details']}</a>
+  <p class="card-from">{ICON['pin']}{esc(', '.join(C[l]['stops'][d] for d in t['from']))}</p>
+  <p class="card-desc">{esc(tt['short'])}</p>
+  <ul class="feat">{''.join(f'<li>{x}</li>' for x in feats)}</ul>
   </div>
+  <div class="card-side">{sc_html(l, v)}
+  {price_html(l, t)}
+  {btn}<a class="det" href="{url(l, 'tour', t['id'])}">{X[l]['route_details']}</a></div>
 </article>'''
 
 
@@ -274,7 +336,7 @@ def page(l, key, item, title, desc, body, schema=None, og_type='website', noinde
 <meta property="og:image" content="{absu('/og.jpg')}">
 <meta property="og:locale" content="{LOCALE[l]}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b4f6c">
+<meta name="theme-color" content="#0a62c9">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css?v={TODAY}">
@@ -285,7 +347,7 @@ def page(l, key, item, title, desc, body, schema=None, og_type='website', noinde
 <header class="site-header">
   <div class="wrap header-in">
     <a class="logo" href="{url(l, 'home')}" aria-label="{SITE_NAME}">
-      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#0b4f6c"/><circle cx="28" cy="12" r="5" fill="#f2c94c"/><path d="M8 25h24l-4 6H12z" fill="#fff"/><path d="M19 9v15h-9z" fill="#fff" opacity=".9"/><path d="M4 33c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2" stroke="#7fd1e8" stroke-width="2" fill="none"/></svg>
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0a62c9"/><circle cx="28" cy="12" r="5" fill="#f2c94c"/><path d="M8 25h24l-4 6H12z" fill="#fff"/><path d="M19 9v15h-9z" fill="#fff" opacity=".9"/><path d="M4 33c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2" stroke="#7fd1e8" stroke-width="2" fill="none"/></svg>
       <span>Amalfi Coast <b>Boat Guide</b></span>
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">{u['menu']}</button>
@@ -328,34 +390,26 @@ def page(l, key, item, title, desc, body, schema=None, og_type='website', noinde
 # ---------------------------------------------------------------- pages
 def home(l):
     L = C[l]; u = L['ui']; h = L['home']
-    data = [{
-        'id': t['id'], 'name': L['tours'][t['id']]['name'], 'short': L['tours'][t['id']]['short'],
-        'url': url(l, 'tour', t['id']), 'from': t['from'],
-        'fromLabel': ', '.join(L['stops'][d] for d in t['from']),
-        'private': t['private'], 'capri': t['capri'], 'grotto': t['grotto'], 'kids': t['kids'],
-        'h1': t['hours'][0], 'h2': t['hours'][1], 'lo': t['price'][0], 'hi': t['price'][1], 'unit': t['price'][2],
-        'img': (img_src(IMAGES['tours'][t['id']]) if IMAGES['tours'].get(t['id']) else ''), 'ph': photo_attrs(t['id'])[0], 'score': round(overall(t), 1), 'price': money(l, *t['price']), 'dur': dur(l, *t['hours']),
-        'partners': [[PARTNER_NAME[p], h_] for p, h_ in partner_links(l, t['q'], 'home-compare', t['id'])],
-    } for t in TOURS]
     deps = ''.join(f'<option value="{d}">{esc(L["stops"][d])}</option>' for d in ['positano', 'amalfi', 'sorrento', 'capri_port'])
     guides = ''.join(
         f'<a class="guide-tile" href="{url(l, "guide", g["id"])}"><b>{esc(L["guides"][g["id"]]["nav"])}</b><span>{esc(L["guides"][g["id"]]["teaser"])}</span></a>'
         for g in GUIDES)
+    ranked = sorted(TOURS, key=overall, reverse=True)
+    x = X[l]
     body = f'''
-<section class="hero{' has-img' if IMAGES.get('hero') else ''}"{(' style="background-image:url(' + chr(39) + esc(img_src(IMAGES['hero'])) + chr(39) + ')"') if IMAGES.get('hero') else ''}>
-  {credit_html(IMAGES.get('hero'))}
+<section class="hero"{(' style="background-image:url(' + chr(39) + esc(img_src(IMAGES['hero'])) + chr(39) + ')"') if IMAGES.get('hero') else ''}>
   <div class="wrap hero-in">
-    <p class="eyebrow">{h['eyebrow']}</p>
     <h1>{h['h1']}</h1>
     <p class="lead">{h['lead']}</p>
-    <div class="cta-row"><a class="btn btn-primary" href="#compare">{u['compare_now']}</a>
-      <a class="btn btn-light" href="{url(l, 'best')}">{u['nav_best']}</a></div>
-    <p class="hero-note">{u['updated']} {hdate(l)}</p>
+    <form class="search" id="search" action="#compare">
+      <label>{x['leaving']}<select name="from"><option value="">{x['anywhere']}</option>{deps}</select></label>
+      <label>{x['boat']}<select name="type"><option value="">{x['either']}</option><option value="private">{u['private']}</option><option value="shared">{u['shared']}</option></select></label>
+      <button class="btn btn-primary" type="submit">{x['show']}</button>
+    </form>
   </div>
 </section>
 <section id="compare" class="wrap section">
-  <h2>{h['compare_h2']}</h2>
-  <p>{h['compare_intro']}</p>
+  <div class="list-top"><div><h2>{h['compare_h2']}</h2><p class="count" id="count" aria-live="polite">{len(TOURS)} {u['results']}</p></div></div>
   <form class="filters" id="filters" onsubmit="return false">
     <label>{u['from']}<select name="from"><option value="">{u['any']}</option>{deps}</select></label>
     <label>{u['type']}<select name="type"><option value="">{u['any']}</option><option value="private">{u['private']}</option><option value="shared">{u['shared']}</option></select></label>
@@ -365,13 +419,11 @@ def home(l):
     <label class="chk"><input type="checkbox" name="grotto"> {u['f_grotto']}</label>
     <label class="chk"><input type="checkbox" name="kids"> {u['f_kids']}</label>
   </form>
-  <p class="count" id="count" aria-live="polite"></p>
-  <div class="grid" id="results"></div>
-  <noscript><div class="grid">{''.join(tour_card(l, t) for t in TOURS)}</div></noscript>
+  <div class="grid" id="results">{''.join(tour_card(l, t, 'home') for t in ranked).replace('<article class="card"', '<article class="card is-top"', 1)}</div>
   <p class="small">{u['price_note']}</p>
 </section>
 <section class="band"><div class="wrap section">
-  <h2>{h['live_h2']}</h2><p>{h['live_intro']}</p>
+  <h2>{h['live_h2']}</h2><p>{X[l]['live_intro']}</p>
   {widget(l, h['live_q'], 'home-widget', 6)}
 </div></section>
 <section class="wrap section">
@@ -383,10 +435,7 @@ def home(l):
 </section>
 <section class="wrap section">{faq_html(l, h['faq'])}</section>
 <section class="wrap section wa-box"><h2>{u['wa_h2']}</h2><p>{u['wa_p']}</p>
-  <a class="btn btn-wa" target="_blank" rel="noopener" href="{esc(wa_link(l))}">{u['ask_wa']}</a></section>
-<script type="application/json" id="tour-data">{json.dumps(data, ensure_ascii=False)}</script>
-<script type="application/json" id="ui-data">{json.dumps({k: u[k] for k in ['from', 'duration', 'typical_price', 'details', 'private', 'shared', 'results', 'no_results', 'our_score', 'book_now', 'compare_prices', 'via']}, ensure_ascii=False)}</script>
-<script type="application/json" id="grotto-label">{json.dumps(L['stops']['grotto'], ensure_ascii=False)}</script>'''
+  <a class="btn btn-wa" target="_blank" rel="noopener" href="{esc(wa_link(l))}">{u['ask_wa']}</a></section>'''
     sch = [{"@type": "ItemList", "name": h['compare_h2'], "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "url": absu(url(l, 'tour', t['id'])), "name": L['tours'][t['id']]['name']}
         for i, t in enumerate(sorted(TOURS, key=overall, reverse=True))]}, faq_schema(h['faq'])]
@@ -409,7 +458,7 @@ def best(l):
         blocks += f'''<article class="rank-item" id="{t['id']}">
   <a class="card-img {cls}"{style} href="{url(l, 'tour', t['id'])}" aria-label="{esc(tt['name'])}"></a>
   <div class="rank-body">
-  <h3><span class="rank">#{i+1}</span> {esc(tt['name'])} <span class="score">{overall(t):.1f}</span></h3>
+  <h3><span class="rank">#{i+1}</span> {esc(tt['name'])} <span class="score" title="{score_word(l, overall(t))}">{overall(t):.1f}</span></h3>
   <p class="verdict"><b>{u['best_for']}:</b> {esc(tt['best_for'])}</p>
   <p>{tt['long']}</p>
   <div class="two"><div><h4>{u['why_we_like']}</h4><ul>{''.join(f'<li>{esc(x)}</li>' for x in tt['highlights'])}</ul></div>
@@ -425,7 +474,7 @@ def best(l):
 <div class="table-wrap"><table class="rank-table"><thead><tr><th>#</th><th>{u['tour']}</th>{heads}<th>{u['overall']}</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="small">{b['method_short']}</p>
 {blocks}
-<h2>{b['live_h2']}</h2><p>{b['live_p']}</p>
+<h2>{b['live_h2']}</h2><p>{X[l]['live_intro']}</p>
 {widget(l, b['live_q'], 'best-widget', 6)}
 <div class="prose">{b['body']}</div>
 {faq_html(l, b['faq'])}
@@ -447,7 +496,9 @@ def tour_page(l, t):
     scores = ''.join(f'<li><span>{esc(L["criteria"][c])}</span>{score_bar(t["scores"][c])}</li>' for c, _ in CRITERIA)
     rel_guides = [g for g in GUIDES if t['id'] in g['tours']][:4]
     rel = ''.join(f'<li><a href="{url(l, "guide", g["id"])}">{esc(L["guides"][g["id"]]["nav"])}</a></li>' for g in rel_guides)
-    others = ''.join(tour_card(l, o) for o in TOURS if o['id'] in t['related'])
+    others = ''.join(tour_card(l, o, 'similar') for o in TOURS if o['id'] in t['related'])
+    buy_btn = ''.join(f'<a class="btn btn-primary btn-partner" rel="sponsored nofollow noopener" target="_blank" href="{esc(h_)}">{X[l]["check"]}{ICON["out"]}</a>'
+                      for _, h_ in partner_links(l, t['q'], 'tour-' + t['id'], t['id'])[:1])
     pcls, pstyle, pe = photo_attrs(t['id'])
     banner = f'<div class="tour-banner"{pstyle}>{credit_html(pe)}</div>' if pe else ''
     body = f'''<div class="wrap section">{crumbs}
@@ -455,11 +506,11 @@ def tour_page(l, t):
 <div class="tour-head"><div>
 <h1>{esc(tt['name'])}</h1>
 <p class="lead">{esc(tt['short'])}</p></div>
-<div class="score-big" title="{u['our_score']}"><b>{overall(t):.1f}</b><span>{u['our_score']}</span></div></div>
-<section class="photos"><h2>{u['live_options']}</h2><p>{u['live_options_p']}</p>
-{widget(l, t['q'], 'tour-' + t['id'], 3, t['id'])}</section>
+<div class="score-big" title="{u['our_score']}"><span>{score_word(l, overall(t))}<small>{X[l]['score_short']}</small></span><b>{overall(t):.1f}</b></div></div>
 <div class="tour-grid">
 <div>
+  <section class="photos"><h2>{u['live_options']}</h2><p>{u['live_options_p']}</p>
+  {widget(l, t['q'], 'tour-' + t['id'], 3, t['id'])}</section>
   <div id="map" class="map" data-route='{json.dumps([[r["lat"], r["lng"], r["name"] if r["stop"] else ""] for r in route], ensure_ascii=False)}' aria-label="{esc(u['map_label'])}">{route_svg(route)}</div>
   <p class="small">{u['map_note']}</p>
   <h2>{u['route']}</h2><ol class="stops">{stops_list}</ol>
@@ -468,14 +519,16 @@ def tour_page(l, t):
   <div><h3>{u['watch_out']}</h3><ul>{''.join(f'<li>{esc(x)}</li>' for x in tt['watch'])}</ul></div></div>
 </div>
 <aside class="side">
-  <div class="box"><h2>{u['key_facts']}</h2><ul class="facts">
+  <div class="box buy">{price_html(l, t)}
+    {buy_btn}
+    <ul class="facts">
     <li><span>{u['type']}</span>{u['private'] if t['private'] else u['shared']}</li>
     <li><span>{u['from']}</span>{esc(', '.join(L['stops'][d] for d in t['from']))}</li>
     <li><span>{u['duration']}</span>{dur(l, *t['hours'])}</li>
     <li><span>{u['typical_price']}</span>{money(l, *t['price'])}</li>
     <li><span>{u['best_for']}</span>{esc(tt['best_for'])}</li></ul>
     <p class="small">{u['price_note']}</p>
-    {cta_row(l, t, 'tour-' + t['id'])}
+    <a class="wa-link" rel="noopener" target="_blank" href="{esc(wa_link(l, tt['name']))}">{u['ask_wa']}</a>
   </div>
   <div class="box"><h2>{u['our_rating']}</h2><ul class="scores">{scores}</ul>
     <p class="small"><a href="{url(l, 'about')}">{u['how_we_rate']}</a></p></div>
@@ -485,6 +538,7 @@ def tour_page(l, t):
 {faq_html(l, tt['faq']) if tt.get('faq') else ''}
 <h2>{u['similar']}</h2><div class="grid">{others}</div>
 </div>
+<div class="buybar">{price_html(l, t)}{buy_btn}</div>
 <link rel="stylesheet" href="/assets/leaflet/leaflet.css">
 <script src="/assets/leaflet/leaflet.js" defer></script>'''
     sch = [bsch, {"@type": "TouristTrip", "name": tt['name'], "description": tt['short'], "inLanguage": l,
@@ -503,7 +557,7 @@ def tour_page(l, t):
 def guide_page(l, g):
     L = C[l]; u = L['ui']; gg = L['guides'][g['id']]
     crumbs, bsch = breadcrumbs(l, [(u['nav_guides'], url(l, 'guides')), (gg['nav'], url(l, 'guide', g['id']))])
-    cards = ''.join(tour_card(l, t) for t in TOURS if t['id'] in g['tours'])
+    cards = ''.join(tour_card(l, t, 'guide-' + g['id']) for t in TOURS if t['id'] in g['tours'])
     others = ''.join(f'<li><a href="{url(l, "guide", o["id"])}">{esc(L["guides"][o["id"]]["nav"])}</a></li>'
                      for o in GUIDES if o['id'] != g['id'])
     body = f'''<div class="wrap section narrow">{crumbs}
