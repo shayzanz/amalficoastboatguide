@@ -18,13 +18,13 @@ L = {
     'nav_guides': 'Ratgeber', 'nav_contact': 'Kontakt', 'nav_about': 'So bewerten wir', 'nav_privacy': 'Datenschutz & Cookies',
     'site': 'Seite', 'language': 'Sprache', 'cookie_settings': 'Cookie-Einstellungen', 'updated': 'Aktualisiert',
     'footer_about': 'Ein unabhängiger Vergleichsratgeber für Bootstouren an der Amalfiküste und nach Capri. Wir erklären die Möglichkeiten, bewerten sie offen und verlinken zu seriösen Buchungspartnern.',
-    'disclosure': 'Einige Links sind Affiliate-Links (GetYourGuide, Viator): Wenn du buchst, erhalten wir eventuell eine Provision, ohne Mehrkosten für dich. Unsere Bewertungen ändert das nie.',
+    'disclosure': 'Einige Links sind Affiliate-Links: Wenn du buchst, erhalten wir eventuell eine Provision, ohne Mehrkosten für dich. Unsere Bewertungen ändert das nie.',
     'how_we_rate': 'So bewerten wir', 'wa_short': 'Frag uns', 'wa_msg': 'Hallo! Ich hätte gern Hilfe bei der Wahl einer Bootstour an der Amalfiküste',
-    'consent_text': 'Wir nutzen Cookies für Besuchsstatistiken (Google Analytics) und um Live-Touren von GetYourGuide anzuzeigen. Akzeptiere, um sie zu erlauben, oder surfe ohne weiter.',
+    'consent_text': 'Wir nutzen Cookies für Besuchsstatistiken (Google Analytics) und um Live-Touren unserer Buchungspartner anzuzeigen. Akzeptiere, um sie zu erlauben, oder surfe ohne weiter.',
     'consent_yes': 'Akzeptieren', 'consent_no': 'Nein, danke',
-    'widget_consent': 'Hier erscheinen Touren, Preise und verifizierte Kundenbewertungen von GetYourGuide, sobald du deren Cookies akzeptierst.',
-    'widget_show': 'Live-Touren anzeigen', 'open_gyg': 'Auf GetYourGuide öffnen',
-    'check_gyg': 'Preise bei GetYourGuide', 'check_viator': 'Bei Viator vergleichen', 'ask_wa': 'Per WhatsApp fragen',
+    'widget_consent': 'Hier erscheinen Touren, Preise und verifizierte Kundenbewertungen, sobald du deren Cookies akzeptierst.',
+    'widget_show': 'Live-Touren anzeigen', 'open_gyg': 'Touren und Preise ansehen',
+    'check_gyg': 'Preise ansehen', 'check_viator': 'Preise vergleichen', 'ask_wa': 'Per WhatsApp fragen',
     'per_person': 'pro Person', 'per_boat': 'pro Boot', 'hours': 'Std.', 'private': 'Privat', 'shared': 'Gruppe',
     'our_score': 'Unsere redaktionelle Note von 10', 'from': 'Ab', 'duration': 'Dauer', 'typical_price': 'Üblicher Preis',
     'details': 'Route & Details', 'details_map': 'Karte & Details', 'faq': 'Häufige Fragen',
@@ -39,7 +39,7 @@ L = {
     'map_label': 'Karte der Bootsroute', 'map_note': 'Ungefähre Route. Der Skipper passt sie an Seegang und Zeitplan an.',
     'route': 'Typische Route', 'key_facts': 'Auf einen Blick', 'our_rating': 'Unsere Bewertung', 'related_guides': 'Passende Ratgeber',
     'live_options': 'Live-Angebote und echte Kundenbewertungen',
-    'live_options_p': 'Buchbare Touren, angezeigt von GetYourGuide, mit verifizierten Kundenbewertungen und aktuellen Preisen.',
+    'live_options_p': 'Buchbare Touren mit verifizierten Kundenbewertungen und aktuellen Preisen.',
     'similar': 'Ähnliche Touren im Vergleich', 'byline': 'Vom Team des Amalfi Coast Boat Guide',
     'short_answer': 'Kurz gesagt:', 'tours_for_this': 'Passende Touren', 'more_guides': 'Weitere Ratgeber',
     'criteria_h': 'Unsere fünf Kriterien', 'nf_h1': 'Seite nicht gefunden', 'nf_p': 'Diese Seite ist in See gestochen. Versuch den Vergleich oder das Ranking.',
@@ -52,14 +52,14 @@ L = {
     'compare_h2': 'Bootstouren an der Amalfiküste und nach Capri vergleichen',
     'compare_intro': 'Filtere nach Abfahrtsort, Bootsart und dem, was du sehen willst. Die Noten sind unsere eigenen und werden unter <a href="{about}">So bewerten wir</a> erklärt.',
     'live_h2': 'Jetzt buchbare Touren',
-    'live_intro': 'Live-Angebote von GetYourGuide mit Preisen für deine Reisedaten und verifizierten Kundenbewertungen.',
+    'live_intro': 'Live-Angebote mit Preisen für deine Reisedaten und verifizierten Kundenbewertungen.',
     'live_q': 'Bootstour Amalfiküste',
     'guides_h2': 'Deinen Bootstag planen',
     'body': '''<h2>So funktionieren Bootstouren an der Amalfiküste</h2>
 <p>Fast jeder Bootstag hier ist eine Variante von zwei Routen. Die erste führt nach Westen bis <b>Capri</b>: vorbei an den Li-Galli-Inseln und der Punta Campanella, einmal rund um die Insel (Faraglioni-Felsen, Grüne und Weiße Grotte, der Leuchtturm Punta Carena, die <b>Blaue Grotte</b>, wenn sie geöffnet ist) und ein paar Stunden an Land. Die zweite bleibt <b>an der Küste selbst</b>: Positano, Praiano, der Fjord von Furore, die Smaragdgrotte, Amalfi und Atrani, mit Badestopps in Buchten, die man über die Straße nicht erreicht.</p>
 <p>Wirklich entscheiden musst du drei Dinge. <b>Gruppe oder privat</b>: Ein Platz auf einer Gruppentour kostet pro Person viel weniger, ein Privatboot lässt dich das Tempo bestimmen und ist für Gruppen ab sechs Personen pro Kopf oft kaum teurer. <b>Wo du startest</b>: Sorrent liegt Capri am nächsten, Positano ist der klassische Mittelweg, ab Amalfi kommt pro Strecke etwa eine Stunde Fahrt hinzu. <b>Wie lange</b>: zwei Stunden zum Sonnenuntergang, ein halber Tag an der Küste oder ein ganzer Tag auf Capri.</p>
 <h2>Warum es diesen Ratgeber gibt</h2>
-<p>Die Suchergebnisse sind voller nahezu identischer Angebote. Wir ordnen sie den acht Tourarten zu, die es wirklich gibt, erklären, was jede beinhaltet, bewerten sie nach fünf veröffentlichten Kriterien und zeigen die Route auf einer Karte. Wir schreiben keine erfundenen Bewertungen: Kundenbewertungen, die du siehst, stammen direkt von GetYourGuide.</p>''',
+<p>Die Suchergebnisse sind voller nahezu identischer Angebote. Wir ordnen sie den acht Tourarten zu, die es wirklich gibt, erklären, was jede beinhaltet, bewerten sie nach fünf veröffentlichten Kriterien und zeigen die Route auf einer Karte. Wir schreiben keine erfundenen Bewertungen: Kundenbewertungen, die du siehst, stammen direkt aus verifizierten Buchungen.</p>''',
     'faq': [
         ('Welche ist die beste Bootstour an der Amalfiküste?', 'Für den ersten Besuch bietet eine Capri-Bootstour in kleiner Gruppe ab Positano die beste Mischung aus Sehenswürdigkeiten, Badestopps und Preis. Familien und Gruppen ab sechs Personen fahren mit einem Privatboot meist besser. Siehe unser <a href="{best}">komplettes Ranking</a>.'),
         ('Was kostet eine Bootstour an der Amalfiküste?', 'Ganztägige Gruppentouren nach Capri kosten je nach Abfahrtsort und Saison meist 80–180 € pro Person. Privatboote beginnen bei etwa 450 € für ein paar Stunden an der Küste und erreichen 900–2.200 € pro Boot für einen ganzen Tag nach Capri. Details im <a href="{guide:prices}">Preis-Ratgeber</a>.'),
@@ -73,7 +73,7 @@ L = {
     'h1': 'Die besten Bootstouren an der Amalfiküste und nach Capri',
     'lead': 'Wir haben die acht buchbaren Arten von Bootstouren an der Amalfiküste nach fünf Kriterien bewertet. Hier das Ranking, für wen sich jede Tour eignet und worauf man achten sollte.',
     'method_short': 'Die Noten von 10 sind redaktionelle Einschätzungen auf Basis von Routen, Leistungen, üblichen Gruppengrößen und Preisen aus vielen Angeboten, gewichtet wie auf unserer Methodenseite erklärt. Es sind keine Kundenbewertungen.',
-    'live_h2': 'Verifizierte Kundenbewertungen', 'live_p': 'Du willst wissen, was Reisende sagen? Diese Live-Angebote von GetYourGuide zeigen verifizierte Bewertungen und Preise für deine Reisedaten.',
+    'live_h2': 'Verifizierte Kundenbewertungen', 'live_p': 'Du willst wissen, was Reisende sagen? Diese Live-Angebote zeigen verifizierte Bewertungen und Preise für deine Reisedaten.',
     'live_q': 'Bootstour Capri',
     'body': '''<h2>In einer Minute entscheiden</h2>
 <ul><li><b>Erster Besuch, normales Budget:</b> Gruppentour nach Capri ab deinem Urlaubsort.</li>
@@ -81,7 +81,7 @@ L = {
 <li><b>Nur ein freier Abend:</b> die Sonnenuntergangsfahrt ab Positano.</li>
 <li><b>Schon auf Capri:</b> die Inselrundfahrt ab Marina Grande, danach Mittagessen an Land.</li></ul>''',
     'faq': [
-        ('Beruht dieses Ranking auf Bewertungen?', 'Nein. Es sind redaktionelle Noten nach fünf veröffentlichten Kriterien. Kundenbewertungen erscheinen getrennt in den GetYourGuide-Angeboten und stammen aus verifizierten Buchungen.'),
+        ('Beruht dieses Ranking auf Bewertungen?', 'Nein. Es sind redaktionelle Noten nach fünf veröffentlichten Kriterien. Kundenbewertungen erscheinen getrennt in den Live-Angeboten und stammen aus verifizierten Buchungen.'),
         ('Capri oder Amalfiküste per Boot, was ist besser?', 'Capri hat die berühmteren Sehenswürdigkeiten (Faraglioni, Blaue Grotte) und man geht an Land. Die Küstenroute ist ruhiger, kürzer und besser zum Baden in stillen Buchten. Mit nur einem Tag wählen die meisten Capri.'),
         ('Welche Tour eignet sich für die Flitterwochen?', 'Ein Privatboot, entweder ein ganzer Tag nach Capri oder ein halber Tag an der Küste mit Sonnenuntergang vor Positano.'),
     ],
@@ -371,7 +371,7 @@ L = {
 <h2>Was wir bewerten</h2>
 <p>Wir bewerten keine einzelnen Angebote, die sich jede Woche ändern. Wir bewerten die <b>acht Arten von Bootstouren</b>, die es an der Amalfiküste und auf Capri tatsächlich gibt, anhand ihrer Routen, üblichen Leistungen, Gruppengrößen und Preisspannen aus vielen Angeboten. Jede Art erhält in fünf Kriterien eine Note von 10, die mit festen Gewichten kombiniert werden.</p>
 <h2>Keine erfundenen Bewertungen</h2>
-<p>Wir schreiben oder erfinden niemals Kundenbewertungen. Wo du Kundenbewertungen siehst, stammen sie direkt aus den Live-Angeboten von GetYourGuide zu verifizierten Buchungen.</p>
+<p>Wir schreiben oder erfinden niemals Kundenbewertungen. Wo du Kundenbewertungen siehst, stammen sie direkt aus den Live-Angeboten unserer Partner zu verifizierten Buchungen.</p>
 <h2>Wie wir Geld verdienen</h2>
 <p>Einige Links sind Affiliate-Links zu GetYourGuide und Viator. Wenn du darüber buchst, erhalten wir eventuell eine Provision, ohne Mehrkosten für dich. Provisionen ändern niemals unsere Noten oder das Ranking. Fotos stammen von Unsplash oder aus den Widgets unserer Partner.</p>
 <h2>Korrekturen</h2>
@@ -409,7 +409,7 @@ L['home'].update({
 <p>Die zweite bleibt <b>an der Küste</b>. Positano vom Wasser aus, Praiano, der Fjord von Furore mit seiner Brücke, die Smaragdgrotte, Amalfi und gleich daneben das winzige Atrani. Kürzer, ruhiger, mehr Baden.</p>
 <p>Danach kommt es darauf an, wer an Bord ist und wie viel Zeit du hast. Zwei Leute mit normalem Budget sind auf einem Gruppenboot gut aufgehoben. Eine Familie mit fünf Personen, oder wer etwas feiert, sollte sich zumindest einen Preis für einen privaten Gozzo geben lassen. Der Unterschied ist oft kleiner als gedacht.</p>
 <h2>Zu den Noten</h2>
-<p>Wir bewerten Tourarten, nicht einzelne Angebote, nach den Kriterien auf unserer <a href="{about}">Methodenseite</a>. Wir schreiben keine Bewertungen. Die Kundenbewertungen in den GetYourGuide-Kästen stammen aus deren verifizierten Buchungen.</p>''',
+<p>Wir bewerten Tourarten, nicht einzelne Angebote, nach den Kriterien auf unserer <a href="{about}">Methodenseite</a>. Wir schreiben keine Bewertungen. Die Kundenbewertungen in den Live-Angeboten stammen aus verifizierten Buchungen.</p>''',
 })
 L['best'].update({
     'lead': 'Acht Arten von Bootstagen in einer Rangliste. Die Noten sind unsere, die Begründung steht jeweils darunter.',
@@ -426,7 +426,7 @@ L['about']['body'] = '''<p>amalficoastboatguide.com ist eine kleine, unabhängig
 <h2>Was wir bewerten</h2>
 <p>Angebote ändern sich jede Woche, deshalb bewerten wir sie nicht einzeln. Wir bewerten die acht Tourarten, die es an der Amalfiküste und rund um Capri tatsächlich gibt, und schauen dabei auf Route, übliche Leistungen, typische Gruppengröße und die Preise aus vielen Angeboten. Jede Art bekommt in fünf Kriterien eine Note von 10, eine feste Gewichtung macht daraus eine Gesamtnote.</p>
 <h2>Bewertungen</h2>
-<p>Wir schreiben oder erfinden keine Kundenbewertungen. Kundenbewertungen auf dieser Seite stammen nur aus den Live-Angeboten von GetYourGuide und gehören zu echten Buchungen.</p>
+<p>Wir schreiben oder erfinden keine Kundenbewertungen. Kundenbewertungen auf dieser Seite stammen nur aus den Live-Angeboten unserer Partner und gehören zu echten Buchungen.</p>
 <h2>Geld</h2>
 <p>Einige Links sind Affiliate-Links zu GetYourGuide und Viator. Wenn du darüber buchst, bekommen wir eventuell eine Provision, du zahlst denselben Preis. An unseren Noten ändert das nichts. Fotos stammen von Unsplash oder aus den Widgets unserer Partner.</p>
 <h2>Stimmt etwas nicht?</h2>

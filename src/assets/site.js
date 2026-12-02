@@ -69,33 +69,45 @@ document.addEventListener('click',function(e){
   else if(t.closest('.js-gyg-accept'))accept();
   else if(t.closest('.js-consent-reset')){e.preventDefault();try{localStorage.removeItem(KEY)}catch(x){}if(banner)banner.hidden=false}
 });
-/* Comparator */
-var data=document.getElementById('tour-data');
-if(data){
-  var tours=JSON.parse(data.textContent),ui=JSON.parse(document.getElementById('ui-data').textContent),
-      grotto=JSON.parse(document.getElementById('grotto-label').textContent),
-      form=document.getElementById('filters'),out=document.getElementById('results'),count=document.getElementById('count');
-  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+/* Comparator: filter and sort the server-rendered cards */
+var form=document.getElementById('filters'),out=document.getElementById('results'),count=document.getElementById('count');
+if(form&&out){
+  var cards=[].slice.call(out.querySelectorAll('.card')),tpl=count?count.textContent.replace(/^\d+\s*/,''):'';
   function render(){
-    var f=new FormData(form),from=f.get('from'),type=f.get('type'),dur=f.get('dur'),sort=f.get('sort');
-    var list=tours.filter(function(t){
-      if(from&&t.from.indexOf(from)<0)return false;
-      if(type==='private'&&!t.private)return false;if(type==='shared'&&t.private)return false;
-      if(dur&&t.h1>+dur)return false;
-      if(f.get('capri')&&!t.capri)return false;if(f.get('grotto')&&!t.grotto)return false;if(f.get('kids')&&!t.kids)return false;
-      return true});
-    list.sort(function(a,b){
-      if(sort==='price')return (a.unit==='pp'?a.lo:a.lo/6)-(b.unit==='pp'?b.lo:b.lo/6);
-      if(sort==='dur')return a.h1-b.h1;return b.score-a.score});
-    count.textContent=list.length?list.length+' '+ui.results:ui.no_results;
-    out.innerHTML=list.map(function(t){
-      var tags='<span class="tag">'+esc(t.private?ui.private:ui.shared)+'</span>'+(t.capri?'<span class="tag">Capri</span>':'')+(t.grotto?'<span class="tag">'+esc(grotto)+'</span>':'');
-      return '<article class="card"><a class="card-img '+(t.img?'':t.ph)+'"'+(t.img?' style="background-image:url(\''+esc(t.img)+'\')"':'')+' href="'+t.url+'"><span class="score" title="'+esc(ui.our_score)+'">'+t.score.toFixed(1)+'</span></a><div class="card-body"><div class="card-top">'+tags+'</div>'+
-      '<h3><a href="'+t.url+'">'+esc(t.name)+'</a></h3><p>'+esc(t.short)+'</p><ul class="facts">'+
-      '<li><span>'+esc(ui.from)+'</span>'+esc(t.fromLabel)+'</li><li><span>'+esc(ui.duration)+'</span>'+esc(t.dur)+'</li><li><span>'+esc(ui.typical_price)+'</span>'+esc(t.price)+'</li></ul>'+
-      '<div class="cta-row"><a class="btn btn-ghost" href="'+t.url+'">'+esc(ui.details)+'</a>'+t.partners.slice(0,1).map(function(p,i){return '<a class="btn '+(i?'btn-secondary':'btn-primary')+' btn-partner" rel="sponsored nofollow noopener" target="_blank" href="'+esc(p[1])+'">'+esc(i?ui.compare_prices:ui.book_now)+'<small>'+esc(ui.via)+' '+esc(p[0])+'</small></a>'}).join('')+'</div></div></article>'}).join('');
+    var f=new FormData(form),from=f.get('from'),type=f.get('type'),dur=f.get('dur'),sort=f.get('sort'),n=0;
+    cards.forEach(function(c){var d=c.dataset,ok=true;
+      if(from&&d.from.split(' ').indexOf(from)<0)ok=false;
+      if(type==='private'&&d.private!=='1')ok=false;if(type==='shared'&&d.private==='1')ok=false;
+      if(dur&&+d.h>+dur)ok=false;
+      if(f.get('capri')&&d.capri!=='1')ok=false;if(f.get('grotto')&&d.grotto!=='1')ok=false;if(f.get('kids')&&d.kids!=='1')ok=false;
+      c.hidden=!ok;if(ok)n++});
+    cards.slice().sort(function(a,b){
+      if(sort==='price')return a.dataset.price-b.dataset.price;
+      if(sort==='dur')return a.dataset.h-b.dataset.h;return b.dataset.score-a.dataset.score}).forEach(function(c){out.appendChild(c)});
+    var first=null;cards.forEach(function(c){c.classList.remove('is-top')});
+    if(sort==='score'&&!from&&!type){first=out.querySelector('.card:not([hidden])');if(first)first.classList.add('is-top')}
+    if(count)count.textContent=n+' '+tpl;
   }
-  form.addEventListener('change',render);render();
+  form.addEventListener('change',render);
+  var s=document.getElementById('search');
+  if(s)s.addEventListener('submit',function(e){e.preventDefault();
+    ['from','type'].forEach(function(k){form.elements[k].value=s.elements[k].value});render();
+    document.getElementById('compare').scrollIntoView({behavior:'smooth'})});
+}
+/* Tour photo gallery from the Viator Partner API (via our Worker); keeps the stock photo if anything fails */
+var tb=document.querySelector('.tour-banner[data-vq]');
+if(tb&&window.fetch){
+  fetch('/api/viator/photos?q='+encodeURIComponent(tb.dataset.vq)+'&lang='+tb.dataset.lang).then(function(r){return r.ok?r.json():null}).then(function(d){
+    var ph=d&&d.photos||[];if(ph.length<3)return;
+    var g=document.createElement('div');g.className='gal';
+    ph.slice(0,5).forEach(function(p,i){
+      var a=document.createElement(p.url?'a':'div');
+      if(p.url){a.href=p.url;a.target='_blank';a.rel='sponsored nofollow noopener'}
+      var im=document.createElement('img');im.src=p.src;im.alt=p.title||'';im.loading=i?'lazy':'eager';im.decoding='async';
+      a.appendChild(im);g.appendChild(a)});
+    g.classList.add('gal-'+Math.min(ph.length,5));
+    tb.replaceWith(g);
+  }).catch(function(){});
 }
 /* Route map */
 var m=document.getElementById('map');

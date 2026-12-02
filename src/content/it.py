@@ -18,13 +18,13 @@ L = {
     'nav_guides': 'Guide', 'nav_contact': 'Contatti', 'nav_about': 'Come valutiamo', 'nav_privacy': 'Privacy e cookie',
     'site': 'Sito', 'language': 'Lingua', 'cookie_settings': 'Impostazioni cookie', 'updated': 'Aggiornato',
     'footer_about': 'Una guida comparativa indipendente alle gite in barca in Costiera Amalfitana e a Capri. Spieghiamo le opzioni, le valutiamo in modo trasparente e rimandiamo a partner di prenotazione affidabili.',
-    'disclosure': 'Alcuni link sono di affiliazione (GetYourGuide, Viator): se prenoti, potremmo ricevere una commissione senza costi aggiuntivi per te. Non cambia mai i nostri voti.',
+    'disclosure': 'Alcuni link sono di affiliazione: se prenoti, potremmo ricevere una commissione senza costi aggiuntivi per te. Non cambia mai i nostri voti.',
     'how_we_rate': 'Come valutiamo', 'wa_short': 'Scrivici', 'wa_msg': 'Ciao! Vorrei un aiuto per scegliere una gita in barca in Costiera Amalfitana',
-    'consent_text': 'Usiamo cookie per le statistiche delle visite (Google Analytics) e per mostrare i tour live di GetYourGuide. Accetta per attivarli, oppure continua senza.',
+    'consent_text': 'Usiamo cookie per le statistiche delle visite (Google Analytics) e per mostrare i tour live dei nostri partner di prenotazione. Accetta per attivarli, oppure continua senza.',
     'consent_yes': 'Accetto', 'consent_no': 'No, grazie',
-    'widget_consent': 'Qui compaiono tour, prezzi e valutazioni verificate dei clienti di GetYourGuide dopo che accetti i loro cookie.',
-    'widget_show': 'Mostra i tour live', 'open_gyg': 'Apri su GetYourGuide',
-    'check_gyg': 'Vedi prezzi su GetYourGuide', 'check_viator': 'Confronta su Viator', 'ask_wa': 'Chiedi su WhatsApp',
+    'widget_consent': 'Qui compaiono tour, prezzi e valutazioni verificate dei clienti dopo che accetti i loro cookie.',
+    'widget_show': 'Mostra i tour live', 'open_gyg': 'Vedi tour e prezzi',
+    'check_gyg': 'Vedi i prezzi', 'check_viator': 'Confronta i prezzi', 'ask_wa': 'Chiedi su WhatsApp',
     'per_person': 'a persona', 'per_boat': 'a barca', 'hours': 'h', 'private': 'Privata', 'shared': 'Condivisa',
     'our_score': 'Nostro voto redazionale su 10', 'from': 'Partenza', 'duration': 'Durata', 'typical_price': 'Prezzo tipico',
     'details': 'Percorso e dettagli', 'details_map': 'Mappa e dettagli', 'faq': 'Domande frequenti',
@@ -39,7 +39,7 @@ L = {
     'map_label': 'Mappa del percorso in barca', 'map_note': 'Percorso indicativo. Lo skipper lo adatta alle condizioni del mare e agli orari.',
     'route': 'Percorso tipico', 'key_facts': 'In breve', 'our_rating': 'La nostra valutazione', 'related_guides': 'Guide correlate',
     'live_options': 'Opzioni live e valutazioni reali dei clienti',
-    'live_options_p': 'Gite prenotabili mostrate da GetYourGuide, con le valutazioni verificate dei clienti e i prezzi aggiornati.',
+    'live_options_p': 'Gite prenotabili, con le valutazioni verificate dei clienti e i prezzi aggiornati.',
     'similar': 'Gite simili da confrontare', 'byline': 'A cura della redazione di Amalfi Coast Boat Guide',
     'short_answer': 'In breve:', 'tours_for_this': 'Le gite adatte', 'more_guides': 'Altre guide utili',
     'criteria_h': 'I nostri cinque criteri', 'nf_h1': 'Pagina non trovata', 'nf_p': 'Questa pagina ha preso il largo. Prova il comparatore o la classifica.',
@@ -52,14 +52,14 @@ L = {
     'compare_h2': 'Confronta le gite in barca in Costiera Amalfitana e a Capri',
     'compare_intro': 'Filtra per luogo di partenza, tipo di barca e cosa vuoi vedere. I voti sono nostri e spiegati in <a href="{about}">come valutiamo</a>.',
     'live_h2': 'Gite prenotabili adesso',
-    'live_intro': 'Annunci live di GetYourGuide, con i prezzi per le tue date e le valutazioni verificate dei clienti.',
+    'live_intro': 'Annunci live con i prezzi per le tue date e le valutazioni verificate dei clienti.',
     'live_q': 'gita in barca Costiera Amalfitana',
     'guides_h2': 'Organizza la tua giornata in barca',
     'body': '''<h2>Come funzionano le gite in barca in Costiera</h2>
 <p>Quasi tutte le giornate in barca sono una variante di due percorsi. Il primo va verso ovest fino a <b>Capri</b>: si passa davanti alle isole Li Galli e a Punta Campanella, si fa il giro dell'isola (Faraglioni, Grotta Verde e Grotta Bianca, il faro di Punta Carena, la <b>Grotta Azzurra</b> quando è aperta) e si scende a terra per qualche ora. Il secondo resta sulla <b>costa</b>: Positano, Praiano, il fiordo di Furore, la Grotta dello Smeraldo, Amalfi e Atrani, con soste bagno in calette che non si raggiungono dalla strada.</p>
 <p>Le scelte vere sono tre. <b>Condivisa o privata</b>: un posto in una gita condivisa costa molto meno a persona, una barca privata ti lascia decidere i tempi e per gruppi da sei in su spesso costa quasi uguale a testa. <b>Da dove parti</b>: Sorrento è la più vicina a Capri, Positano è il classico punto di mezzo, da Amalfi si aggiunge circa un'ora di navigazione per tratta. <b>Quanto tempo</b>: due ore al tramonto, mezza giornata in costiera o una giornata intera a Capri.</p>
 <h2>Perché esiste questa guida</h2>
-<p>I risultati di ricerca sono pieni di annunci quasi identici. Noi li raggruppiamo negli otto tipi di gita che esistono davvero, spieghiamo cosa include ciascuno, li valutiamo con cinque criteri pubblici e mostriamo il percorso su una mappa. Non scriviamo recensioni false: le valutazioni dei clienti che vedi arrivano direttamente da GetYourGuide.</p>''',
+<p>I risultati di ricerca sono pieni di annunci quasi identici. Noi li raggruppiamo negli otto tipi di gita che esistono davvero, spieghiamo cosa include ciascuno, li valutiamo con cinque criteri pubblici e mostriamo il percorso su una mappa. Non scriviamo recensioni false: le valutazioni dei clienti che vedi arrivano direttamente da prenotazioni verificate.</p>''',
     'faq': [
         ('Qual è la gita in barca migliore in Costiera Amalfitana?', 'Per chi viene la prima volta, una gita a Capri in piccolo gruppo da Positano offre il miglior equilibrio tra luoghi, soste bagno e prezzo. Famiglie e gruppi da sei persone in su di solito stanno meglio con una barca privata. Vedi la <a href="{best}">classifica completa</a>.'),
         ('Quanto costa una gita in barca in Costiera Amalfitana?', 'Le gite condivise di un giorno a Capri costano in genere 80–180 € a persona, a seconda del porto di partenza e della stagione. Le barche private partono da circa 450 € per qualche ora in costiera e arrivano a 900–2.200 € a barca per una giornata a Capri. Dettagli nella <a href="{guide:prices}">guida ai prezzi</a>.'),
@@ -73,7 +73,7 @@ L = {
     'h1': 'Le migliori gite in barca in Costiera Amalfitana e a Capri',
     'lead': 'Abbiamo valutato gli otto tipi di gita in barca prenotabili in Costiera Amalfitana con cinque criteri. Ecco la classifica, a chi si adatta ogni gita e cosa sapere prima.',
     'method_short': 'I voti su 10 sono giudizi redazionali basati su percorsi, servizi inclusi, dimensione tipica dei gruppi e prezzi rilevati sugli annunci, pesati come spiegato nella pagina sul metodo. Non sono recensioni di clienti.',
-    'live_h2': 'Valutazioni verificate dei clienti', 'live_p': 'Vuoi sapere cosa dicono i viaggiatori? Questi annunci live di GetYourGuide mostrano le valutazioni verificate e i prezzi per le tue date.',
+    'live_h2': 'Valutazioni verificate dei clienti', 'live_p': 'Vuoi sapere cosa dicono i viaggiatori? Questi annunci live mostrano le valutazioni verificate e i prezzi per le tue date.',
     'live_q': 'gita in barca Capri',
     'body': '''<h2>Come scegliere in un minuto</h2>
 <ul><li><b>Prima volta, budget normale:</b> gita condivisa a Capri dal tuo paese di soggiorno.</li>
@@ -81,7 +81,7 @@ L = {
 <li><b>Hai solo una sera libera:</b> la gita al tramonto da Positano.</li>
 <li><b>Sei già a Capri:</b> il giro dell'isola da Marina Grande, poi pranzo a terra.</li></ul>''',
     'faq': [
-        ('Questa classifica si basa sulle recensioni?', 'No. Sono voti redazionali costruiti su cinque criteri pubblici. Le valutazioni dei clienti compaiono separatamente negli annunci di GetYourGuide, che provengono da prenotazioni verificate.'),
+        ('Questa classifica si basa sulle recensioni?', 'No. Sono voti redazionali costruiti su cinque criteri pubblici. Le valutazioni dei clienti compaiono separatamente negli annunci live, che provengono da prenotazioni verificate.'),
         ('Meglio Capri o la Costiera in barca?', 'Capri ha i luoghi più famosi (Faraglioni, Grotta Azzurra) e permette di scendere a terra. Il giro in costiera è più tranquillo, più breve e migliore per fare il bagno in calette isolate. Con un solo giorno, la maggior parte sceglie Capri.'),
         ('Qual è la gita migliore per un viaggio di nozze?', 'Una barca privata: una giornata a Capri oppure mezza giornata in costiera finendo al tramonto davanti a Positano.'),
     ],
@@ -394,7 +394,7 @@ L = {
 <h2>Cosa valutiamo</h2>
 <p>Non valutiamo singoli annunci che cambiano ogni settimana. Valutiamo gli <b>otto tipi di gita in barca</b> che esistono davvero in Costiera Amalfitana e a Capri, in base a percorsi, servizi tipici inclusi, dimensione dei gruppi e fasce di prezzo rilevate su molti annunci. Ogni tipo riceve un voto su 10 per cinque criteri, combinati con pesi fissi.</p>
 <h2>Nessuna recensione falsa</h2>
-<p>Non scriviamo né inventiamo recensioni di clienti. Dove vedi valutazioni dei clienti, provengono direttamente dagli annunci live di GetYourGuide relativi a prenotazioni verificate.</p>
+<p>Non scriviamo né inventiamo recensioni di clienti. Dove vedi valutazioni dei clienti, provengono direttamente dagli annunci live dei nostri partner relativi a prenotazioni verificate.</p>
 <h2>Come guadagniamo</h2>
 <p>Alcuni link sono di affiliazione con GetYourGuide e Viator. Se prenoti tramite questi link potremmo ricevere una commissione, senza costi aggiuntivi per te. Le commissioni non cambiano mai i nostri voti o la classifica. Le foto provengono da Unsplash o dai widget dei nostri partner.</p>
 <h2>Correzioni</h2>
@@ -432,7 +432,7 @@ L['home'].update({
 <p>Il secondo resta sulla <b>costa</b>. Positano dal mare, Praiano, il fiordo di Furore con il suo ponte, la Grotta dello Smeraldo, Amalfi e la piccolissima Atrani accanto. Più breve, più tranquillo, più bagni.</p>
 <p>Il resto dipende da chi c'è a bordo e da quanto tempo hai. Due persone con un budget normale stanno benissimo su una barca condivisa. Una famiglia di cinque, o chi festeggia qualcosa, dovrebbe almeno chiedere il prezzo di un gozzo privato: spesso la differenza è minore di quanto si pensi.</p>
 <h2>Sui voti</h2>
-<p>Valutiamo i tipi di gita, non i singoli annunci, con i criteri spiegati nella <a href="{about}">pagina sul metodo</a>. Non scriviamo recensioni. Le valutazioni dei clienti nei riquadri di GetYourGuide vengono dalle loro prenotazioni verificate.</p>''',
+<p>Valutiamo i tipi di gita, non i singoli annunci, con i criteri spiegati nella <a href="{about}">pagina sul metodo</a>. Non scriviamo recensioni. Le valutazioni dei clienti negli annunci live vengono da prenotazioni verificate.</p>''',
 })
 L['best'].update({
     'lead': 'Otto tipi di giornata in barca, in classifica. I voti sono nostri e le ragioni sono scritte sotto ognuno.',
@@ -449,7 +449,7 @@ L['about']['body'] = '''<p>amalficoastboatguide.com è un piccolo sito indipende
 <h2>Cosa valutiamo</h2>
 <p>Gli annunci cambiano ogni settimana, quindi non li valutiamo uno per uno. Valutiamo gli otto tipi di gita che esistono davvero in Costiera e intorno a Capri, guardando il percorso, cosa è incluso di solito, la dimensione tipica dei gruppi e i prezzi che vediamo su molti annunci. Ogni tipo riceve un voto su 10 per cinque criteri, e un peso fisso li combina in un unico voto.</p>
 <h2>Recensioni</h2>
-<p>Non scriviamo né inventiamo recensioni. Le valutazioni dei clienti su questo sito arrivano solo dagli annunci live di GetYourGuide, legati a prenotazioni reali.</p>
+<p>Non scriviamo né inventiamo recensioni. Le valutazioni dei clienti su questo sito arrivano solo dagli annunci live dei nostri partner, legati a prenotazioni reali.</p>
 <h2>Soldi</h2>
 <p>Alcuni link sono di affiliazione verso GetYourGuide e Viator. Se prenoti da lì potremmo ricevere una commissione e tu paghi lo stesso prezzo. Questo non cambia i nostri voti. Le foto vengono da Unsplash o dai widget dei partner.</p>
 <h2>Qualcosa non torna?</h2>
