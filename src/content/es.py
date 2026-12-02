@@ -121,13 +121,29 @@ L = {
     'best_for': 'quien se aloja en Sorrento o llega desde Nápoles'},
  'coast-sorrento': {
     'slug': 'excursion-en-barco-costa-amalfitana-desde-sorrento', 'name': 'Excursión en barco por la Costa Amalfitana desde Sorrento (Positano y Amalfi)',
-    'title': 'Excursión en barco desde Sorrento a Positano y Amalfi',
-    'desc': 'Día en barco desde Sorrento por la Costa Amalfitana con paradas en Positano y Amalfi: mapa, horarios, rango de precios y consejos.',
     'short': 'Olvídate de la carretera de la costa: en barco a Positano y Amalfi con tiempo libre en ambos.',
     'long': '<p>El barco dobla Punta Campanella y sigue la costa hacia el este, pasando por Nerano y las islas Li Galli hasta Positano, donde normalmente hay tiempo para bajar. Luego continúa frente a Praiano y el fiordo de Furore hasta Amalfi para comer y visitar la catedral. La vuelta sigue la misma ruta con una parada para bañarse.</p><p>Sustituye la famosa pero saturada carretera de la costa por un día mucho más relajado y es la mejor forma de ver las casas de Positano desde el ángulo de las postales.</p>',
     'highlights': ['Evita el tráfico de la carretera costera', 'Tiempo libre en Positano y Amalfi', 'Vistas de postal desde el mar'],
     'watch': ['Larga navegación si el mar está movido', 'No incluye Capri', 'Paradas cortas si el barco va con retraso'],
-    'best_for': 'quien se aloja en Sorrento y quiere ver Positano y Amalfi'},
+    'best_for': 'quien se aloja en Sorrento y quiere ver Positano y Amalfi',
+    'title': 'Paseo en barco desde Sorrento a Positano y Amalfi (2027): horarios y precio',
+    'desc': 'Excursión en barco desde Sorrento por la Costa Amalfitana: horario del día, paradas en Positano y Amalfi, unos 90–160 € por persona, qué incluye y consejos.',
+    'more': '''<h3>Cómo es el día</h3>
+<table><thead><tr><th>Hora</th><th>Qué pasa</th></tr></thead><tbody>
+<tr><td>8:30–9:00</td><td>Embarque en el puerto de Sorrento (Marina Piccola)</td></tr>
+<tr><td>9:00–10:30</td><td>Punta Campanella, Nerano y Li Galli, primer baño</td></tr>
+<tr><td>10:30–12:00</td><td>Tiempo libre en Positano</td></tr>
+<tr><td>12:00–15:30</td><td>Praiano, fiordo de Furore y Amalfi para comer y ver la catedral</td></tr>
+<tr><td>15:30–17:30</td><td>Vuelta a Sorrento, a menudo con otro baño</td></tr>
+</tbody></table>
+<p>Los horarios cambian media hora según la empresa. Algunas hacen primero Amalfi y paran en Positano a la vuelta.</p>
+<h3>Precio y qué incluye</h3>
+<p>En barco compartido se pagan unos 90–160 € por persona. Suelen estar incluidos el patrón, el combustible, agua y un refresco, y a menudo gafas de buceo. La comida en Amalfi va aparte. Un barco privado para el mismo día cuesta más o menos 700–1.400 € por barco: a partir de seis personas el precio por cabeza se acerca al compartido.</p>
+<h3>¿Barco o autobús?</h3>
+<p>El autobús SITA de Sorrento a Amalfi cuesta pocos euros, pero en verano puede tardar dos horas, muchas veces de pie y con curvas. En barco ves Positano desde el mar y te bañas por el camino. Si prefieres Capri, mira la <a href="{tour:capri-sorrento}">excursión a Capri desde Sorrento</a>; todas las opciones están en la <a href="{guide:from-sorrento}">guía de excursiones desde Sorrento</a>.</p>''',
+    'faq': [('¿Cuánto dura el paseo en barco desde Sorrento a Positano y Amalfi?', 'Unas 7–8 horas, con tiempo libre en Positano y en Amalfi y una o dos paradas para bañarse.'),
+            ('¿Cuánto cuesta una excursión en barco desde Sorrento?', 'En barco compartido unos 90–160 € por persona por la costa y 80–150 € a Capri. Un barco privado cuesta aproximadamente 700–1.400 € por barco.'),
+            ('¿Es mejor ir en barco o en autobús de Sorrento a Amalfi?', 'El autobús es más barato pero en verano es lento y va lleno. El barco cuesta más pero incluye baños y la vista de Positano desde el mar.')]},
  'private-capri': {
     'slug': 'excursion-en-barco-privado-a-capri', 'name': 'Excursión en barco privado a Capri',
     'title': 'Barco privado a Capri desde Positano, Amalfi o Sorrento',
