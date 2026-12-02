@@ -300,7 +300,7 @@ L = {
  'prices': {
     'slug': 'bootstour-amalfikueste-preise', 'nav': 'Preise für Bootstouren',
     'teaser': 'Was Bootstouren 2027 kosten und wovon der Preis abhängt.',
-    'title': 'Preise Bootstouren Amalfiküste 2027: Gruppe, privat, Capri',
+    'title': 'Bootstour Amalfiküste: Preise 2027 für Gruppe, Privatboot und Capri',
     'desc': 'Was Bootstouren an der Amalfiküste und nach Capri kosten: Gruppentouren pro Person, Privatboote pro Tag, Extras wie die Blaue Grotte und Spartipps.',
     'h1': 'Was kostet eine Bootstour an der Amalfiküste?', 'lead': 'Übliche Preisspannen aus den Angeboten, was enthalten ist und welche Extras oft vergessen werden.',
     'answer': 'Ganztägige Gruppentouren nach Capri kosten meist 80–180 € pro Person. Privatboote kosten an der Küste etwa 450–1.500 € und für einen ganzen Capri-Tag 900–2.200 € pro Boot. Kurze Sonnenuntergangsfahrten liegen bei etwa 50–95 € pro Person.',
@@ -321,8 +321,22 @@ L = {
 <h2>Extras einplanen</h2>
 <p>Eintritt in die Blaue Grotte (vor Ort), Standseilbahn auf Capri, Mittagessen an Land, Ticket für die Smaragdgrotte, Trinkgeld für die Crew und bei Privatbooten eventuell Treibstoff und Hafengebühren.</p>
 <h2>So sparst du</h2>
-<p>In der Nebensaison reisen, für Capri ab Sorrent starten, ein Privatboot mit Freunden teilen und früh stornierbare Angebote buchen, bevor die besten Boote ausgebucht sind.</p>''',
-    'faq': [('Ist es günstiger, Bootstouren direkt in Positano zu buchen?', 'Manchmal am selben Tag, aber in der Hochsaison sind die besten Boote ausgebucht. Online mit kostenloser Stornierung buchen sichert dir den Platz.'),
+<p>In der Nebensaison reisen, für Capri ab Sorrent starten, ein Privatboot mit Freunden teilen und früh stornierbare Angebote buchen, bevor die besten Boote ausgebucht sind.</p>
+<h2>Was kostet ein Privatboot pro Person?</h2>
+<table><tr><th>Personen an Bord</th><th>Küste, halber Tag (ca. 600 €)</th><th>Capri, ganzer Tag (ca. 1.400 €)</th></tr>
+<tr><td>2</td><td>ca. 300 € pro Person</td><td>ca. 700 € pro Person</td></tr>
+<tr><td>4</td><td>ca. 150 € pro Person</td><td>ca. 350 € pro Person</td></tr>
+<tr><td>6</td><td>ca. 100 € pro Person</td><td>ca. 235 € pro Person</td></tr>
+<tr><td>8</td><td>ca. 75 € pro Person</td><td>ca. 175 € pro Person</td></tr></table>
+<p>Ab sechs Personen liegt ein Privatboot oft nah am Preis der Gruppentour. Zu zweit lohnt sich meist die Gruppentour. Mehr dazu im Vergleich <a href="{guide:private-vs-group}">privat oder Gruppe</a>.</p>
+<h2>Welche Bootstour an der Amalfiküste passt zu dir?</h2>
+<ul><li><b>Erster Besuch, normales Budget:</b> eine <a href="{tour:capri-positano}">Capri-Gruppentour ab Positano</a> oder <a href="{tour:capri-sorrento}">ab Sorrent</a>.</li>
+<li><b>Familie oder Gruppe ab sechs Personen:</b> ein <a href="{tour:private-coast}">Privatboot entlang der Küste</a> oder ein <a href="{tour:private-capri}">Privatboot nach Capri</a>.</li>
+<li><b>Nur ein freier Abend:</b> die <a href="{tour:sunset-positano}">Sonnenuntergangsfahrt ab Positano</a> für etwa 50–95 € pro Person.</li></ul>
+<p>Unsere Bewertung aller acht Tourarten findest du in der <a href="{best}">Rangliste der besten Bootstouren</a>.</p>''',
+    'faq': [('Was kostet eine Bootstour an der Amalfiküste?', 'Gruppentouren nach Capri kosten meist 80–180 € pro Person, eine Sonnenuntergangsfahrt ab Positano etwa 50–95 €. Ein Privatboot kostet an der Küste ab etwa 450 € und für einen Capri-Tag 900–2.200 € pro Boot.'),
+            ('Lohnt sich ein Privatboot zu zweit?', 'Meist nur für einen besonderen Anlass. Zu zweit zahlt man für einen halben Tag an der Küste etwa 300 € pro Person, für einen Capri-Tag rund 700 €. Ab sechs Personen wird es deutlich günstiger pro Kopf.'),
+            ('Ist es günstiger, Bootstouren direkt in Positano zu buchen?', 'Manchmal am selben Tag, aber in der Hochsaison sind die besten Boote ausgebucht. Online mit kostenloser Stornierung buchen sichert dir den Platz.'),
             ('Gibt man in Italien auf Bootstouren Trinkgeld?', 'Es ist keine Pflicht. Auf Privatbooten freut sich ein toller Skipper über 5 bis 10 Prozent.'),
             ('Sind Getränke inklusive?', 'Meist Wasser und Softdrinks, oft auch Prosecco oder Limoncello. Mittagessen ist bei Capri-Gruppentouren selten enthalten.')]},
  'best-time': {
