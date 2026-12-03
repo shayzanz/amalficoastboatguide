@@ -516,3 +516,21 @@ L['ui'].update({'book_now': 'Book now', 'compare_prices': 'Compare prices', 'via
     'widget_consent': 'Real photos, prices for your dates and verified traveller ratings load here from our booking partner once you accept their cookies.',
     'live_options': 'Photos, prices and traveller ratings',
     'live_options_p': 'Bookable versions of this trip, with the operators\' own photos and ratings from verified bookings.'})
+L['home']['desc'] = 'Amalfi Coast boat tours compared: shared Capri days from about €80, private boats from €450, sunset cruises from €50. Routes, honest scores and tips for Positano, Amalfi and Sorrento.'
+L['home']['body'] += '''
+<h2>Amalfi Coast boat tours at a glance</h2>
+<table><thead><tr><th>Tour</th><th>Length</th><th>Typical price</th></tr></thead><tbody>
+<tr><td><a href="{tour:capri-positano}">Capri from Positano</a> (shared)</td><td>7–8 h</td><td>€95–170 per person</td></tr>
+<tr><td><a href="{tour:capri-sorrento}">Capri from Sorrento</a> (shared)</td><td>7–8 h</td><td>€80–150 per person</td></tr>
+<tr><td><a href="{tour:capri-amalfi}">Capri from Amalfi</a> (shared)</td><td>8–9 h</td><td>€100–180 per person</td></tr>
+<tr><td><a href="{tour:coast-sorrento}">Positano and Amalfi from Sorrento</a> (shared)</td><td>7–8 h</td><td>€90–160 per person</td></tr>
+<tr><td><a href="{tour:sunset-positano}">Sunset cruise from Positano</a></td><td>2–3 h</td><td>€50–95 per person</td></tr>
+<tr><td><a href="{tour:capri-island}">Round Capri from Marina Grande</a></td><td>1–2 h</td><td>€20–45 per person</td></tr>
+<tr><td><a href="{tour:private-coast}">Private boat along the coast</a></td><td>3–8 h</td><td>€450–1,500 per boat</td></tr>
+<tr><td><a href="{tour:private-capri}">Private boat to Capri</a></td><td>6–8 h</td><td>€900–2,200 per boat</td></tr>
+</tbody></table>
+<p>Prices are the usual range across listings for the season. Boats run from about April to October; May, June and September are calmer and cheaper than August. More on timing in our <a href="{guide:best-time}">best time guide</a>.</p>'''
+L['home']['faq'] += [
+    ('How long is a boat tour on the Amalfi Coast?', 'A sunset cruise lasts two to three hours, a half-day private trip along the coast three to four, and a full day to Capri seven to nine hours depending on where you start.'),
+    ('When is the boat season on the Amalfi Coast?', 'Most tours run from April to October. May, June and September give the best mix of warm sea, calm water and fewer boats; in winter only a few private boats go out on calm days.'),
+]
