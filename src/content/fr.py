@@ -112,13 +112,27 @@ L = {
     'best_for': 'les voyageurs logés à Amalfi, Ravello ou Minori'},
  'capri-sorrento': {
     'slug': 'excursion-bateau-capri-depuis-sorrente', 'name': 'Excursion en bateau à Capri depuis Sorrente (partagée)',
-    'title': 'Bateau pour Capri depuis Sorrente : itinéraire, prix, conseils',
-    'desc': 'Excursion partagée en bateau à Capri depuis Sorrente : traversée la plus courte, carte, Grotte Bleue, baignades et prix habituel.',
     'short': 'La traversée la plus courte vers Capri, avec plus de temps autour de l\'île.',
     'long': '<p>Sorrente est la base la plus proche de Capri : la traversée depuis Marina Piccola le long de la péninsule sorrentine prend nettement moins d\'une heure. Il reste ainsi plus de temps pour le tour de l\'île, les baignades et le temps libre à terre. Beaucoup de bateaux passent aussi par la baie de Ieranto et la réserve marine de Punta Campanella.</p><p>Sorrente compte davantage d\'opérateurs : le choix est plus large et les prix un peu plus bas. Privilégiez un petit groupe et vérifiez si la prise en charge à l\'hôtel est incluse ou seulement un rendez-vous au port.</p>',
     'highlights': ['Traversée la plus courte, plus de temps à Capri', 'Le plus grand choix d\'opérateurs', 'Souvent le prix par personne le plus bas'],
     'watch': ['Ne montre pas la côte amalfitaine', 'Port très fréquenté en haute saison', 'Vérifiez la prise en charge'],
-    'best_for': 'les voyageurs logés à Sorrente ou venant de Naples'},
+    'best_for': 'les voyageurs logés à Sorrente ou venant de Naples',
+    'title': 'Sorrente Capri en bateau (2027) : excursion ou ferry, horaires et prix',
+    'desc': 'De Sorrente à Capri en bateau : excursion avec tour de l\'île ou ferry, 30 à 50 minutes de traversée, 80–150 € par personne, Grotte Bleue, déroulé de la journée.',
+    'more': '''<h3>Excursion ou ferry de Sorrente à Capri ?</h3>
+<table><thead><tr><th></th><th>Ferry</th><th>Excursion en bateau</th><th>Bateau privé</th></tr></thead><tbody>
+<tr><td>Traversée</td><td>20–30 min</td><td>30–50 min</td><td>30–40 min</td></tr>
+<tr><td>Tour de l'île</td><td>Non</td><td>Oui, avec baignades</td><td>Oui, à votre rythme</td></tr>
+<tr><td>Prix habituel</td><td>env. 25–30 € l'aller</td><td>80–150 € par personne</td><td>900–2 200 € le bateau</td></tr>
+</tbody></table>
+<p>Le ferry suffit si vous voulez seulement monter à Anacapri ou à la Piazzetta. Pour voir les Faraglioni, les grottes et vous baigner, l'excursion revient moins cher qu'un ferry plus un tour de l'île acheté sur place.</p>
+<h3>Le déroulé de la journée</h3>
+<p>Départ de Marina Piccola vers 9 h. Le bateau longe la péninsule, souvent avec un arrêt baignade à Ieranto, puis fait le tour de Capri (Faraglioni, grottes Verte et Blanche, phare de Punta Carena, Grotte Bleue si elle est ouverte). Vous avez ensuite trois heures environ à terre depuis Marina Grande, et le retour à Sorrente se fait vers 17 h.</p>
+<h3>Ce qui est inclus</h3>
+<p>Le bateau, le skipper, l'eau et souvent un verre de prosecco ou de limoncello. L'entrée de la Grotte Bleue (environ 20 € en espèces), le funiculaire et le déjeuner sont en plus. Toutes les options au départ de Sorrente sont dans notre <a href="{guide:from-sorrento}">guide des excursions depuis Sorrente</a>.</p>''',
+    'faq': [('Combien de temps dure le trajet de Sorrente à Capri en bateau ?', 'Environ 20 à 30 minutes en ferry rapide et 30 à 50 minutes avec un bateau d\'excursion qui longe la côte.'),
+            ('Combien coûte une excursion en bateau à Capri depuis Sorrente ?', 'Environ 80–150 € par personne en petit groupe. Un bateau privé coûte environ 900–2 200 € pour la journée.'),
+            ('La Grotte Bleue est-elle comprise ?', 'Le bateau s\'arrête devant quand elle est ouverte, mais l\'entrée en barque (environ 20 € par personne) se paie sur place. Elle ferme quand la mer est agitée.')]},
  'coast-sorrento': {
     'slug': 'excursion-bateau-cote-amalfitaine-depuis-sorrente', 'name': 'Excursion en bateau sur la côte amalfitaine depuis Sorrente (Positano et Amalfi)',
     'title': 'Excursion en bateau de Sorrente à Positano et Amalfi',
