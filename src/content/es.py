@@ -246,7 +246,7 @@ L = {
  'from-sorrento': {
     'slug': 'excursiones-en-barco-desde-sorrento', 'nav': 'Excursiones en barco desde Sorrento',
     'teaser': 'El camino más corto a Capri, y días en barco a Positano y Amalfi.',
-    'title': 'Excursiones desde Sorrento en barco: Capri, Positano y Amalfi',
+    'title': 'Excursiones desde Sorrento en barco (2027): Capri, Positano y Amalfi con precios',
     'desc': 'Excursiones en barco desde Sorrento comparadas: días en Capri, paseos por la Costa Amalfitana hasta Positano y Amalfi, barcos privados, precios y consejos.',
     'h1': 'Excursiones en barco desde Sorrento', 'lead': 'Sorrento tiene más salidas que ningún otro puerto y la travesía más corta a Capri.',
     'answer': 'Desde Sorrento, una excursión compartida a Capri te da más tiempo en la isla por el mismo dinero. Si quieres ver la Costa Amalfitana, elige el día en barco a Positano y Amalfi en lugar de la carretera de la costa.',
@@ -257,10 +257,19 @@ L = {
 <h2>¿Cuál primero?</h2>
 <p>Con un solo día, la mayoría elige Capri. Con dos, haz las dos, Capri primero por si necesitas un día de reserva por el tiempo.</p>
 <h2>Consejos</h2>
-<p>En Sorrento hay muchos operadores: compara bien el tamaño del grupo y lo que incluye. Comprueba que la ruta pase por la reserva marina de Punta Campanella y la bahía de Ieranto: son de los mejores lugares para bañarse.</p>''',
+<p>En Sorrento hay muchos operadores: compara bien el tamaño del grupo y lo que incluye. Comprueba que la ruta pase por la reserva marina de Punta Campanella y la bahía de Ieranto: son de los mejores lugares para bañarse.</p>
+<h2>Precios y duración de las excursiones desde Sorrento</h2>
+<table><thead><tr><th>Excursión</th><th>Duración</th><th>Precio habitual</th></tr></thead><tbody>
+<tr><td><a href="{tour:capri-sorrento}">Capri en barco compartido</a></td><td>7–8 h</td><td>80–150 € por persona</td></tr>
+<tr><td><a href="{tour:coast-sorrento}">Positano y Amalfi en barco</a></td><td>7–8 h</td><td>90–160 € por persona</td></tr>
+<tr><td><a href="{tour:private-capri}">Barco privado a Capri</a></td><td>6–8 h</td><td>900–2.200 € por barco</td></tr>
+<tr><td>Ferry Sorrento–Capri</td><td>20–30 min</td><td>unos 25–30 € por trayecto</td></tr>
+</tbody></table>
+<p>Precios orientativos de temporada. El ferry solo te lleva al puerto; la excursión incluye la vuelta a la isla y los baños.</p>''',
     'faq': [('¿Cuánto se tarda de Sorrento a Capri en barco?', 'Unos 30–50 minutos según el barco.'),
             ('¿Mejor ver la Costa Amalfitana en barco o en autobús desde Sorrento?', 'En barco si puedes: evitas el tráfico y ves Positano desde el mar, como en las fotos clásicas.'),
-            ('¿Las excursiones desde Sorrento incluyen recogida en el hotel?', 'Algunas sí. Revisa los detalles del anuncio antes de reservar.')]},
+            ('¿Las excursiones desde Sorrento incluyen recogida en el hotel?', 'Algunas sí. Revisa los detalles del anuncio antes de reservar.'),
+            ('¿Cuánto cuesta una excursión en barco desde Sorrento?', 'Unos 80–150 € por persona a Capri y 90–160 € a Positano y Amalfi en barco compartido. Un barco privado a Capri cuesta unos 900–2.200 € por barco.')]},
  'capri-blue-grotto': {
     'slug': 'capri-gruta-azul-en-barco', 'nav': 'Capri y la Gruta Azul en barco',
     'teaser': 'Cómo funciona de verdad la Gruta Azul y cómo evitar decepciones.',
