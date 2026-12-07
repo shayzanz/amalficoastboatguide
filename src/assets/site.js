@@ -109,6 +109,19 @@ if(tb&&window.fetch){
     tb.replaceWith(g);
   }).catch(function(){});
 }
+/* Card thumbnails: swap the stock photo for a real tour photo from the Viator API when the card scrolls near; keeps the stock photo if anything fails */
+var cims=document.querySelectorAll('.card-img[data-vq]');
+if(cims.length&&window.fetch){
+  var reqs={};
+  var getPh=function(q,lang){var k=q+'|'+lang;if(!reqs[k])reqs[k]=fetch('/api/viator/photos?q='+encodeURIComponent(q)+'&lang='+lang).then(function(r){return r.ok?r.json():null}).then(function(d){return d&&d.photos||[]}).catch(function(){return[]});return reqs[k]};
+  var swap=function(el){getPh(el.dataset.vq,el.dataset.lang).then(function(ph){
+    var p=ph[0];if(!p||!p.src)return;
+    var im=new Image();im.onload=function(){el.style.backgroundImage='url("'+p.src.replace(/"/g,'%22')+'")';el.classList.add('vimg')};im.src=p.src})};
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);swap(e.target)}})},{rootMargin:'300px'});
+    cims.forEach(function(el){io.observe(el)});
+  }else{cims.forEach(swap)}
+}
 /* Route map */
 var m=document.getElementById('map');
 if(m&&window.L){

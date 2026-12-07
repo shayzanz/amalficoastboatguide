@@ -235,7 +235,7 @@ def tour_card(l, t, cmp='card'):
     btn = ''.join(f'<a class="btn btn-primary btn-partner" rel="sponsored nofollow noopener" target="_blank" href="{esc(h_)}">{X[l]["see"]}{ICON["out"]}</a>'
                   for _, h_ in partner_links(l, t['q'], f'{cmp}-{t["id"]}', t['id'])[:1])
     return f'''<article class="card" data-from="{' '.join(t['from'])}" data-private="{int(t['private'])}" data-capri="{int(t['capri'])}" data-grotto="{int(t['grotto'])}" data-kids="{int(t['kids'])}" data-h="{t['hours'][0]}" data-score="{v:.2f}" data-price="{plo:.0f}">
-  <a class="card-img {cls}"{style} href="{url(l, 'tour', t['id'])}" aria-label="{esc(tt['name'])}"><span class="pick">{X[l]['top']}</span></a>
+  <a class="card-img {cls}"{style} data-vq="{esc(t['q'])}" data-lang="{l}" href="{url(l, 'tour', t['id'])}" aria-label="{esc(tt['name'])}"><span class="pick">{X[l]['top']}</span></a>
   <div class="card-body">
   <h3><a href="{url(l, 'tour', t['id'])}">{esc(tt['name'])}</a></h3>
   <p class="card-from">{ICON['pin']}{esc(', '.join(C[l]['stops'][d] for d in t['from']))}</p>
@@ -456,7 +456,7 @@ def best(l):
         tt = L['tours'][t['id']]
         cls, style, e = photo_attrs(t['id'])
         blocks += f'''<article class="rank-item" id="{t['id']}">
-  <a class="card-img {cls}"{style} href="{url(l, 'tour', t['id'])}" aria-label="{esc(tt['name'])}"></a>
+  <a class="card-img {cls}"{style} data-vq="{esc(t['q'])}" data-lang="{l}" href="{url(l, 'tour', t['id'])}" aria-label="{esc(tt['name'])}"></a>
   <div class="rank-body">
   <h3><span class="rank">#{i+1}</span> {esc(tt['name'])} <span class="score" title="{score_word(l, overall(t))}">{overall(t):.1f}</span></h3>
   <p class="verdict"><b>{u['best_for']}:</b> {esc(tt['best_for'])}</p>
