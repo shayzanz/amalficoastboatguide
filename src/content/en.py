@@ -343,7 +343,7 @@ L = {
     'slug': 'amalfi-coast-boat-tour-with-kids', 'nav': 'Boat tours with kids',
     'teaser': 'Which boat days work with children, and what to pack.',
     'title': 'Amalfi Coast Boat Tour with Kids: Best Family Trips by Age (2027)',
-    'desc': 'Kid-friendly boat tours on the Amalfi Coast and Capri: which trip suits which age, how long is too long, prices for families, life jackets, shade and seasickness.',
+    'desc': 'Kid-friendly boat tours on the Amalfi Coast and Capri: which trip suits which age, how long is too long, family prices, life jackets and seasickness.',
     'h1': 'Amalfi Coast boat tours with kids', 'lead': 'A boat day can be the highlight of a family holiday, or a long hot day at sea. The difference is choosing the right format.',
     'answer': 'With children under about eight, choose a private boat for three to four hours along the coast (about €450–900 for the whole boat) or a two hour sunset cruise (€50–95 per person). From about nine, most children enjoy a full Capri day, ideally on a small-group or private boat with shade.',
     'body': '''<h2>Best options by age</h2>
@@ -520,7 +520,7 @@ L['ui'].update({'book_now': 'Book now', 'compare_prices': 'Compare prices', 'via
     'widget_consent': 'Real photos, prices for your dates and verified traveller ratings load here from our booking partner once you accept their cookies.',
     'live_options': 'Photos, prices and traveller ratings',
     'live_options_p': 'Bookable versions of this trip, with the operators\' own photos and ratings from verified bookings.'})
-L['home']['desc'] = 'Amalfi Coast boat tours compared: shared Capri days from about €80, private boats from €450, sunset cruises from €50. Routes, honest scores and tips for Positano, Amalfi and Sorrento.'
+L['home']['desc'] = 'Amalfi Coast boat tours compared: shared Capri days from about €80, private boats from €450, sunset cruises from €50. Routes, honest scores and tips.'
 L['home']['body'] += '''
 <h2>Amalfi Coast boat tours at a glance</h2>
 <table><thead><tr><th>Tour</th><th>Length</th><th>Typical price</th></tr></thead><tbody>

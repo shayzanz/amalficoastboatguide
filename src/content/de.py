@@ -69,7 +69,7 @@ L = {
 },
 'best': {
     'title': 'Bootstour Amalfiküste: die besten Touren 2027 mit Preisen (Capri, privat)',
-    'desc': 'Ranking der Bootstouren an der Amalfiküste und nach Capri: Noten für Landschaft, Preis, Zeit, Komfort und Familien. Transparente Methode, keine Fake-Bewertungen.',
+    'desc': 'Ranking der Bootstouren an der Amalfiküste und nach Capri mit Preisen: Noten für Landschaft, Preis, Zeit, Komfort und Familien. Keine Fake-Bewertungen.',
     'h1': 'Die besten Bootstouren an der Amalfiküste und nach Capri',
     'lead': 'Wir haben die acht buchbaren Arten von Bootstouren an der Amalfiküste nach fünf Kriterien bewertet. Hier das Ranking, für wen sich jede Tour eignet und worauf man achten sollte.',
     'method_short': 'Die Noten von 10 sind redaktionelle Einschätzungen auf Basis von Routen, Leistungen, üblichen Gruppengrößen und Preisen aus vielen Angeboten, gewichtet wie auf unserer Methodenseite erklärt. Es sind keine Kundenbewertungen.',
