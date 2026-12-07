@@ -87,7 +87,7 @@ L = {
     ],
 },
 'guides_index': {'title': 'Guide alle gite in barca in Costiera Amalfitana',
-                 'desc': 'Guide pratiche per le gite in barca in Costiera Amalfitana e a Capri: privata o condivisa, porti di partenza, Grotta Azzurra, bambini, prezzi e periodo migliore.',
+                 'desc': 'Guide pratiche per le gite in barca in Costiera Amalfitana e a Capri: privata o condivisa, partenze, Grotta Azzurra, bambini, prezzi e periodo migliore.',
                  'h1': 'Guide alle gite in barca in Costiera Amalfitana', 'lead': 'Risposte brevi e pratiche alle domande che tutti si fanno prima di prenotare una giornata in barca.'},
 'tours': {
  'capri-positano': {
@@ -127,7 +127,7 @@ L = {
     'watch': ['Lunga navigazione se il mare è mosso', 'Non include Capri', 'Soste brevi se la barca è in ritardo'],
     'best_for': 'chi alloggia a Sorrento e vuole vedere Positano e Amalfi',
     'title': 'Gita in barca da Sorrento a Positano e Amalfi (2027): orari e prezzi',
-    'desc': 'Gita in barca da Sorrento in Costiera Amalfitana: orari della giornata, soste a Positano e Amalfi, prezzo di circa 90–160 € a persona, cosa è incluso e consigli.',
+    'desc': 'Gita in barca da Sorrento in Costiera Amalfitana: orari, soste a Positano e Amalfi, prezzo di circa 90–160 € a persona, cosa è incluso e consigli.',
     'more': '''<h3>Come si svolge la giornata</h3>
 <table><thead><tr><th>Orario</th><th>Cosa succede</th></tr></thead><tbody>
 <tr><td>8:30–9:00</td><td>Imbarco al porto di Sorrento (Marina Piccola)</td></tr>
@@ -330,7 +330,7 @@ L = {
     'slug': 'prezzi-gite-in-barca-costiera-amalfitana', 'nav': 'Prezzi delle gite in barca',
     'teaser': 'Quanto costano le gite in barca nel 2027 e cosa fa variare il prezzo.',
     'title': 'Prezzi gite in barca Costiera Amalfitana 2027: condivise e private',
-    'desc': 'Quanto costano le gite in barca in Costiera Amalfitana e a Capri: gite condivise a persona, barche private al giorno, extra come la Grotta Azzurra e come risparmiare.',
+    'desc': 'Quanto costano le gite in barca in Costiera Amalfitana e a Capri: gite condivise a persona, barche private al giorno, extra come la Grotta Azzurra.',
     'h1': 'Quanto costa una gita in barca in Costiera Amalfitana?', 'lead': 'Fasce di prezzo tipiche rilevate sugli annunci, cosa è incluso e gli extra che spesso si dimenticano.',
     'answer': 'Le gite condivise di un giorno a Capri costano di solito 80–180 € a persona. Le barche private costano circa 450–1.500 € in costiera e 900–2.200 € per una giornata a Capri, a barca. Le brevi uscite al tramonto costano circa 50–95 € a persona.',
     'body': '''<h2>Fasce tipiche</h2>

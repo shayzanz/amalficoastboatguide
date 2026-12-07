@@ -46,7 +46,7 @@ L = {
 },
 'home': {
     'title': 'Excursions en bateau côte amalfitaine et Capri : comparatif 2027',
-    'desc': 'Comparez les excursions en bateau sur la côte amalfitaine et à Capri : privées ou partagées, au départ de Positano, Amalfi ou Sorrente, Grotte Bleue, prix et cartes.',
+    'desc': 'Comparez les excursions en bateau sur la côte amalfitaine et à Capri : privées ou partagées, depuis Positano, Amalfi ou Sorrente, Grotte Bleue et prix.',
     'eyebrow': 'Côte amalfitaine et Capri', 'h1': 'Trouvez la bonne excursion en bateau sur la côte amalfitaine en deux minutes',
     'lead': 'Partagée ou privée, Capri ou la côte, au départ de Positano, Amalfi ou Sorrente : nous comparons chaque type d\'excursion en bateau avec des notes claires, de vrais itinéraires et des prix honnêtes, puis nous vous orientons vers des partenaires fiables pour réserver.',
     'compare_h2': 'Comparez les excursions en bateau sur la côte amalfitaine et à Capri',
@@ -87,7 +87,7 @@ L = {
     ],
 },
 'guides_index': {'title': 'Guides des excursions en bateau sur la côte amalfitaine',
-                 'desc': 'Guides pratiques pour les excursions en bateau sur la côte amalfitaine et à Capri : privée ou partagée, ports de départ, Grotte Bleue, enfants, prix et meilleure période.',
+                 'desc': 'Guides pratiques pour une excursion en bateau sur la côte amalfitaine et à Capri : privée ou partagée, départs, Grotte Bleue, enfants, prix et saison.',
                  'h1': 'Guides des excursions en bateau sur la côte amalfitaine', 'lead': 'Des réponses courtes et pratiques aux questions que chacun se pose avant de réserver une journée en bateau.'},
 'tours': {
  'capri-positano': {
@@ -336,7 +336,7 @@ L = {
     'slug': 'meilleure-periode-excursion-bateau-cote-amalfitaine', 'nav': 'Quand partir',
     'teaser': 'Meilleurs mois, meilleur moment de la journée et ce qui se passe si la météo tourne.',
     'title': 'Meilleure période pour une excursion en bateau sur la côte amalfitaine',
-    'desc': 'Quand réserver une excursion en bateau sur la côte amalfitaine et à Capri : meilleurs mois, température de l\'eau, affluence, moment de la journée et annulations météo.',
+    'desc': 'Quand partir en bateau sur la côte amalfitaine et à Capri : meilleurs mois, température de l\'eau, affluence, moment de la journée et annulations météo.',
     'h1': 'La meilleure période pour une excursion en bateau sur la côte amalfitaine', 'lead': 'La saison des bateaux est longue, mais tous les mois n\'offrent pas la même journée en mer.',
     'answer': 'Fin mai, juin et septembre sont idéaux : eau chaude, longues journées et moins de monde qu\'en juillet et août. Réservez un départ le matin pour une mer plus calme.',
     'body': '''<h2>Mois par mois</h2>

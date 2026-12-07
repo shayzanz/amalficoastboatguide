@@ -319,7 +319,7 @@ L = {
     'slug': 'precios-excursiones-en-barco-costa-amalfitana', 'nav': 'Precios de las excursiones',
     'teaser': 'Cuánto cuestan las excursiones en barco en 2027 y qué influye en el precio.',
     'title': 'Precios de excursiones en barco por la Costa Amalfitana 2027',
-    'desc': 'Cuánto cuestan las excursiones en barco por la Costa Amalfitana y Capri: compartidas por persona, barcos privados por día, extras como la Gruta Azul y cómo ahorrar.',
+    'desc': 'Precios de las excursiones en barco por la Costa Amalfitana y Capri: compartidas por persona, barcos privados por día, extras como la Gruta Azul.',
     'h1': '¿Cuánto cuesta una excursión en barco por la Costa Amalfitana?', 'lead': 'Rangos de precio habituales en los anuncios, qué se incluye y los extras que se suelen olvidar.',
     'answer': 'Las excursiones compartidas de día completo a Capri suelen costar 80–180 € por persona. Los barcos privados cuestan unos 450–1.500 € por la costa y 900–2.200 € por un día en Capri, por barco. Los paseos cortos al atardecer rondan los 50–95 € por persona.',
     'body': '''<h2>Rangos habituales</h2>
@@ -347,7 +347,7 @@ L = {
     'slug': 'mejor-epoca-excursion-en-barco-costa-amalfitana', 'nav': 'Cuándo ir',
     'teaser': 'Mejores meses, mejor hora del día y qué pasa si cambia el tiempo.',
     'title': 'Mejor época para una excursión en barco por la Costa Amalfitana',
-    'desc': 'Cuándo reservar una excursión en barco por la Costa Amalfitana y Capri: mejores meses, temperatura del mar, multitudes, hora del día y cancelaciones por mal tiempo.',
+    'desc': 'Cuándo hacer una excursión en barco por la Costa Amalfitana y Capri: mejores meses, temperatura del mar, multitudes, hora del día y cancelaciones.',
     'h1': 'La mejor época para una excursión en barco por la Costa Amalfitana', 'lead': 'La temporada de barcos es larga, pero no todos los meses dan el mismo día en el mar.',
     'answer': 'Finales de mayo, junio y septiembre son el momento ideal: agua templada, días largos y menos gente que en julio y agosto. Reserva una salida de mañana para encontrar el mar más tranquilo.',
     'body': '''<h2>Mes a mes</h2>
