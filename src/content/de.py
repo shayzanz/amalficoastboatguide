@@ -68,7 +68,7 @@ L = {
     ],
 },
 'best': {
-    'title': 'Die besten Bootstouren an der Amalfiküste 2027: Ranking',
+    'title': 'Bootstour Amalfiküste: die besten Touren 2027 mit Preisen (Capri, privat)',
     'desc': 'Ranking der Bootstouren an der Amalfiküste und nach Capri: Noten für Landschaft, Preis, Zeit, Komfort und Familien. Transparente Methode, keine Fake-Bewertungen.',
     'h1': 'Die besten Bootstouren an der Amalfiküste und nach Capri',
     'lead': 'Wir haben die acht buchbaren Arten von Bootstouren an der Amalfiküste nach fünf Kriterien bewertet. Hier das Ranking, für wen sich jede Tour eignet und worauf man achten sollte.',
@@ -444,3 +444,15 @@ L['ui'].update({'book_now': 'Jetzt buchen', 'compare_prices': 'Preise vergleiche
     'widget_consent': 'Hier erscheinen echte Fotos, Preise für deine Reisedaten und verifizierte Bewertungen von Reisenden unseres Buchungspartners, sobald du dessen Cookies akzeptierst.',
     'live_options': 'Fotos, Preise und Bewertungen von Reisenden',
     'live_options_p': 'Buchbare Varianten dieser Tour, mit Fotos der Anbieter und Bewertungen aus verifizierten Buchungen.'})
+
+L['best']['body'] += """
+<h2>Bootstouren an der Amalfiküste: Dauer und Preise</h2>
+<table><tr><th>Tour</th><th>Dauer</th><th>Üblicher Preis</th></tr>
+<tr><td><a href="{tour:capri-positano}">Capri ab Positano</a> (Gruppe)</td><td>7–8 Std.</td><td>95–170 € pro Person</td></tr>
+<tr><td><a href="{tour:capri-sorrento}">Capri ab Sorrent</a> (Gruppe)</td><td>7–8 Std.</td><td>80–150 € pro Person</td></tr>
+<tr><td><a href="{tour:capri-amalfi}">Capri ab Amalfi</a> (Gruppe)</td><td>8–9 Std.</td><td>100–180 € pro Person</td></tr>
+<tr><td><a href="{tour:sunset-positano}">Sonnenuntergang ab Positano</a></td><td>2–3 Std.</td><td>50–95 € pro Person</td></tr>
+<tr><td><a href="{tour:private-coast}">Privatboot entlang der Küste</a></td><td>3–8 Std.</td><td>450–1.500 € pro Boot</td></tr>
+<tr><td><a href="{tour:private-capri}">Privatboot nach Capri</a></td><td>6–8 Std.</td><td>900–2.200 € pro Boot</td></tr></table>
+<p>Richtwerte für die Saison von April bis Oktober. Mehr Details im <a href="{guide:prices}">Preis-Ratgeber</a>.</p>"""
+L['best']['faq'] = L['best']['faq'] + [('Welche Bootstour an der Amalfiküste lohnt sich am meisten?', 'Für die meisten eine Gruppentour nach Capri ab Positano oder Sorrent: Faraglioni, Grotten, Badestopps und freie Zeit auf der Insel für 80–170 € pro Person. Ab sechs Personen lohnt sich ein Privatboot.')]

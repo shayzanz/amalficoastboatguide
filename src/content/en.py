@@ -308,7 +308,7 @@ L = {
  'capri-blue-grotto': {
     'slug': 'capri-blue-grotto-boat-tour', 'nav': 'Capri & the Blue Grotto by boat',
     'teaser': 'How the Blue Grotto really works, and how to avoid disappointment.',
-    'title': 'Capri Blue Grotto Boat Tour: How It Works, Tips & Best Time',
+    'title': 'Blue Grotto Boat Tour from the Amalfi Coast (2027): Price, Times & Tips',
     'desc': 'Everything about visiting Capri and the Blue Grotto by boat: how entry works, cost, opening, queues, closures and which tours to pick.',
     'h1': 'Capri and the Blue Grotto by boat', 'lead': 'The Blue Grotto is the most famous sight on Capri and the most misunderstood.',
     'answer': 'No tour boat can enter the Blue Grotto. Boats stop outside and you move into a small rowing boat, paying the entry on the spot (around €20 per person in recent seasons, cash). You spend about five minutes inside. It only opens in calm sea, so treat it as a bonus, not the reason for the trip.',
@@ -328,9 +328,13 @@ L = {
 <tr><td>Positano</td><td>45–60 minutes</td><td><a href="{tour:capri-positano}">Capri tour from Positano</a></td></tr>
 <tr><td>Amalfi</td><td>75–90 minutes</td><td><a href="{tour:capri-amalfi}">Capri tour from Amalfi</a></td></tr></table>
 <p>All of them include a lap of the island with a stop near the grotto when it is open. The shorter the crossing, the better your chance of reaching it early, before the queue builds.</p>
+<h2>Is the Blue Grotto on the Amalfi Coast?</h2>
+<p>A lot of people search for it that way, but the Blue Grotto (Grotta Azzurra) is on the north-west side of Capri, near Anacapri. The Amalfi Coast has its own sea cave, the Emerald Grotto near Conca dei Marini, which you can see on a <a href="{tour:private-coast}">private coast cruise</a>. It is smaller and greener and is reached by a lift or by boat, with no queue of rowing boats. If you are staying in Positano or Amalfi and want the famous blue one, you need a Capri day by boat.</p>
 <h2>Beyond the Blue Grotto</h2>
 <p>The Faraglioni rocks, the arch you can sail through, the green and white grottoes and the coves near Punta Carena are often more memorable than the Blue Grotto itself, and they are on every island lap.</p>''',
-    'faq': [('Can you swim in the Blue Grotto?', 'No. Swimming inside is not allowed during opening hours.'),
+    'faq': [('Is the Blue Grotto on the Amalfi Coast?', 'No, it is on the island of Capri, off the tip of the Sorrento peninsula. From the Amalfi Coast you reach it by boat: about 45–60 minutes from Positano and 75–90 minutes from Amalfi.'),
+            ('Can you do a Blue Grotto tour from Amalfi?', 'Yes. Shared Capri tours from Amalfi stop outside the grotto when it is open, for about €100–180 per person. Entry by rowing boat is paid separately on the spot.'),
+            ('Can you swim in the Blue Grotto?', 'No. Swimming inside is not allowed during opening hours.'),
             ('Is the Blue Grotto worth it?', 'In calm weather and without a long queue, yes: the light is extraordinary. With a long wait, many visitors prefer more swim time elsewhere.'),
             ('Can children enter the Blue Grotto?', 'Yes, children travel in the rowing boats with their parents.'),
             ('How long do you spend inside the Blue Grotto?', 'About five minutes. The wait outside to board a rowing boat is often much longer in summer.'),
