@@ -228,10 +228,22 @@ L = {
 <ul><li>you have children who need shade, snacks and shorter stretches;</li><li>it is a honeymoon, proposal or birthday;</li><li>you want a specific beach club lunch or an early Blue Grotto attempt;</li><li>you are six or more.</li></ul>
 <h2>Large groups</h2>
 <p>A typical gozzo takes 8 to 12 passengers. For 12 to 20 people the usual answer is a larger motor yacht or two boats travelling together, which lets the group swim and eat at the same stops. Ask for both quotes: two gozzos are often cheaper than one big yacht and easier to book in high season. For groups, send dates and numbers early, because operators with several matching boats are booked first.</p>
+<h2>How to book two boats for a large group</h2>
+<p>For 12 to 25 people, operators often run two gozzi or speedboats "in tandem": same departure time, same route, same swim stops and the same restaurant, with the skippers in radio contact. Ask for it in one request so they price and plan the boats together, and check three things: that both boats are the same type (otherwise one waits for the other), who books the lunch table for the whole group, and whether you can swap people between boats at the stops. Two mid-size boats are usually cheaper than one large yacht and reach coves a big boat cannot.</p>
+<h2>Private vs shared side by side</h2>
+<table><thead><tr><th></th><th>Shared small group</th><th>Private boat</th></tr></thead><tbody>
+<tr><td>Price</td><td>€80–180 per person</td><td>€450–2,200 per boat</td></tr>
+<tr><td>Departure time</td><td>Fixed, usually 9:00–9:30</td><td>You choose</td></tr>
+<tr><td>Route and stops</td><td>Set by the operator</td><td>Agreed with the skipper</td></tr>
+<tr><td>Other passengers</td><td>Up to about 12</td><td>Only your group</td></tr>
+<tr><td>Best for</td><td>1–4 people, first visit</td><td>Families, 6+ people, occasions</td></tr>
+<tr><td>Main downside</td><td>Less flexibility, shared space</td><td>Expensive for two</td></tr>
+</tbody></table>
 <h2>What to check before booking either</h2>
 <p>Group size (small group means roughly 12 or fewer), what drinks and snorkel gear are included, whether fuel and port fees are extra on private boats, and the cancellation policy for bad weather.</p>''',
     'faq': [('Is a private boat tour on the Amalfi Coast worth the money?', 'For groups of six or more, families and special occasions, usually yes: per person it costs little more than shared seats and the day is far more flexible.'),
             ('How many people fit on a private gozzo?', 'Typical gozzo boats take 8 to 12 passengers. Larger groups need a bigger boat or two boats.'),
+            ('How do you book a boat for a large group on the Amalfi Coast?', 'For more than 12 people, ask one operator for two boats travelling together on the same route, or for a larger motor yacht. Two mid-size boats are usually cheaper and can stop in smaller coves.'),
             ('Can I share a private boat with strangers?', 'Some operators sell seats on small "semi-private" boats. Ask us on WhatsApp if you want to be matched.')]},
  'from-positano': {
     'slug': 'boat-tours-from-positano', 'nav': 'Boat tours from Positano',

@@ -103,13 +103,23 @@ L = {
     'best_for': 'une première visite avec séjour à Positano'},
  'capri-amalfi': {
     'slug': 'excursion-bateau-capri-depuis-amalfi', 'name': 'Excursion en bateau à Capri depuis Amalfi (partagée)',
-    'title': 'Bateau pour Capri depuis Amalfi : itinéraire, prix, conseils',
-    'desc': 'Excursion partagée d\'Amalfi à Capri : toute la côte et Capri en une journée. Carte, fourchette de prix, Grotte Bleue et conseils d\'horaires.',
     'short': 'Une journée plus longue qui montre toute la côte en route vers Capri.',
     'long': '<p>Depuis Amalfi, le bateau longe d\'abord la côte vers l\'ouest en passant par Conca dei Marini, Praiano et Positano : vous découvrez la côte amalfitaine depuis la mer avant même d\'atteindre Capri. Comptez environ une heure et demie de navigation par trajet. À Capri, le programme ressemble à celui des départs de Positano : tour de l\'île avec baignades, Grotte Bleue si elle est ouverte et temps libre à terre.</p><p>C\'est le bon choix si vous logez à Amalfi, Atrani, Ravello ou Minori et voulez aller à Capri sans passer d\'abord par Positano. Si vous êtes flexible, partir de Positano raccourcit la journée.</p>',
     'highlights': ['Toute la côte vue depuis la mer', 'Pas besoin de rejoindre Positano', 'Baignades généralement à l\'aller et au retour'],
     'watch': ['La journée la plus longue des excursions partagées', 'Plus de navigation, un peu moins de temps à Capri', 'Le retour de l\'après-midi peut être agité'],
-    'best_for': 'les voyageurs logés à Amalfi, Ravello ou Minori'},
+    'best_for': 'les voyageurs logés à Amalfi, Ravello ou Minori',
+    'title': 'Amalfi Capri en bateau (2027) : ferry ou excursion, horaires et prix',
+    'desc': 'D\'Amalfi à Capri en bateau : ferry ou excursion avec la côte et le tour de l\'île, durée, 100–180 € par personne, Grotte Bleue et conseils.',
+    'more': '''<h3>Ferry ou excursion d'Amalfi à Capri ?</h3>
+<table><thead><tr><th></th><th>Ferry</th><th>Excursion en bateau</th></tr></thead><tbody>
+<tr><td>Durée de la traversée</td><td>50–70 min, parfois via Positano</td><td>75–90 min en longeant la côte</td></tr>
+<tr><td>Tour de Capri et baignades</td><td>Non</td><td>Oui</td></tr>
+<tr><td>Prix habituel</td><td>environ 25–35 € l'aller</td><td>100–180 € par personne</td></tr>
+<tr><td>Saison</td><td>Avril à octobre, peu de départs</td><td>Avril à octobre</td></tr>
+</tbody></table>
+<p>Le ferry convient si vous voulez seulement passer la journée à terre à Capri. L'excursion coûte plus cher mais vous montre Positano et toute la côte depuis la mer, le tour de l'île et des arrêts baignade. Les ferrys d'Amalfi sont moins nombreux que ceux de Sorrente et s'arrêtent quand la mer est forte.</p>''',
+    'faq': [('Combien de temps faut-il pour aller d\'Amalfi à Capri en bateau ?', 'Environ 50 à 70 minutes en ferry et 75 à 90 minutes avec une excursion qui longe la côte.'),
+            ('Combien coûte une excursion en bateau d\'Amalfi à Capri ?', 'Environ 100–180 € par personne en petit groupe. Un bateau privé coûte environ 900–2 200 € pour la journée.')]},
  'capri-sorrento': {
     'slug': 'excursion-bateau-capri-depuis-sorrente', 'name': 'Excursion en bateau à Capri depuis Sorrente (partagée)',
     'short': 'La traversée la plus courte vers Capri, avec plus de temps autour de l\'île.',
@@ -199,6 +209,17 @@ L = {
 <ul><li>vous voyagez seul, à deux ou en petit groupe avec un budget serré ;</li><li>vous aimez rencontrer d'autres voyageurs ;</li><li>un programme fixe vous convient.</li></ul>
 <h2>Choisissez le privé si</h2>
 <ul><li>vous avez des enfants qui ont besoin d'ombre, de goûters et de trajets courts ;</li><li>c'est un voyage de noces, une demande en mariage ou un anniversaire ;</li><li>vous voulez déjeuner dans un beach club précis ou tenter la Grotte Bleue tôt ;</li><li>vous êtes six ou plus.</li></ul>
+<h2>Privé ou partagé : comparaison point par point</h2>
+<table><thead><tr><th></th><th>Excursion partagée</th><th>Bateau privé</th></tr></thead><tbody>
+<tr><td>Prix</td><td>80–180 € par personne</td><td>450–2 200 € le bateau</td></tr>
+<tr><td>Horaires</td><td>Fixes, départ vers 9 h</td><td>À votre choix</td></tr>
+<tr><td>Itinéraire</td><td>Décidé par l'opérateur</td><td>Discuté avec le skipper</td></tr>
+<tr><td>Autres passagers</td><td>Jusqu'à 12 environ</td><td>Seulement votre groupe</td></tr>
+<tr><td>Idéal pour</td><td>1 à 4 personnes</td><td>Familles, 6 personnes ou plus, occasions</td></tr>
+<tr><td>Principal défaut</td><td>Peu de souplesse</td><td>Cher à deux</td></tr>
+</tbody></table>
+<h2>Les coûts en plus à prévoir</h2>
+<p>Dans les deux cas : l'entrée de la Grotte Bleue (environ 20 € par personne, en espèces), le funiculaire de Capri et le déjeuner à terre. En bateau privé, demandez aussi si le carburant, les frais de port et les boissons sont compris, et prévoyez un pourboire de 5 à 10 % pour l'équipage si la journée s'est bien passée. En partagé, ces frais sont presque toujours inclus dans le prix par personne.</p>
 <h2>À vérifier avant de réserver</h2>
 <p>La taille du groupe (petit groupe signifie environ 12 personnes ou moins), les boissons et le matériel de snorkeling inclus, si le carburant et les frais de port sont en supplément sur les bateaux privés, et les conditions d'annulation en cas de mauvais temps.</p>''',
     'faq': [('Un bateau privé sur la côte amalfitaine vaut-il le coût ?', 'Pour les groupes de six ou plus, les familles et les occasions spéciales, généralement oui : par personne, il coûte à peine plus que des places partagées et la journée est bien plus flexible.'),
