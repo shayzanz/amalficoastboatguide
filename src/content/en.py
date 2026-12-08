@@ -392,6 +392,14 @@ L = {
 <p>Private boats are priced per boat, so the cost per head falls quickly as the group grows. A coast cruise at €600 is €300 each for a couple and €100 each for six people. A Capri day at €1,400 is €700 each for two and about €175 each for eight, close to a shared tour. For two people, a private boat is a treat for a special day; from six people it is often the better deal.</p>
 <h2>Water taxi and private transfers</h2>
 <p>A water taxi on the Amalfi Coast is a private boat that takes you from one town to another, for example Positano to Amalfi or to a beach club, with no stops on the way. It is priced per boat, roughly €100–300 for short hops along the coast and more for Capri, depending on distance, boat and season. Public ferries between Positano, Amalfi and Capri are much cheaper per person but follow a timetable and stop running in the evening and in rough sea.</p>
+<table><thead><tr><th>Water taxi route</th><th>Time</th><th>Typical price per boat</th></tr></thead><tbody>
+<tr><td>Positano to a nearby beach (Laurito, Arienzo)</td><td>5–10 min</td><td>usually a free shuttle from the restaurant, or €10–20 per person</td></tr>
+<tr><td>Positano to Praiano or Furore</td><td>15–20 min</td><td>€100–180</td></tr>
+<tr><td>Positano to Amalfi</td><td>25–35 min</td><td>€150–250</td></tr>
+<tr><td>Positano or Amalfi to Capri</td><td>40–75 min</td><td>€350–600</td></tr>
+<tr><td>Sorrento to Capri</td><td>20–30 min</td><td>€250–400</td></tr>
+</tbody></table>
+<p>Prices are what we see quoted in season and go up at night and in August. For comparison, the public ferry from Positano to Amalfi costs about €10–15 per person. If you are going to Capri anyway, a <a href="{tour:private-capri}">private boat for the day</a> often costs little more than a return water taxi and includes the lap of the island.</p>
 <h2>Boat rental without a skipper</h2>
 <p>In Italy you can rent a small motorboat (up to 40 hp) without a licence. Expect roughly €150–350 for a day in season, with fuel usually extra. It is the cheapest way to have a boat to yourself, but you plan the route, handle the anchoring and cannot go far: Capri is generally too far for these boats. With children or little boating experience, a boat with a skipper is the safer choice.</p>
 <h2>What drives the price</h2>
