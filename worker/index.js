@@ -96,7 +96,7 @@ async function viatorReviews(request, env, url, ctx) {
   if (!QUERIES.has(q)) return json({ error: 'unknown query' }, 400);
   if (!env.VIATOR_API_KEY) return json({ product: null, reviews: [] }, 200, 600);
   const cache = caches.default;
-  const key = new Request(`https://cache.internal/viator-reviews?q=${encodeURIComponent(q)}&lang=${lang}`);
+  const key = new Request(`https://cache.internal/viator-reviews-v2?q=${encodeURIComponent(q)}&lang=${lang}`);
   const hit = await cache.match(key);
   if (hit) return hit;
   const r = await viatorSearch(env, q, lang, 5);
