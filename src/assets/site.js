@@ -122,6 +122,62 @@ if(cims.length&&window.fetch){
     cims.forEach(function(el){io.observe(el)});
   }else{cims.forEach(swap)}
 }
+/* Real traveller reviews from the Viator API (via our Worker), shown on hover or tap of the score badge.
+   Loaded by JS only and served from /api/ (blocked in robots.txt), as Viator requires; nothing shows if the API returns nothing. */
+var rvs=document.querySelectorAll('.rv[data-rq]');
+if(rvs.length&&window.fetch){
+  var RT={
+    en:{n:'reviews',h:'Traveller reviews of',all:'Read all reviews',tr:'Translated',src:'Reviews from',lbl:'Show traveller reviews'},
+    it:{n:'recensioni',h:'Recensioni dei viaggiatori per',all:'Leggi tutte le recensioni',tr:'Tradotta',src:'Recensioni da',lbl:'Mostra le recensioni dei viaggiatori'},
+    es:{n:'opiniones',h:'Opiniones de viajeros sobre',all:'Leer todas las opiniones',tr:'Traducida',src:'Opiniones de',lbl:'Ver opiniones de viajeros'},
+    de:{n:'Bewertungen',h:'Bewertungen von Reisenden zu',all:'Alle Bewertungen lesen',tr:'Übersetzt',src:'Bewertungen von',lbl:'Bewertungen von Reisenden anzeigen'},
+    fr:{n:'avis',h:'Avis de voyageurs sur',all:'Lire tous les avis',tr:'Traduit',src:'Avis de',lbl:'Voir les avis de voyageurs'}};
+  var PN={VIATOR:'Viator',TRIPADVISOR:'Tripadvisor'};
+  var rreq={};
+  var getRv=function(q,lang){var k=q+'|'+lang;if(!rreq[k])rreq[k]=fetch('/api/viator/reviews?q='+encodeURIComponent(q)+'&lang='+lang).then(function(r){return r.ok?r.json():null}).catch(function(){return null});return rreq[k]};
+  var mk=function(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+  var stars=function(r){var e=mk('span','rv-stars');e.setAttribute('aria-label',r+'/5');e.textContent='★★★★★'.slice(0,Math.round(r))+'☆☆☆☆☆'.slice(0,5-Math.round(r));return e};
+  var withCmp=function(u,c){try{var x=new URL(u);if(c)x.searchParams.set('campaign',c);return x.toString()}catch(e){return u}};
+  var openRv=null;
+  var cardOf=function(el){return el.closest('.card')};
+  var close=function(){if(openRv){var c=cardOf(openRv);if(c)c.classList.remove('rv-on');openRv.classList.remove('open');openRv.querySelector('.rv-sum').setAttribute('aria-expanded','false');openRv=null}};
+  var open=function(el){if(openRv&&openRv!==el)close();openRv=el;var c=cardOf(el);if(c)c.classList.add('rv-on');el.classList.add('open');el.querySelector('.rv-sum').setAttribute('aria-expanded','true')};
+  var build=function(el){getRv(el.dataset.rq,el.dataset.lang).then(function(d){
+    var p=d&&d.product;if(!p||!p.count||!p.rating||!p.url)return;
+    var T=RT[el.dataset.lang]||RT.en,loc=document.documentElement.lang||'en',href=withCmp(p.url,el.dataset.cmp);
+    var prov=(p.providers||['VIATOR']).map(function(x){return PN[x]||x}).join(', ');
+    var b=mk('button','rv-sum');b.type='button';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label',T.lbl);
+    b.appendChild(mk('span','rv-star','★'));b.appendChild(mk('strong',null,p.rating.toFixed(1)));
+    b.appendChild(mk('span',null,' ('+p.count.toLocaleString(loc)+' '+T.n+')'));b.appendChild(mk('small','rv-prov',T.src+' '+prov));
+    var pop=mk('div','rv-pop');pop.setAttribute('data-nosnippet','');pop.setAttribute('role','dialog');pop.setAttribute('aria-label',T.h+' '+p.title);
+    var hd=mk('p','rv-h');hd.appendChild(document.createTextNode(T.h+' '));
+    var ta=mk('a',null,p.title);ta.href=href;ta.target='_blank';ta.rel='sponsored nofollow noopener';hd.appendChild(ta);pop.appendChild(hd);
+    var sm=mk('p','rv-score');sm.appendChild(stars(p.rating));sm.appendChild(mk('strong',null,' '+p.rating.toFixed(1)+'/5'));sm.appendChild(mk('span',null,' · '+p.count.toLocaleString(loc)+' '+T.n));pop.appendChild(sm);
+    (d.reviews||[]).slice(0,2).forEach(function(r){
+      var q=mk('blockquote','rv-item');var top=mk('p','rv-top');top.appendChild(stars(r.rating));
+      if(r.title)top.appendChild(mk('strong',null,' '+r.title));q.appendChild(top);
+      q.appendChild(mk('p','rv-text',r.text));
+      var dt='';try{if(r.date)dt=new Date(r.date+'T12:00:00Z').toLocaleDateString(loc,{month:'short',year:'numeric'})}catch(e){}
+      q.appendChild(mk('p','rv-who',[r.name,dt,PN[r.provider]||r.provider,r.translated?T.tr:''].filter(Boolean).join(' · ')));
+      pop.appendChild(q)});
+    var ft=mk('p','rv-ft');var al=mk('a','rv-all',T.all+' →');al.href=href;al.target='_blank';al.rel='sponsored nofollow noopener';ft.appendChild(al);
+    ft.appendChild(mk('span','rv-src',T.src+' '+prov));pop.appendChild(ft);
+    el.appendChild(b);el.appendChild(pop);el.classList.add('has-rv');
+    var t=null,fine=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
+    if(fine){
+      el.addEventListener('mouseenter',function(){clearTimeout(t);open(el)});
+      el.addEventListener('mouseleave',function(){t=setTimeout(function(){if(openRv===el)close()},250)});
+    }
+    b.addEventListener('click',function(e){e.stopPropagation();if(openRv===el&&!fine)close();else open(el)});
+    el.querySelector('.sc,.score-big').addEventListener('click',function(e){e.stopPropagation();if(openRv===el&&!fine)close();else open(el)});
+  })};
+  document.addEventListener('click',function(e){if(openRv&&!openRv.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  if('IntersectionObserver' in window){
+    var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){rio.unobserve(e.target);build(e.target)}})},{rootMargin:'300px'});
+    rvs.forEach(function(el){rio.observe(el)});
+  }else{rvs.forEach(build)}
+}
 /* Route map */
 var m=document.getElementById('map');
 if(m&&window.L){
