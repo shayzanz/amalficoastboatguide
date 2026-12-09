@@ -85,6 +85,7 @@ L = {
         ('Are these rankings based on reviews?', 'No. They are editorial scores built on five published criteria. Customer ratings appear separately in the live listings, which come from verified bookings.'),
         ('Is Capri or the Amalfi Coast better by boat?', 'Capri has the more famous sights (Faraglioni, Blue Grotto) and lets you go ashore. The coast route is calmer, shorter and better for swimming in quiet coves. With one day, most people choose Capri.'),
         ('Which tour is best for a honeymoon?', 'A private boat, either a full day to Capri or a half day along the coast ending at sunset off Positano.'),
+        ('How much is a private boat tour on the Amalfi Coast?', 'Roughly €450–900 for a three to four hour coast cruise and €900–2,200 for a full day to Capri, for the whole boat with skipper and fuel. Lunch and the Blue Grotto entry are usually extra.'),
         ('What is the most luxurious boat tour on the Amalfi Coast?', 'A private motor yacht with crew for the day to Capri, from about €2,000 per boat. A private wooden gozzo with lunch at a beach club is the classic, more affordable alternative.'),
     ],
 },
@@ -248,7 +249,7 @@ L = {
  'from-positano': {
     'slug': 'boat-tours-from-positano', 'nav': 'Boat tours from Positano',
     'teaser': 'Capri, sunset cruises and private boats leaving from Positano beach.',
-    'title': 'Positano Boat Tours: Capri Day Trip, Sunset & Private (2027)',
+    'title': 'Positano Boat Tours (2027): Best Small-Group & Private Trips to Capri',
     'desc': 'Positano boat tours compared: the Capri boat tour from Positano (7–8 hours, about €95–170 per person), sunset cruises, private boats and where they leave.',
     'h1': 'Boat tours from Positano', 'lead': 'Positano is the most popular base for boat days, with tours leaving straight from the beach.',
     'answer': 'From Positano the best full-day option is a small-group Capri boat tour: 7 to 8 hours, about 45 to 60 minutes each way, usually €95–170 per person. With only an evening, take the sunset cruise to Li Galli (€50–95). Groups and families should price a private gozzo, roughly €900–2,200 per boat.',
@@ -268,11 +269,20 @@ L = {
 <tr><td>Shared boat tour</td><td>€95–170 per person</td><td>Lap of Capri, Blue Grotto stop, swim stops, time ashore</td></tr>
 <tr><td>Private gozzo</td><td>€900–2,200 per boat</td><td>Same sights at your pace; good value from about six people</td></tr></table>
 <p>If you only want a day walking around Capri town and Anacapri, the ferry is enough. If you want to see the island from the sea and swim, the tour is the better day. Fares and prices change by season: check them for your dates.</p>
+<h2>Best boat tours from Positano to Capri: small group, big boat or private</h2>
+<p>Most Capri tours from Positano follow the same route, so the thing that really changes your day is how many people are on the boat.</p>
+<table><tr><th>Format</th><th>People on board</th><th>Typical price</th><th>Good</th><th>Less good</th></tr>
+<tr><td>Small-group gozzo or speedboat</td><td>about 8–15</td><td>€120–170 per person</td><td>Gets closer to the grottoes, quicker swim stops, the skipper can adjust the plan</td><td>Sells out first in June to September, a bumpier ride on a small boat</td></tr>
+<tr><td>Larger shared boat</td><td>about 20–40</td><td>€95–130 per person</td><td>Cheapest way to do the full lap of Capri, more stable in a swell, more departures</td><td>Slower boarding at each stop, fixed timings, busy deck</td></tr>
+<tr><td>Private boat</td><td>your group only</td><td>€900–2,200 per boat</td><td>You choose the stops and the lunch spot, early start before the crowds</td><td>Only good value from about six people</td></tr></table>
+<p>For two people we would pick a small-group boat: the price gap with a big boat is often only €20–40 each and the day is calmer. Before booking, check three things in the listing: the maximum group size, whether the Blue Grotto stop is included or depends on the sea, and how long you get ashore on Capri. A families' view is in our <a href="{guide:private-vs-group}">private vs shared guide</a>.</p>
 <h2>Tips</h2>
 <p>Book the Capri day for early in your stay so you have a spare day if the sea is rough. Pack cash for the Blue Grotto and the funicular, a hat and reef-safe sunscreen. If you are prone to seasickness, sit at the back of the boat and choose a morning departure, when the sea is usually calmer.</p>''',
     'faq': [('How much is a boat tour from Positano to Capri?', 'A shared small-group Capri boat tour from Positano usually costs €95–170 per person. A private gozzo for the day is roughly €900–2,200 for the whole boat. The Blue Grotto entry is paid separately on the spot.'),
             ('How long is the boat ride from Positano to Capri?', 'About 45 to 60 minutes in a typical tour boat, depending on the boat and the sea.'),
             ('Can I go from Positano to Capri without a tour?', 'Yes, by public ferry in season. A tour adds the lap of the island and swim stops that the ferry does not.'),
+            ('What is the best boat tour from Positano to Capri?', 'For most couples and small families, a small-group tour of about 8 to 15 people: the full lap of Capri, swim stops and two to four hours ashore for €120–170 per person. Groups of six or more often pay less each on a private boat.'),
+            ('Is a small group boat tour from Positano to Capri worth it?', 'Usually yes. It costs about €20–40 more per person than a large shared boat, but stops are quicker, the boat gets closer to the grottoes and the day feels less rushed.'),
             ('Do Positano boat tours run in winter?', 'Very few. The season runs roughly from April to October.')]},
  'from-amalfi': {
     'slug': 'boat-tours-from-amalfi', 'nav': 'Boat tours from Amalfi',
@@ -512,6 +522,13 @@ L['best'].update({
 <li>Kids, a group of six or more, or a special occasion: a private boat. Capri if you have the whole day, the coast if you do not.</li>
 <li>Only one free evening: the sunset trip out of Positano.</li>
 <li>Already on Capri for the day: the round-the-island boat from Marina Grande, then lunch.</li></ul>
+<h2>Private boat tours on the Amalfi Coast: which one?</h2>
+<table><tr><th>Private trip</th><th>Length</th><th>Typical price per boat</th><th>Best for</th></tr>
+<tr><td><a href="{tour:private-coast}">Coast cruise</a>: Praiano, Furore, Emerald Grotto</td><td>3–4 h</td><td>€450–900</td><td>Calm water and swimming in a half day</td></tr>
+<tr><td><a href="{tour:private-capri}">Full day to Capri</a></td><td>6–8 h</td><td>€900–2,200</td><td>Faraglioni, grottoes and lunch on the island at your pace</td></tr>
+<tr><td><a href="{tour:sunset-positano}">Sunset off Positano</a></td><td>2–3 h</td><td>€300–700</td><td>Couples, a proposal, one free evening</td></tr>
+<tr><td>Motor yacht with crew</td><td>full day</td><td>from about €2,000</td><td>Cabin, toilet and more space for a bigger group</td></tr></table>
+<p>The price is for the whole boat, so a private gozzo shared by six people often costs about the same per head as a good small-group tour. For two people a shared small-group boat is usually better value, unless it is a special occasion.</p>
 <h2>Luxury boat tours on the Amalfi Coast</h2>
 <p>"Luxury" here usually means a private boat with a skipper, not a bigger shared one. The top end is a motor yacht with a cabin, toilet and crew, from about €2,000 a day; a classic wooden gozzo with a sun canopy and lunch at a beach club in Capri or Nerano gives a similar feel for less. Ask what is included: fuel, drinks, towels and snorkel gear are standard on good private boats, lunch and the Blue Grotto entry are usually extra. Start with our <a href="{tour:private-capri}">private boat to Capri</a> or the <a href="{tour:private-coast}">private coast cruise</a>, ending at sunset off Positano.</p>''',
 })
