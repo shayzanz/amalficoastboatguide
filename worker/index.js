@@ -12,7 +12,7 @@ const DAY = 86400;
 function json(data, status = 200, maxAge = 0) {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': maxAge ? `public, max-age=${maxAge}` : 'no-store' },
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'X-Robots-Tag': 'noindex', 'Cache-Control': maxAge ? `public, max-age=${maxAge}` : 'no-store' },
   });
 }
 
@@ -65,6 +65,81 @@ async function viatorPhotos(request, env, url, ctx) {
   return res;
 }
 
+// Real traveller reviews for one Viator tour that matches the card's search.
+// Viator rules: reviews are Viator unique content, so they must not be indexed (robots.txt disallows /api/,
+// responses carry X-Robots-Tag: noindex, the page loads them with JS only), and the provider must always be named.
+// The rating summary comes from search (all access levels); review texts need /reviews/product (Full access):
+// if Viator refuses it we still return the rating and an empty list.
+function clip(t, n) {
+  t = String(t || '').replace(/\s+/g, ' ').trim();
+  if (t.length <= n) return t;
+  const c = t.slice(0, n);
+  return c.slice(0, Math.max(c.lastIndexOf(' '), n - 20)).replace(/[\s,.;:!-]+$/, '') + '…';
+}
+
+function viatorPost(env, path, lang, body) {
+  return fetch(`${VIATOR}${path}`, {
+    method: 'POST',
+    headers: {
+      'exp-api-key': env.VIATOR_API_KEY,
+      Accept: 'application/json;version=2.0',
+      'Accept-Language': LANGS[lang] || 'en-US',
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(body),
+  });
+}
+
+async function viatorReviews(request, env, url, ctx) {
+  const q = url.searchParams.get('q') || '';
+  const lang = LANGS[url.searchParams.get('lang')] ? url.searchParams.get('lang') : 'en';
+  if (!QUERIES.has(q)) return json({ error: 'unknown query' }, 400);
+  if (!env.VIATOR_API_KEY) return json({ product: null, reviews: [] }, 200, 600);
+  const cache = caches.default;
+  const key = new Request(`https://cache.internal/viator-reviews?q=${encodeURIComponent(q)}&lang=${lang}`);
+  const hit = await cache.match(key);
+  if (hit) return hit;
+  const r = await viatorSearch(env, q, lang, 5);
+  if (!r.ok) return json({ product: null, reviews: [], status: r.status }, 200, 600);
+  const data = await r.json();
+  const products = ((data.products && data.products.results) || []).filter((p) => p.reviews && p.reviews.totalReviews > 0);
+  // Of the 5 most relevant tours, the one with the most reviews.
+  const p = products.slice().sort((a, b) => b.reviews.totalReviews - a.reviews.totalReviews)[0];
+  if (!p) {
+    const res = json({ product: null, reviews: [] }, 200, DAY);
+    ctx.waitUntil(cache.put(key, res.clone()));
+    return res;
+  }
+  const providers = [...new Set((p.reviews.sources || []).filter((x) => x.totalCount > 0).map((x) => x.provider))];
+  const product = {
+    title: p.title || '', url: p.productUrl || '',
+    rating: Math.round((p.reviews.combinedAverageRating || 0) * 10) / 10,
+    count: p.reviews.totalReviews, providers: providers.length ? providers : ['VIATOR'],
+  };
+  let reviews = [];
+  let rstatus = 0;
+  if (p.productCode) {
+    const base = { productCode: p.productCode, count: 10, start: 1, provider: 'ALL', reviewsForNonPrimaryLocale: true, showMachineTranslated: true };
+    let rr = await viatorPost(env, '/reviews/product', lang, { ...base, sortBy: 'MOST_HELPFUL_PER_LANGUAGE' });
+    if (rr.status === 400) rr = await viatorPost(env, '/reviews/product', lang, { ...base, sortBy: 'MOST_RECENT' });
+    rstatus = rr.status;
+    if (rr.ok) {
+      const rd = await rr.json();
+      reviews = (rd.reviews || [])
+        .filter((x) => x && x.text && x.rating)
+        .slice(0, 3)
+        .map((x) => ({
+          name: clip(x.userName || '', 40), rating: x.rating, title: clip(x.title || '', 80), text: clip(x.text, 260),
+          date: String(x.publishedDate || x.submissionDate || '').slice(0, 10), provider: x.provider || 'VIATOR',
+          translated: !!x.machineTranslated,
+        }));
+    }
+  }
+  const res = json({ product, reviews, rstatus }, 200, DAY);
+  ctx.waitUntil(cache.put(key, res.clone()));
+  return res;
+}
+
 async function viatorStatus(env) {
   if (!env.VIATOR_API_KEY) return json({ ok: false, reason: 'no key' });
   const r = await viatorSearch(env, 'Capri boat tour from Positano', 'en', 1);
@@ -81,9 +156,10 @@ export default {
     }
     try {
       if (url.pathname === '/api/viator/photos') return await viatorPhotos(request, env, url, ctx);
+      if (url.pathname === '/api/viator/reviews') return await viatorReviews(request, env, url, ctx);
       if (url.pathname === '/api/viator/status') return await viatorStatus(env);
     } catch (e) {
-      return json({ photos: [], error: 'upstream' }, 200, 300);
+      return json({ photos: [], reviews: [], error: 'upstream' }, 200, 300);
     }
     return env.ASSETS.fetch(request);
   },

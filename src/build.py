@@ -242,7 +242,7 @@ def tour_card(l, t, cmp='card'):
   <p class="card-desc">{esc(tt['short'])}</p>
   <ul class="feat">{''.join(f'<li>{x}</li>' for x in feats)}</ul>
   </div>
-  <div class="card-side">{sc_html(l, v)}
+  <div class="card-side"><div class="rv" data-rq="{esc(t['q'])}" data-lang="{l}" data-cmp="{cmp}-reviews-{t['id']}">{sc_html(l, v)}</div>
   {price_html(l, t)}
   {btn}<a class="det" href="{url(l, 'tour', t['id'])}">{X[l]['route_details']}</a></div>
 </article>'''
@@ -506,7 +506,7 @@ def tour_page(l, t):
 <div class="tour-head"><div>
 <h1>{esc(tt['name'])}</h1>
 <p class="lead">{esc(tt['short'])}</p></div>
-<div class="score-big" title="{u['our_score']}"><span>{score_word(l, overall(t))}<small>{X[l]['score_short']}</small></span><b>{overall(t):.1f}</b></div></div>
+<div class="rv" data-rq="{esc(t['q'])}" data-lang="{l}" data-cmp="tour-reviews-{t['id']}"><div class="score-big" title="{u['our_score']}"><span>{score_word(l, overall(t))}<small>{X[l]['score_short']}</small></span><b>{overall(t):.1f}</b></div></div></div>
 <div class="tour-grid">
 <div>
   <section class="photos"><h2>{u['live_options']}</h2><p>{u['live_options_p']}</p>
