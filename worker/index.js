@@ -135,7 +135,8 @@ async function viatorReviews(request, env, url, ctx) {
         }));
     }
   }
-  const res = json({ product, reviews, rstatus }, 200, DAY);
+  // Short cache while review texts are refused (e.g. Basic API access), so an upgrade shows up within the hour.
+  const res = json({ product, reviews, rstatus }, 200, rstatus === 200 ? DAY : 3600);
   ctx.waitUntil(cache.put(key, res.clone()));
   return res;
 }
