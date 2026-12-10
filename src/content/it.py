@@ -273,13 +273,21 @@ L = {
 <p>Prezzi indicativi della stagione: cambiano con data, barca e numero di persone. Controlla sempre il prezzo aggiornato per il tuo giorno.</p>
 <h2>Cosa si vede in barca da Sorrento</h2>
 <p>Quasi tutte le gite passano da Punta Campanella, la punta della penisola davanti a Capri, dentro l'area marina protetta. Verso Capri si fa il giro dell'isola: Faraglioni, grotta verde e grotta bianca, faro di Punta Carena e Grotta Azzurra quando è aperta. Verso la Costiera si passa dalla baia di Ieranto e da Nerano, poi gli isolotti di Li Galli prima di arrivare a Positano.</p>
-<h2>Quale prima?</h2>
-<p>Con un solo giorno, la maggior parte sceglie Capri. Con due, fai entrambe, Capri per prima nel caso serva un giorno di riserva per il meteo.</p>
+<h2>Meglio Capri o la Costiera da Sorrento?</h2>
+<table><tr><th></th><th>Gita a Capri</th><th>Gita in Costiera</th><th>Traghetto per Capri</th></tr>
+<tr><td>Tempo in mare</td><td>30–50 minuti per tratta, poi il giro dell'isola</td><td>circa 1 ora e 15 fino a Positano, doppiando Punta Campanella</td><td>20–30 minuti, diretto</td></tr>
+<tr><td>Cosa vedi</td><td>Faraglioni, grotte, Grotta Azzurra se aperta</td><td>Baia di Ieranto, Li Galli, Positano e Amalfi dal mare</td><td>Solo la traversata</td></tr>
+<tr><td>Tempo a terra</td><td>2–4 ore a Capri</td><td>1–2 ore a Positano e ad Amalfi</td><td>Quanto vuoi</td></tr>
+<tr><td>Prezzo indicativo</td><td>80–150 € a persona</td><td>90–160 € a persona</td><td>circa 25–30 € a tratta</td></tr>
+<tr><td>Ideale per</td><td>Bagni e luoghi famosi in un solo giorno</td><td>Vedere la Costiera senza bus e traffico</td><td>Girare Capri e Anacapri per conto tuo</td></tr>
+<tr><td>Attenzione</td><td>Capri è affollata a mezzogiorno in luglio e agosto</td><td>Più ore in mare, più mosso con il vento del pomeriggio</td><td>Niente giro dell'isola, niente soste bagno</td></tr></table>
+<p>Con un solo giorno, la maggior parte sceglie Capri. Con due, fai entrambe, Capri per prima nel caso serva un giorno di riserva per il meteo. In barca privata vale lo stesso: per Capri serve la giornata intera, la Costiera funziona anche in mezza giornata se ti fermi solo a Positano.</p>
 <h2>Consigli</h2>
 <p>A Sorrento ci sono molti operatori: confronta bene dimensione del gruppo e servizi inclusi. Verifica che nel percorso ci siano l'area marina di Punta Campanella e la baia di Ieranto: sono tra i punti più belli per fare il bagno.</p>''',
     'faq': [('Quanto costa una gita in barca da Sorrento?', 'Le gite condivise di un giorno costano circa 80–150 € a persona per Capri e 90–160 € per la Costiera Amalfitana. Una barca privata parte da circa 450 € per qualche ora in costiera.'),
             ('Quanto ci vuole da Sorrento a Capri in barca?', 'Circa 30–50 minuti a seconda della barca.'),
             ('Meglio vedere la Costiera in barca o in bus da Sorrento?', 'In barca se puoi: eviti il traffico e vedi Positano dal mare, come nelle foto classiche.'),
+            ('Meglio Capri o la Costiera Amalfitana da Sorrento?', 'Con un solo giorno, Capri: la traversata è breve e hai grotte, soste bagno e tempo sull\'isola. Scegli la Costiera se vuoi soprattutto vedere Positano e Amalfi senza la strada costiera.'),
             ('Le gite da Sorrento includono il ritiro in hotel?', 'Alcune sì. Controlla i dettagli dell\'annuncio prima di prenotare.')]},
  'capri-blue-grotto': {
     'slug': 'capri-grotta-azzurra-in-barca', 'nav': 'Capri e Grotta Azzurra in barca',
