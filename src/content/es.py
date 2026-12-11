@@ -178,8 +178,23 @@ L = {
     'best_for': 'familias y quien prefiere bañarse a visitar'},
  'sunset-positano': {
     'slug': 'paseo-en-barco-al-atardecer-positano', 'name': 'Paseo en barco al atardecer desde Positano',
-    'title': 'Paseo en barco al atardecer en Positano: qué esperar y precio',
-    'desc': 'Paseo al atardecer desde Positano hasta las islas Li Galli con aperitivo: duración, rango de precios, ruta y consejos.',
+    'title': 'Paseo en barco al atardecer en Positano (2027): horarios y precio',
+    'desc': 'Paseo en barco al atardecer desde Positano a las islas Li Galli: horarios por mes, 2 a 3 horas, unos 50–95 € por persona, compartido o privado.',
+    'more': '''<h3>¿A qué hora sale el paseo al atardecer?</h3>
+<p>Los barcos salen de Positano unas dos horas antes de la puesta de sol, así que la hora cambia durante la temporada. Como referencia: hacia las 18:00 en mayo, las 18:30 en junio y julio, las 17:30 a principios de septiembre y sobre las 16:30 en octubre. El operador confirma la hora exacta el día antes.</p>
+<h3>¿Compartido o privado?</h3>
+<table><tr><th></th><th>Paseo compartido</th><th>Barco privado</th></tr>
+<tr><td>Precio</td><td>unos 50–95 € por persona</td><td>unos 300–700 € por barco</td></tr>
+<tr><td>A bordo</td><td>normalmente 10–30 personas</td><td>solo tu grupo, a menudo hasta 8–12</td></tr>
+<tr><td>Ruta</td><td>fija: Li Galli, un baño y vuelta a Positano</td><td>a tu gusto, por ejemplo las calas de Praiano</td></tr>
+<tr><td>Lo bueno</td><td>barato, sencillo, sin organizar nada</td><td>tranquilo, horario flexible, ideal para una ocasión especial</td></tr>
+<tr><td>Lo menos bueno</td><td>los mejores sitios se llenan pronto</td><td>solo compensa a partir de unas cuatro personas</td></tr></table>
+<p>Para dos personas lo lógico es el compartido, salvo que sea una tarde especial. Si sois cuatro o más, compara el precio del privado por persona: la diferencia suele ser menor de lo que parece.</p>
+<h3>¿Paseo al atardecer o día en Capri?</h3>
+<p>Son cosas distintas. El atardecer es corto y tranquilo, perfecto para una tarde libre. Para ver los Farallones y la Gruta Azul necesitas el día entero: mira la <a href="{tour:capri-positano}">excursión a Capri desde Positano</a>. Mucha gente hace las dos en días diferentes.</p>''',
+    'faq': [('¿Cuánto dura el paseo en barco al atardecer en Positano?', 'Normalmente de dos a tres horas, con una parada para bañarse y un aperitivo a bordo.'),
+            ('¿Cuánto cuesta un paseo en barco al atardecer en Positano?', 'Unos 50–95 € por persona en barco compartido. Un barco privado al atardecer cuesta unos 300–700 € en total.'),
+            ('¿Se ven los Farallones en el paseo al atardecer?', 'Normalmente no: los Farallones están en Capri y un paseo de dos horas se queda en Li Galli y la costa de Positano. Solo un barco privado más largo llega hasta allí.')],
     'short': 'Dos horas en la hora dorada, normalmente con baño y aperitivo frente a Positano.',
     'long': '<p>Las salidas de tarde parten de Positano a última hora, navegan hacia las islas Li Galli para darse un baño y regresan mientras el sol se oculta tras la costa, de modo que ves Positano iluminarse desde el mar. La mayoría incluye una copa de prosecco o un limoncello y algo de picar.</p><p>Es la mejor opción si solo tienes una tarde, y una primera experiencia fácil en barco para niños o para quien teme marearse.</p>',
     'highlights': ['Corto y fácil de encajar', 'La mejor luz del día', 'Buena primera experiencia para niños'],
