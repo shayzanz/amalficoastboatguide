@@ -112,8 +112,25 @@ L = {
     'best_for': 'chi alloggia ad Amalfi, Ravello o Minori'},
  'capri-sorrento': {
     'slug': 'gita-in-barca-capri-da-sorrento', 'name': 'Gita in barca a Capri da Sorrento (condivisa)',
-    'title': 'Gita in barca a Capri da Sorrento: percorso, prezzo e consigli',
-    'desc': 'Gita condivisa in barca a Capri da Sorrento: traversata più breve, mappa del percorso, Grotta Azzurra, soste bagno e prezzo tipico.',
+    'title': 'Gita in barca a Capri da Sorrento (2027): traghetto o tour, orari e prezzi',
+    'desc': 'Da Sorrento a Capri in barca: gita con giro dell\'isola o traghetto, 30–50 minuti di traversata, 80–150 € a persona, Grotta Azzurra e programma.',
+    'more': '''<h3>Da Sorrento a Capri: traghetto, gita in barca o barca privata?</h3>
+<table><thead><tr><th></th><th>Traghetto</th><th>Gita condivisa</th><th>Barca privata</th></tr></thead><tbody>
+<tr><td>Traversata</td><td>20–30 minuti</td><td>30–50 minuti</td><td>30–40 minuti</td></tr>
+<tr><td>Giro dell'isola</td><td>No</td><td>Sì, con soste bagno</td><td>Sì, con i tuoi tempi</td></tr>
+<tr><td>Prezzo indicativo</td><td>circa 25–30 € a tratta</td><td>80–150 € a persona</td><td>900–2.200 € a barca</td></tr>
+<tr><td>Pro</td><td>Costa meno, tante partenze</td><td>Grotte, Faraglioni e bagni con un solo biglietto</td><td>Soste a scelta, partenza presto prima della folla</td></tr>
+<tr><td>Contro</td><td>Marina Grande affollata, niente dal mare</td><td>Orari fissi, ad agosto la barca può essere piena</td><td>Conviene solo da circa sei persone</td></tr>
+</tbody></table>
+<p>Il traghetto basta se vuoi solo salire in Piazzetta o ad Anacapri. Per vedere Faraglioni e grotte e fare il bagno, la gita di solito costa meno del traghetto più un giro dell'isola comprato a Capri.</p>
+<h3>Com'è la giornata</h3>
+<p>Partenza da Marina Piccola verso le 9. La barca costeggia la penisola, spesso con un bagno nella baia di Ieranto, poi fa il giro di Capri: Faraglioni, grotta verde e grotta bianca, faro di Punta Carena e Grotta Azzurra se è aperta. Poi hai circa tre ore libere da Marina Grande e il rientro a Sorrento è verso le 17.</p>
+<h3>Cosa è incluso</h3>
+<p>Barca, skipper, acqua e spesso un bicchiere di prosecco o limoncello. Ingresso alla Grotta Azzurra (circa 20 €, in contanti), funicolare e pranzo sono a parte. Tutte le opzioni da Sorrento sono nella nostra <a href="{guide:from-sorrento}">guida alle gite in barca da Sorrento</a>.</p>''',
+    'faq': [('Quanto ci vuole da Sorrento a Capri in barca?', 'Circa 20–30 minuti con il traghetto veloce e 30–50 minuti con una barca da escursione che segue la costa.'),
+            ('Quanto costa una gita in barca a Capri da Sorrento?', 'Circa 80–150 € a persona in barca condivisa. Una barca privata costa all\'incirca 900–2.200 € per la giornata.'),
+            ('Meglio il traghetto o la gita in barca da Sorrento a Capri?', 'Il traghetto se vuoi solo girare Capri e Anacapri a piedi. La gita se vuoi il giro dell\'isola, le grotte e le soste bagno.'),
+            ('La Grotta Azzurra è inclusa?', 'La barca si ferma davanti quando è aperta, ma l\'ingresso in barchetta a remi (circa 20 € a persona) si paga sul posto. Chiude con il mare mosso.')],
     'short': 'La traversata più breve verso Capri, con più tempo intorno all\'isola.',
     'long': '<p>Sorrento è la base più vicina a Capri: la traversata da Marina Piccola lungo la penisola sorrentina dura ben meno di un\'ora. Resta così più tempo per il giro dell\'isola, i bagni e il tempo libero a terra. Molte barche passano anche dalla baia di Ieranto e dall\'area marina protetta di Punta Campanella.</p><p>A Sorrento ci sono più operatori, quindi la scelta è più ampia e i prezzi un po\' più bassi. Preferisci un piccolo gruppo e verifica se è incluso il ritiro in hotel o solo il punto d\'incontro al porto.</p>',
     'highlights': ['Traversata più breve, più tempo a Capri', 'La scelta di operatori più ampia', 'Spesso il prezzo a persona più basso'],

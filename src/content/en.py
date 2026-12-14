@@ -134,8 +134,25 @@ L = {
     'best_for': 'travellers based in Amalfi, Ravello or Minori'},
  'capri-sorrento': {
     'slug': 'capri-boat-tour-from-sorrento', 'name': 'Capri boat tour from Sorrento (shared)',
-    'title': 'Capri Boat Tour from Sorrento: Route, Price & Tips (2027)',
-    'desc': 'Shared Capri boat tour from Sorrento: shortest crossing, route map, Blue Grotto, swim stops and typical price range.',
+    'title': 'Capri Boat Tour from Sorrento (2027): Ferry or Tour, Times & Price',
+    'desc': 'Sorrento to Capri by boat: island tour or ferry, a 30 to 50 minute crossing, €80–150 per person, the Blue Grotto and how the day goes.',
+    'more': '''<h3>Sorrento to Capri: ferry, boat tour or private boat?</h3>
+<table><thead><tr><th></th><th>Ferry</th><th>Shared boat tour</th><th>Private boat</th></tr></thead><tbody>
+<tr><td>Crossing</td><td>20–30 min</td><td>30–50 min</td><td>30–40 min</td></tr>
+<tr><td>Lap of the island</td><td>No</td><td>Yes, with swim stops</td><td>Yes, at your pace</td></tr>
+<tr><td>Typical price</td><td>around €25–30 each way</td><td>€80–150 per person</td><td>€900–2,200 per boat</td></tr>
+<tr><td>Good</td><td>Cheapest, many departures</td><td>Grottoes, Faraglioni and swimming in one ticket</td><td>Your own stops, early start before the crowds</td></tr>
+<tr><td>Less good</td><td>Busy at Marina Grande, nothing from the sea</td><td>Fixed timings, the boat may be full in August</td><td>Only good value from about six people</td></tr>
+</tbody></table>
+<p>The ferry is enough if you only want to walk up to the Piazzetta or Anacapri. To see the Faraglioni and the grottoes and to swim, the tour usually costs less than a ferry ticket plus a round-the-island boat bought on Capri.</p>
+<h3>How the day goes</h3>
+<p>Boats leave Marina Piccola around 9. The boat follows the peninsula, often with a swim in the Bay of Ieranto, then laps Capri: the Faraglioni, the green and white grottoes, the Punta Carena lighthouse and the Blue Grotto if it is open. You then get about three hours ashore from Marina Grande and are back in Sorrento around 5 pm.</p>
+<h3>What is included</h3>
+<p>The boat, the skipper, water and often a glass of prosecco or limoncello. The Blue Grotto entry (around €20, cash), the funicular and lunch are extra. Every option from Sorrento is in our <a href="{guide:from-sorrento}">Sorrento boat tours guide</a>.</p>''',
+    'faq': [('How long is the boat from Sorrento to Capri?', 'About 20 to 30 minutes on a fast ferry and 30 to 50 minutes on a tour boat that follows the coast.'),
+            ('How much is a boat tour to Capri from Sorrento?', 'About €80–150 per person on a shared small-group boat. A private boat costs roughly €900–2,200 for the day.'),
+            ('Is it better to take the ferry or a boat tour from Sorrento to Capri?', 'The ferry if you only want to walk around Capri town and Anacapri. The tour if you want the lap of the island, the grottoes and swim stops.'),
+            ('Is the Blue Grotto included?', 'The boat stops outside when it is open, but the rowing boat entry (around €20 per person) is paid there. It closes when the sea is rough.')],
     'short': 'The shortest crossing to Capri, with more time around the island.',
     'long': '<p>Sorrento is the closest base to Capri, so the crossing from Marina Piccola past the Sorrento peninsula takes well under an hour. That leaves more of the day for the island lap, the swim stops and free time ashore. Many boats also pass the Bay of Ieranto and the Punta Campanella marine reserve.</p><p>Because Sorrento has more tour operators, the choice is wider and prices are a little lower. Pick a small group and check whether the hotel pickup or the meeting point at the harbour is included.</p>',
     'highlights': ['Shortest crossing, more time on Capri', 'Widest choice of operators', 'Often the lowest price per person'],
