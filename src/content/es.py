@@ -442,7 +442,9 @@ L['home'].update({
 <p>La segunda se queda en <b>la costa</b>. Positano desde el agua, Praiano, el fiordo de Furore con su puente, la Gruta Esmeralda, Amalfi y la diminuta Atrani al lado. Más corta, más tranquila, más baños.</p>
 <p>A partir de ahí depende de quién va a bordo y del tiempo que tengas. Dos personas con presupuesto normal están bien en un barco compartido. Una familia de cinco, o quien celebra algo, debería al menos pedir precio de un gozzo privado: la diferencia suele ser menor de lo que se cree.</p>
 <h2>Sobre las puntuaciones</h2>
-<p>Puntuamos tipos de excursión, no anuncios sueltos, con los criterios de nuestra <a href="{about}">página de método</a>. No escribimos reseñas. Las valoraciones de clientes en los anuncios en directo vienen de reservas verificadas.</p>''',
+<p>Puntuamos tipos de excursión, no anuncios sueltos, con los criterios de nuestra <a href="{about}">página de método</a>. No escribimos reseñas. Las valoraciones de clientes en los anuncios en directo vienen de reservas verificadas.</p>
+<h2>¿Pasáis antes por Roma?</h2>
+<p>Muchos pasan unos días en Roma antes de bajar a la costa. Si queréis ver los monumentos principales sin caminar todo el día, nuestra web hermana <a href="https://romegolfcartguide.com/es/">Rome Golf Cart Guide</a> compara los tours en carrito de golf por Roma: privados o compartidos, precios y recogida en el hotel.</p>''',
 })
 L['best'].update({
     'lead': 'Ocho tipos de día en barco, ordenados. Las notas son nuestras y debajo de cada una explicamos por qué.',

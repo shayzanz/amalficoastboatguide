@@ -423,7 +423,9 @@ L['home'].update({
 <p>Le second reste sur <b>la côte</b>. Positano vue de l'eau, Praiano, le fjord de Furore et son pont, la grotte d'Émeraude, Amalfi et la minuscule Atrani juste à côté. Plus court, plus calme, plus de baignade.</p>
 <p>Après, tout dépend de qui monte à bord et du temps dont vous disposez. Deux personnes avec un budget normal seront très bien sur un bateau partagé. Une famille de cinq, ou ceux qui fêtent quelque chose, devraient au moins demander le prix d'un gozzo privé : l'écart est souvent plus faible qu'on ne le pense.</p>
 <h2>À propos des notes</h2>
-<p>Nous notons des types d'excursion, pas des offres isolées, selon les critères de notre <a href="{about}">page méthode</a>. Nous n'écrivons pas d'avis. Les avis clients dans les offres en direct viennent de réservations vérifiées.</p>''',
+<p>Nous notons des types d'excursion, pas des offres isolées, selon les critères de notre <a href="{about}">page méthode</a>. Nous n'écrivons pas d'avis. Les avis clients dans les offres en direct viennent de réservations vérifiées.</p>
+<h2>Vous passez d'abord par Rome ?</h2>
+<p>Beaucoup passent quelques jours à Rome avant de descendre vers la côte. Pour voir les principaux monuments sans marcher toute la journée, notre site jumeau <a href="https://romegolfcartguide.com/">Rome Golf Cart Guide</a> compare les visites de Rome en voiturette de golf (en anglais).</p>''',
 })
 L['best'].update({
     'lead': 'Huit types de journée en bateau, classés. Les notes sont les nôtres, et la raison est écrite sous chacune.',

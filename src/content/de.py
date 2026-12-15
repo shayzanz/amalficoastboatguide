@@ -441,7 +441,9 @@ L['home'].update({
 <p>Die zweite bleibt <b>an der Küste</b>. Positano vom Wasser aus, Praiano, der Fjord von Furore mit seiner Brücke, die Smaragdgrotte, Amalfi und gleich daneben das winzige Atrani. Kürzer, ruhiger, mehr Baden.</p>
 <p>Danach kommt es darauf an, wer an Bord ist und wie viel Zeit du hast. Zwei Leute mit normalem Budget sind auf einem Gruppenboot gut aufgehoben. Eine Familie mit fünf Personen, oder wer etwas feiert, sollte sich zumindest einen Preis für einen privaten Gozzo geben lassen. Der Unterschied ist oft kleiner als gedacht.</p>
 <h2>Zu den Noten</h2>
-<p>Wir bewerten Tourarten, nicht einzelne Angebote, nach den Kriterien auf unserer <a href="{about}">Methodenseite</a>. Wir schreiben keine Bewertungen. Die Kundenbewertungen in den Live-Angeboten stammen aus verifizierten Buchungen.</p>''',
+<p>Wir bewerten Tourarten, nicht einzelne Angebote, nach den Kriterien auf unserer <a href="{about}">Methodenseite</a>. Wir schreiben keine Bewertungen. Die Kundenbewertungen in den Live-Angeboten stammen aus verifizierten Buchungen.</p>
+<h2>Vorher in Rom?</h2>
+<p>Viele verbringen ein paar Tage in Rom, bevor sie in den Süden fahren. Wer die wichtigsten Sehenswürdigkeiten sehen will, ohne den ganzen Tag zu laufen: Unsere Schwesterseite <a href="https://romegolfcartguide.com/de/">Rome Golf Cart Guide</a> vergleicht Golfcart-Touren in Rom, privat oder in der Gruppe, mit Preisen und Hotelabholung.</p>''',
 })
 L['best'].update({
     'lead': 'Acht Arten von Bootstagen in einer Rangliste. Die Noten sind unsere, die Begründung steht jeweils darunter.',
