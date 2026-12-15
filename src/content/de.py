@@ -112,8 +112,25 @@ L = {
     'best_for': 'Gäste in Amalfi, Ravello oder Minori'},
  'capri-sorrento': {
     'slug': 'capri-bootstour-ab-sorrent', 'name': 'Capri-Bootstour ab Sorrent (Gruppe)',
-    'title': 'Capri-Bootstour ab Sorrent: Route, Preis & Tipps',
-    'desc': 'Capri-Bootstour in der Gruppe ab Sorrent: kürzeste Überfahrt, Routenkarte, Blaue Grotte, Badestopps und üblicher Preisrahmen.',
+    'title': 'Capri-Bootstour ab Sorrent (2027): Fähre oder Tour, Ablauf & Preis',
+    'desc': 'Von Sorrent nach Capri per Boot: Inselrundfahrt oder Fähre, 30 bis 50 Minuten Überfahrt, 80–150 € pro Person, Blaue Grotte und Tagesablauf.',
+    'more': '''<h3>Sorrent nach Capri: Fähre, Bootstour oder Privatboot?</h3>
+<table><thead><tr><th></th><th>Fähre</th><th>Bootstour in der Gruppe</th><th>Privatboot</th></tr></thead><tbody>
+<tr><td>Überfahrt</td><td>20–30 Min.</td><td>30–50 Min.</td><td>30–40 Min.</td></tr>
+<tr><td>Inselrundfahrt</td><td>Nein</td><td>Ja, mit Badestopps</td><td>Ja, in deinem Tempo</td></tr>
+<tr><td>Üblicher Preis</td><td>etwa 25–30 € pro Strecke</td><td>80–150 € pro Person</td><td>900–2.200 € pro Boot</td></tr>
+<tr><td>Vorteile</td><td>Am günstigsten, viele Abfahrten</td><td>Grotten, Faraglioni und Baden mit einem Ticket</td><td>Eigene Stopps, früher Start vor dem Andrang</td></tr>
+<tr><td>Nachteile</td><td>Voll in Marina Grande, nichts vom Meer aus</td><td>Feste Zeiten, im August oft ausgebucht</td><td>Lohnt sich erst ab etwa sechs Personen</td></tr>
+</tbody></table>
+<p>Die Fähre reicht, wenn du nur zur Piazzetta oder nach Anacapri willst. Wer die Faraglioni und die Grotten sehen und baden möchte, zahlt mit der Tour meist weniger als für Fähre plus eine Inselrundfahrt vor Ort.</p>
+<h3>So läuft der Tag</h3>
+<p>Abfahrt in Marina Piccola gegen 9 Uhr. Das Boot folgt der Halbinsel, oft mit einem Badestopp in der Bucht von Ieranto, und umrundet dann Capri: Faraglioni, grüne und weiße Grotte, Leuchtturm Punta Carena und die Blaue Grotte, wenn sie offen ist. Danach hast du etwa drei Stunden Landgang ab Marina Grande und bist gegen 17 Uhr zurück in Sorrent.</p>
+<h3>Was enthalten ist</h3>
+<p>Boot, Skipper, Wasser und oft ein Glas Prosecco oder Limoncello. Der Eintritt in die Blaue Grotte (etwa 20 €, bar), die Standseilbahn und das Mittagessen kommen dazu. Alle Optionen ab Sorrent findest du in unserem <a href="{guide:from-sorrento}">Ratgeber zu Bootstouren ab Sorrent</a>.</p>''',
+    'faq': [('Wie lange dauert die Fahrt von Sorrent nach Capri?', 'Etwa 20 bis 30 Minuten mit der Schnellfähre und 30 bis 50 Minuten mit einem Ausflugsboot, das der Küste folgt.'),
+            ('Was kostet eine Bootstour nach Capri ab Sorrent?', 'Etwa 80–150 € pro Person in der Gruppe. Ein Privatboot kostet ungefähr 900–2.200 € für den Tag.'),
+            ('Fähre oder Bootstour von Sorrent nach Capri?', 'Die Fähre, wenn du nur Capri und Anacapri zu Fuß erkunden willst. Die Tour, wenn du die Inselrundfahrt, die Grotten und Badestopps möchtest.'),
+            ('Ist die Blaue Grotte inklusive?', 'Das Boot hält davor, wenn sie offen ist, aber die Einfahrt im Ruderboot (etwa 20 € pro Person) zahlst du vor Ort. Bei Seegang ist sie geschlossen.')],
     'short': 'Die kürzeste Überfahrt nach Capri, mit mehr Zeit rund um die Insel.',
     'long': '<p>Sorrent ist der nächstgelegene Ausgangspunkt für Capri: Die Überfahrt ab Marina Piccola entlang der Sorrentiner Halbinsel dauert deutlich unter einer Stunde. So bleibt mehr Zeit für die Inselrundfahrt, die Badestopps und den Landgang. Viele Boote fahren auch an der Bucht von Ieranto und dem Meeresschutzgebiet Punta Campanella vorbei.</p><p>In Sorrent gibt es mehr Anbieter, daher ist die Auswahl größer und die Preise etwas niedriger. Wähle eine kleine Gruppe und prüfe, ob ein Hoteltransfer oder nur ein Treffpunkt am Hafen enthalten ist.</p>',
     'highlights': ['Kürzeste Überfahrt, mehr Zeit auf Capri', 'Größte Auswahl an Anbietern', 'Oft der niedrigste Preis pro Person'],
@@ -237,7 +254,7 @@ L = {
  'from-sorrento': {
     'slug': 'bootstouren-ab-sorrent', 'nav': 'Bootstouren ab Sorrent',
     'teaser': 'Der kürzeste Weg nach Capri und Bootstage nach Positano und Amalfi.',
-    'title': 'Bootstouren ab Sorrent: Capri, Positano & Amalfi per Boot',
+    'title': 'Bootstouren ab Sorrent (2027): Capri, Positano & Amalfi, Preise',
     'desc': 'Bootstouren ab Sorrent im Vergleich: Capri-Tagesausflüge, Fahrten an der Amalfiküste nach Positano und Amalfi, Privatboote, Preise und Tipps.',
     'h1': 'Bootstouren ab Sorrent', 'lead': 'Sorrent hat die meisten Abfahrten und die kürzeste Überfahrt nach Capri.',
     'answer': 'Ab Sorrent bringt eine Capri-Gruppentour am meisten Inselzeit fürs Geld. Wer die Amalfiküste selbst sehen will, nimmt den Bootstag nach Positano und Amalfi statt der Küstenstraße.',
@@ -245,11 +262,26 @@ L = {
 <p>Die meisten Touren starten in Marina Piccola unterhalb des Zentrums, erreichbar über Treppen oder den Aufzug an der Villa Comunale. Manche bieten Abholung in Hotels auf der Sorrentiner Halbinsel.</p>
 <h2>Zwei sehr unterschiedliche Tage</h2>
 <p><b>Capri</b> ist weniger als eine Stunde entfernt, daher verbringt eine <a href="{tour:capri-sorrento}">Capri-Tour ab Sorrent</a> mehr Zeit rund um die Insel. <b>Die Amalfiküste</b> liegt auf der anderen Seite der Halbinsel: Ein <a href="{tour:coast-sorrento}">Bootstag nach Positano und Amalfi</a> umrundet die Punta Campanella und spart die langsame Küstenstraße.</p>
-<h2>Was zuerst?</h2>
+<h2>Bootstouren ab Sorrent: Preise und Dauer</h2>
+<table><tr><th>Ausflug</th><th>Dauer</th><th>Üblicher Preis</th></tr>
+<tr><td><a href="{tour:capri-sorrento}">Capri-Bootstour ab Sorrent</a> (Gruppe)</td><td>7–8 Std.</td><td>80–150 € pro Person</td></tr>
+<tr><td><a href="{tour:coast-sorrento}">Amalfiküste: Positano und Amalfi</a> (Gruppe)</td><td>7–8 Std.</td><td>90–160 € pro Person</td></tr>
+<tr><td><a href="{tour:private-capri}">Privatboot nach Capri</a></td><td>6–8 Std.</td><td>900–2.200 € pro Boot</td></tr>
+<tr><td><a href="{tour:private-coast}">Private Küstenfahrt</a></td><td>3–8 Std.</td><td>450–1.500 € pro Boot</td></tr></table>
+<p>Richtwerte für die Saison. Prüfe den aktuellen Preis für dein Datum.</p>
+<h2>Capri oder Amalfiküste ab Sorrent?</h2>
+<table><tr><th></th><th>Capri-Bootstour</th><th>Bootstag Amalfiküste</th><th>Fähre nach Capri</th></tr>
+<tr><td>Zeit auf dem Wasser</td><td>30–50 Min. pro Strecke, dann Inselrundfahrt</td><td>etwa 1 Std. 15 bis Positano, um die Punta Campanella</td><td>20–30 Min., direkt</td></tr>
+<tr><td>Was du siehst</td><td>Faraglioni, Grotten, Blaue Grotte wenn offen</td><td>Bucht von Ieranto, Li Galli, Positano und Amalfi vom Meer</td><td>Nur die Überfahrt</td></tr>
+<tr><td>Zeit an Land</td><td>2–4 Std. auf Capri</td><td>1–2 Std. in Positano und in Amalfi</td><td>So lange du willst</td></tr>
+<tr><td>Gut für</td><td>Baden und die bekannten Ziele an einem Tag</td><td>Die Küste ohne Bus und Stau sehen</td><td>Capri und Anacapri auf eigene Faust</td></tr>
+<tr><td>Achtung</td><td>Capri ist mittags im Juli und August voll</td><td>Längere Fahrt, nachmittags oft mehr Wellengang</td><td>Keine Rundfahrt, keine Badestopps</td></tr></table>
 <p>Mit nur einem Tag wählen die meisten Capri. Mit zwei Tagen beides, Capri zuerst, falls wegen des Wetters ein Ersatztag nötig ist.</p>
 <h2>Tipps</h2>
 <p>In Sorrent gibt es viele Anbieter, vergleiche also Gruppengröße und Leistungen genau. Achte darauf, dass das Meeresschutzgebiet Punta Campanella und die Bucht von Ieranto auf der Route liegen: Dort sind einige der schönsten Badestellen der Gegend.</p>''',
     'faq': [('Wie lange dauert die Bootsfahrt von Sorrent nach Capri?', 'Etwa 30 bis 50 Minuten, je nach Boot.'),
+            ('Was kostet eine Bootstour ab Sorrent?', 'Ganztägige Gruppentouren kosten etwa 80–150 € pro Person nach Capri und 90–160 € entlang der Amalfiküste. Ein Privatboot beginnt bei etwa 450 € für einige Stunden an der Küste.'),
+            ('Capri oder Amalfiküste ab Sorrent?', 'Mit einem Tag Capri: kurze Überfahrt, Grotten, Badestopps und Zeit auf der Insel. Den Bootstag an der Amalfiküste wählst du, wenn du vor allem Positano und Amalfi ohne die Küstenstraße sehen willst.'),
             ('Amalfiküste ab Sorrent besser per Boot oder Bus?', 'Wenn möglich per Boot: kein Stau und der klassische Blick auf Positano vom Meer.'),
             ('Ist bei Touren ab Sorrent die Hotelabholung inklusive?', 'Bei manchen ja. Prüfe die Angebotsdetails vor der Buchung.')]},
  'capri-blue-grotto': {
