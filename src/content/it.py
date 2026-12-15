@@ -457,7 +457,9 @@ L['home'].update({
 <p>Il secondo resta sulla <b>costa</b>. Positano dal mare, Praiano, il fiordo di Furore con il suo ponte, la Grotta dello Smeraldo, Amalfi e la piccolissima Atrani accanto. Più breve, più tranquillo, più bagni.</p>
 <p>Il resto dipende da chi c'è a bordo e da quanto tempo hai. Due persone con un budget normale stanno benissimo su una barca condivisa. Una famiglia di cinque, o chi festeggia qualcosa, dovrebbe almeno chiedere il prezzo di un gozzo privato: spesso la differenza è minore di quanto si pensi.</p>
 <h2>Sui voti</h2>
-<p>Valutiamo i tipi di gita, non i singoli annunci, con i criteri spiegati nella <a href="{about}">pagina sul metodo</a>. Non scriviamo recensioni. Le valutazioni dei clienti negli annunci live vengono da prenotazioni verificate.</p>''',
+<p>Valutiamo i tipi di gita, non i singoli annunci, con i criteri spiegati nella <a href="{about}">pagina sul metodo</a>. Non scriviamo recensioni. Le valutazioni dei clienti negli annunci live vengono da prenotazioni verificate.</p>
+<h2>Passate prima da Roma?</h2>
+<p>Molti passano qualche giorno a Roma prima di scendere in Costiera. Per vedere i monumenti principali senza camminare tutto il giorno, il nostro sito gemello <a href="https://romegolfcartguide.com/">Rome Golf Cart Guide</a> confronta i tour in golf cart a Roma (in inglese).</p>''',
 })
 L['best'].update({
     'lead': 'Otto tipi di giornata in barca, in classifica. I voti sono nostri e le ragioni sono scritte sotto ognuno.',
