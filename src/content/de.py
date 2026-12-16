@@ -210,10 +210,10 @@ L = {
  'from-positano': {
     'slug': 'bootstouren-ab-positano', 'nav': 'Bootstouren ab Positano',
     'teaser': 'Capri, Sonnenuntergang und Privatboote direkt vom Strand in Positano.',
-    'title': 'Bootstouren ab Positano: Capri, Sonnenuntergang & privat',
-    'desc': 'Alle Bootstouren ab Positano im Vergleich: Capri-Tagesausflüge, Sonnenuntergangsfahrten, Privatboote, Preise, Abfahrtsort und Tipps.',
+    'title': 'Bootstouren ab Positano (2027): Capri, Sonnenuntergang & Preise',
+    'desc': 'Bootstouren ab Positano im Vergleich: Capri-Tagesausflug (7–8 Std., etwa 95–170 € p. P.), Sonnenuntergang, Privatboot, Fähre und Abfahrtsort.',
     'h1': 'Bootstouren ab Positano', 'lead': 'Positano ist der beliebteste Ausgangspunkt für Bootstage, mit Abfahrten direkt vom Strand.',
-    'answer': 'Ab Positano ist eine Capri-Bootstour in kleiner Gruppe die beste Ganztagesoption; mit nur einem Abend nimm die Sonnenuntergangsfahrt zu den Li Galli. Gruppen und Familien sollten einen privaten Gozzo anfragen.',
+    'answer': 'Ab Positano ist eine Capri-Bootstour in kleiner Gruppe die beste Ganztagesoption: 7 bis 8 Stunden, etwa 45 bis 60 Minuten pro Strecke, meist 95–170 € pro Person. Mit nur einem Abend nimm die Sonnenuntergangsfahrt zu den Li Galli (50–95 €). Gruppen und Familien sollten einen privaten Gozzo anfragen, etwa 900–2.200 € pro Boot.',
     'body': '''<h2>Wo die Boote ablegen</h2>
 <p>Fast alle Touren starten am Steg der Spiaggia Grande, dem Hauptstrand, wenige Gehminuten vom Zentrum. Die Anbieter haben ihre Kioske am Strand. Sei 15 Minuten vorher da: Im Sommer ist am Steg viel los und die Boote fahren pünktlich ab.</p>
 <h2>Deine Optionen</h2>
@@ -221,9 +221,25 @@ L = {
 <li><b>Sonnenuntergangsfahrt</b> (2–3 Stunden): Li Galli, ein Bad und ein Aperitif. <a href="{tour:sunset-positano}">Details</a>.</li>
 <li><b>Privatboot nach Capri</b>: gleiche Route, dein Tempo. <a href="{tour:private-capri}">Details</a>.</li>
 <li><b>Private Küstenfahrt</b>: Praiano, Furore und die Smaragdgrotte an einem halben Tag. <a href="{tour:private-coast}">Details</a>.</li></ul>
+<h2>Capri-Bootstour ab Positano: so läuft der Tag</h2>
+<p>Abfahrt meist zwischen 9 und 10 Uhr am Steg der Spiaggia Grande. Das Boot hält für einen Badestopp bei den Li Galli oder vor Nerano und fährt dann in 45 bis 60 Minuten nach Capri. Zuerst umrundet es langsam die Insel: Faraglioni mit dem Felsbogen, grüne und weiße Grotte, Leuchtturm Punta Carena und die Blaue Grotte, wenn das Meer sie öffnen lässt. Danach hast du zwei bis vier Stunden Landgang ab Marina Grande, genug für die Standseilbahn zur Piazzetta und ein Mittagessen. Zurück in Positano bist du zwischen 17 und 18 Uhr.</p>
+<h2>Positano nach Capri: Tour, Fähre oder Privatboot?</h2>
+<table><tr><th>Option</th><th>Üblicher Preis</th><th>Was du bekommst</th></tr>
+<tr><td>Linienfähre</td><td>etwa 25–30 € pro Strecke</td><td>Schnellste Überfahrt, keine Inselrundfahrt, keine Badestopps, fester Fahrplan</td></tr>
+<tr><td>Bootstour in der Gruppe</td><td>95–170 € pro Person</td><td>Rundfahrt um Capri, Halt an der Blauen Grotte, Badestopps, Zeit an Land</td></tr>
+<tr><td>Privater Gozzo</td><td>900–2.200 € pro Boot</td><td>Gleiche Ziele in deinem Tempo, lohnt sich ab etwa sechs Personen</td></tr></table>
+<p>Wer nur durch Capri und Anacapri spazieren will, kommt mit der Fähre aus. Wer die Insel vom Meer sehen und baden möchte, hat mit der Tour den schöneren Tag.</p>
+<h2>Kleine Gruppe, großes Boot oder privat?</h2>
+<table><tr><th>Format</th><th>Personen an Bord</th><th>Üblicher Preis</th><th>Vorteile</th><th>Nachteile</th></tr>
+<tr><td>Kleine Gruppe (Gozzo oder Speedboot)</td><td>etwa 8–15</td><td>120–170 € pro Person</td><td>Näher an die Grotten, schnellere Badestopps, flexibler Skipper</td><td>Von Juni bis September früh ausgebucht, bei Wellen unruhiger</td></tr>
+<tr><td>Größeres Gruppenboot</td><td>etwa 20–40</td><td>95–130 € pro Person</td><td>Günstigste Inselrundfahrt, ruhiger bei Seegang, mehr Abfahrten</td><td>Langsameres Ein- und Aussteigen, feste Zeiten, volles Deck</td></tr>
+<tr><td>Privatboot</td><td>nur deine Gruppe</td><td>900–2.200 € pro Boot</td><td>Eigene Stopps und Mittagsplatz, früher Start</td><td>Lohnt sich erst ab etwa sechs Personen</td></tr></table>
+<p>Zu zweit würden wir die kleine Gruppe nehmen: Der Aufpreis zum großen Boot liegt oft nur bei 20–40 € pro Person, der Tag ist ruhiger. Prüfe vor der Buchung die maximale Gruppengröße, ob die Blaue Grotte fest eingeplant ist und wie lange du auf Capri an Land bist.</p>
 <h2>Tipps</h2>
 <p>Buche den Capri-Tag früh im Urlaub, damit ein Ersatztag bleibt, falls das Meer zu rau ist. Nimm Bargeld für die Blaue Grotte und die Standseilbahn mit, dazu einen Hut und meerfreundliche Sonnencreme. Wer zu Seekrankheit neigt, setzt sich nach hinten und wählt eine Abfahrt am Morgen, wenn das Meer meist ruhiger ist.</p>''',
-    'faq': [('Wie lange dauert die Bootsfahrt von Positano nach Capri?', 'Etwa 45 bis 60 Minuten mit einem typischen Ausflugsboot, je nach Boot und Seegang.'),
+    'faq': [('Was kostet eine Bootstour von Positano nach Capri?', 'Eine Capri-Tour in kleiner Gruppe ab Positano kostet meist 95–170 € pro Person. Ein privater Gozzo für den Tag kostet etwa 900–2.200 € für das ganze Boot. Der Eintritt in die Blaue Grotte wird vor Ort bezahlt.'),
+            ('Welche Bootstour ab Positano ist die beste?', 'Für Paare und kleine Familien meist eine Capri-Tour in kleiner Gruppe mit 8 bis 15 Personen. Ab sechs Personen ist ein Privatboot pro Kopf oft günstiger. Mit nur einem Abend die Sonnenuntergangsfahrt.'),
+            ('Wie lange dauert die Bootsfahrt von Positano nach Capri?', 'Etwa 45 bis 60 Minuten mit einem typischen Ausflugsboot, je nach Boot und Seegang.'),
             ('Kann ich ohne Tour von Positano nach Capri?', 'Ja, in der Saison mit der Linienfähre. Die Tour bietet zusätzlich die Inselrundfahrt und Badestopps.'),
             ('Gibt es im Winter Bootstouren ab Positano?', 'Sehr wenige. Die Saison läuft etwa von April bis Oktober.')]},
  'from-amalfi': {
