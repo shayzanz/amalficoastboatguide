@@ -59,7 +59,7 @@ L = {
 <p>Quasi tutte le giornate in barca sono una variante di due percorsi. Il primo va verso ovest fino a <b>Capri</b>: si passa davanti alle isole Li Galli e a Punta Campanella, si fa il giro dell'isola (Faraglioni, Grotta Verde e Grotta Bianca, il faro di Punta Carena, la <b>Grotta Azzurra</b> quando è aperta) e si scende a terra per qualche ora. Il secondo resta sulla <b>costa</b>: Positano, Praiano, il fiordo di Furore, la Grotta dello Smeraldo, Amalfi e Atrani, con soste bagno in calette che non si raggiungono dalla strada.</p>
 <p>Le scelte vere sono tre. <b>Condivisa o privata</b>: un posto in una gita condivisa costa molto meno a persona, una barca privata ti lascia decidere i tempi e per gruppi da sei in su spesso costa quasi uguale a testa. <b>Da dove parti</b>: Sorrento è la più vicina a Capri, Positano è il classico punto di mezzo, da Amalfi si aggiunge circa un'ora di navigazione per tratta. <b>Quanto tempo</b>: due ore al tramonto, mezza giornata in costiera o una giornata intera a Capri.</p>
 <h2>Perché esiste questa guida</h2>
-<p>I risultati di ricerca sono pieni di annunci quasi identici. Noi li raggruppiamo negli otto tipi di gita che esistono davvero, spieghiamo cosa include ciascuno, li valutiamo con cinque criteri pubblici e mostriamo il percorso su una mappa. Non scriviamo recensioni false: le valutazioni dei clienti che vedi arrivano direttamente da prenotazioni verificate.</p>''',
+<p>I risultati di ricerca sono pieni di annunci quasi identici. Noi li raggruppiamo negli nove tipi di gita che esistono davvero, spieghiamo cosa include ciascuno, li valutiamo con cinque criteri pubblici e mostriamo il percorso su una mappa. Non scriviamo recensioni false: le valutazioni dei clienti che vedi arrivano direttamente da prenotazioni verificate.</p>''',
     'faq': [
         ('Qual è la gita in barca migliore in Costiera Amalfitana?', 'Per chi viene la prima volta, una gita a Capri in piccolo gruppo da Positano offre il miglior equilibrio tra luoghi, soste bagno e prezzo. Famiglie e gruppi da sei persone in su di solito stanno meglio con una barca privata. Vedi la <a href="{best}">classifica completa</a>.'),
         ('Quanto costa una gita in barca in Costiera Amalfitana?', 'Le gite condivise di un giorno a Capri costano in genere 80–180 € a persona, a seconda del porto di partenza e della stagione. Le barche private partono da circa 450 € per qualche ora in costiera e arrivano a 900–2.200 € a barca per una giornata a Capri. Dettagli nella <a href="{guide:prices}">guida ai prezzi</a>.'),
@@ -71,7 +71,7 @@ L = {
     'title': 'Migliori gite in barca in Costiera Amalfitana 2027: la classifica',
     'desc': 'Classifica delle gite in barca in Costiera Amalfitana e a Capri: voti su paesaggi, prezzo, tempo, comfort e famiglie. Nessuna recensione falsa.',
     'h1': 'Le migliori gite in barca in Costiera Amalfitana e a Capri',
-    'lead': 'Abbiamo valutato gli otto tipi di gita in barca prenotabili in Costiera Amalfitana con cinque criteri. Ecco la classifica, a chi si adatta ogni gita e cosa sapere prima.',
+    'lead': 'Abbiamo valutato gli nove tipi di gita in barca prenotabili in Costiera Amalfitana con cinque criteri. Ecco la classifica, a chi si adatta ogni gita e cosa sapere prima.',
     'method_short': 'I voti su 10 sono giudizi redazionali basati su percorsi, servizi inclusi, dimensione tipica dei gruppi e prezzi rilevati sugli annunci, pesati come spiegato nella pagina sul metodo. Non sono recensioni di clienti.',
     'live_h2': 'Valutazioni verificate dei clienti', 'live_p': 'Vuoi sapere cosa dicono i viaggiatori? Questi annunci live mostrano le valutazioni verificate e i prezzi per le tue date.',
     'live_q': 'gita in barca Capri',
@@ -417,7 +417,7 @@ L = {
           'h1': 'Come valutiamo le gite in barca',
           'body': '''<p>Amalfi Coast Boat Guide è una guida comparativa indipendente. Non siamo un operatore turistico e non gestiamo barche. Il nostro lavoro è spiegare le opzioni in modo chiaro perché tu possa scegliere la giornata in mare giusta.</p>
 <h2>Cosa valutiamo</h2>
-<p>Non valutiamo singoli annunci che cambiano ogni settimana. Valutiamo gli <b>otto tipi di gita in barca</b> che esistono davvero in Costiera Amalfitana e a Capri, in base a percorsi, servizi tipici inclusi, dimensione dei gruppi e fasce di prezzo rilevate su molti annunci. Ogni tipo riceve un voto su 10 per cinque criteri, combinati con pesi fissi.</p>
+<p>Non valutiamo singoli annunci che cambiano ogni settimana. Valutiamo gli <b>nove tipi di gita in barca</b> che esistono davvero in Costiera Amalfitana e a Capri, in base a percorsi, servizi tipici inclusi, dimensione dei gruppi e fasce di prezzo rilevate su molti annunci. Ogni tipo riceve un voto su 10 per cinque criteri, combinati con pesi fissi.</p>
 <h2>Nessuna recensione falsa</h2>
 <p>Non scriviamo né inventiamo recensioni di clienti. Dove vedi valutazioni dei clienti, provengono direttamente dagli annunci live dei nostri partner relativi a prenotazioni verificate.</p>
 <h2>Come guadagniamo</h2>
@@ -462,7 +462,7 @@ L['home'].update({
 <p>Molti passano qualche giorno a Roma prima di scendere in Costiera. Per vedere i monumenti principali senza camminare tutto il giorno, il nostro sito gemello <a href="https://romegolfcartguide.com/">Rome Golf Cart Guide</a> confronta i tour in golf cart a Roma (in inglese).</p>''',
 })
 L['best'].update({
-    'lead': 'Otto tipi di giornata in barca, in classifica. I voti sono nostri e le ragioni sono scritte sotto ognuno.',
+    'lead': 'Nove tipi di giornata in barca, in classifica. I voti sono nostri e le ragioni sono scritte sotto ognuno.',
     'body': '''<h2>Se vuoi solo una risposta</h2>
 <ul><li>Prima volta, budget normale: gita condivisa a Capri da dove alloggi.</li>
 <li>Bambini, gruppo da sei in su o un'occasione speciale: barca privata. Capri se hai tutta la giornata, la costa se no.</li>
@@ -474,7 +474,7 @@ L['guides']['with-kids']['lead'] = 'Ai bambini la barca piace quasi sempre, l\'a
 L['guides']['best-time']['lead'] = 'Le barche escono più o meno da aprile a ottobre, ma maggio e settembre sono un\'altra cosa rispetto ad agosto.'
 L['about']['body'] = '''<p>amalficoastboatguide.com è un piccolo sito indipendente. Non siamo un operatore turistico e non abbiamo barche. Lo abbiamo fatto perché prenotare una giornata in barca qui è più complicato del necessario: la stessa gita si trova sotto decine di nomi e a prezzi molto diversi.</p>
 <h2>Cosa valutiamo</h2>
-<p>Gli annunci cambiano ogni settimana, quindi non li valutiamo uno per uno. Valutiamo gli otto tipi di gita che esistono davvero in Costiera e intorno a Capri, guardando il percorso, cosa è incluso di solito, la dimensione tipica dei gruppi e i prezzi che vediamo su molti annunci. Ogni tipo riceve un voto su 10 per cinque criteri, e un peso fisso li combina in un unico voto.</p>
+<p>Gli annunci cambiano ogni settimana, quindi non li valutiamo uno per uno. Valutiamo gli nove tipi di gita che esistono davvero in Costiera e intorno a Capri, guardando il percorso, cosa è incluso di solito, la dimensione tipica dei gruppi e i prezzi che vediamo su molti annunci. Ogni tipo riceve un voto su 10 per cinque criteri, e un peso fisso li combina in un unico voto.</p>
 <h2>Recensioni</h2>
 <p>Non scriviamo né inventiamo recensioni. Le valutazioni dei clienti su questo sito arrivano solo dagli annunci live dei nostri partner, legati a prenotazioni reali.</p>
 <h2>Soldi</h2>
@@ -494,3 +494,38 @@ L['ui'].update({'book_now': 'Prenota ora', 'compare_prices': 'Confronta i prezzi
     'widget_consent': 'Qui compaiono foto reali, prezzi per le tue date e valutazioni verificate dei viaggiatori dal nostro partner di prenotazione, dopo che accetti i suoi cookie.',
     'live_options': 'Foto, prezzi e valutazioni dei viaggiatori',
     'live_options_p': 'Le versioni prenotabili di questa gita, con le foto degli operatori e le valutazioni di prenotazioni verificate.'})
+
+# New tour type added 2026-12-17 (GSC: yacht charter cost / luxury queries)
+L['tours']['yacht-charter'] = {'slug': 'noleggio-yacht-con-equipaggio-costiera-amalfitana',
+ 'name': 'Yacht privato con equipaggio (Capri e Costiera)',
+ 'title': 'Noleggio yacht in Costiera Amalfitana con equipaggio (2027): prezzi',
+ 'desc': 'Yacht privato con skipper in Costiera Amalfitana e a Capri: da circa 2.000 € al giorno a barca, cosa è incluso, yacht o gozzo e come organizzare la giornata.',
+ 'short': 'Uno yacht a motore con skipper ed equipaggio per la giornata, con cabina, bagno e spazio per un gruppo più grande.',
+ 'long': "<p>Lo yacht è il livello più alto della giornata in barca privata. Hai uno yacht a motore, di solito tra 12 e 20 metri, con skipper e spesso un marinaio, un ponte all'ombra, una cabina e "
+         'il bagno a bordo. La giornata tipica parte la mattina da Positano, Amalfi o Sorrento, fa il giro di Capri con lunghe soste bagno ai Faraglioni e alle grotte e rientra lungo la costa '
+         'passando da Nerano e Li Galli.</p><p>Costa più di un gozzo in legno, ma è più comodo in una giornata lunga, più stabile quando il mare si alza e abbastanza spazioso per gruppi di 10 o 12 '
+         'persone.</p>',
+ 'more': '<h3>Quanto costa noleggiare uno yacht in Costiera Amalfitana?</h3>\n'
+         '<table><tr><th>Barca</th><th>Prezzo tipico al giorno, a barca</th><th>Ideale per</th></tr>\n'
+         '<tr><td>Gozzo in legno, 8–10 m</td><td>900–2.200 €</td><td>Coppie e famiglie fino a circa 8 persone</td></tr>\n'
+         '<tr><td>Yacht a motore, 12–15 m</td><td>circa 2.000–3.500 €</td><td>Gruppi fino a 10–12 che vogliono cabina e bagno</td></tr>\n'
+         '<tr><td>Yacht più grande, da 18 m</td><td>da circa 4.000 €</td><td>Feste, più equipaggio, più spazio</td></tr></table>\n'
+         '<p>Nelle uscite giornaliere il carburante per un normale giro di Capri è spesso incluso, ma chiedilo: alcuni quotano solo la barca e aggiungono il carburante alla fine. Bevande, pranzo a '
+         "terra, Grotta Azzurra e mancia all'equipaggio di solito sono a parte. Sono fasce indicative della stagione: controlla il prezzo per la tua data.</p>\n"
+         '<h3>Yacht o gozzo?</h3>\n'
+         "<p>Da due a sei persone in una giornata calma d'estate, un buon gozzo ti fa vedere le stesse cose spendendo meno e si avvicina meglio agli scogli. Scegli lo yacht se siete più di otto, se "
+         'serve un bagno vero e tanta ombra, o se volete il pranzo servito a bordo. Lo yacht regge meglio anche il vento del pomeriggio al rientro.</p>\n'
+         '<h3>Come organizzare la giornata</h3>\n'
+         '<p>Chiedi di partire presto, verso le 9, così arrivi ai Faraglioni e alla Grotta Azzurra prima delle barche condivise. Prenota il pranzo a Marina Piccola, a Nerano o in un lido, oppure '
+         "chiedi all'equipaggio di servirlo a bordo. Giugno e settembre sono il miglior compromesso tra mare caldo e disponibilità; a luglio e agosto gli yacht migliori si prenotano settimane "
+         'prima.</p>',
+ 'faq': [('Quanto costa noleggiare uno yacht in Costiera Amalfitana?',
+          'Circa 2.000–3.500 € al giorno per uno yacht a motore di 12–15 metri con skipper, e da circa 4.000 € per yacht più grandi. Un gozzo in legno costa 900–2.200 €. Verifica se il carburante è '
+          'incluso.'),
+         ('Si può noleggiare uno yacht con skipper per un giorno?',
+          'Sì. Quasi tutte le uscite giornaliere in Costiera hanno lo skipper incluso e non serve la patente. Senza skipper si noleggiano solo piccole barche fino a 40 cavalli.'),
+         ('Quante persone stanno su uno yacht per la giornata?', 'Di solito 10–12 su uno yacht di 12–15 metri. Per gruppi più grandi serve uno yacht più grande o due barche insieme.'),
+         ('Qual è il periodo migliore per noleggiare uno yacht in Costiera?', 'Giugno e settembre: mare caldo, tempo stabile e più disponibilità che a luglio e agosto.')],
+ 'highlights': ['Cabina, bagno e ombra a bordo', 'Lunghi bagni ai Faraglioni e alle grotte', 'Più stabile e spazioso di una barca piccola'],
+ 'watch': ['Il modo più caro di vedere Capri', 'Carburante e pranzo a volte a parte', 'Barca grande, meno vicina agli scogli'],
+ 'best_for': 'gruppi, feste e chi vuole comodità in una giornata lunga'}

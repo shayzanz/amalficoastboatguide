@@ -60,7 +60,7 @@ L = {
 <p>Almost every boat day here is a variation on two routes. The first heads west to <b>Capri</b>: you cross past the Li Galli islands and Punta Campanella, circle the island (Faraglioni rocks, the green and white grottoes, the lighthouse at Punta Carena, the <b>Blue Grotto</b> when it is open) and get a few hours ashore. The second stays on <b>the coast itself</b>: Positano, Praiano, the Furore fjord, the Emerald Grotto, Amalfi and Atrani, with swim stops in coves you cannot reach by road.</p>
 <p>The real choices are three. <b>Shared or private</b>: a shared seat costs far less per person, a private boat lets you set the pace and is often cheaper per head for groups of six or more. <b>Where you start</b>: Sorrento is closest to Capri, Positano is the classic middle ground, Amalfi adds about an hour of sailing each way. <b>How long</b>: a two hour sunset trip, a half day along the coast or a full day to Capri.</p>
 <h2>Why this guide exists</h2>
-<p>Search results for these tours are full of near-identical listings. We group them into the eight tour types that really exist, explain what each one includes, score them on five published criteria and show the route on a map. We do not write fake reviews: customer ratings you see come straight from verified bookings.</p>''',
+<p>Search results for these tours are full of near-identical listings. We group them into the nine tour types that really exist, explain what each one includes, score them on five published criteria and show the route on a map. We do not write fake reviews: customer ratings you see come straight from verified bookings.</p>''',
     'faq': [
         ('What is the best boat tour on the Amalfi Coast?', 'For most first-time visitors, a small-group Capri boat tour from Positano gives the best mix of sights, swim stops and price. Families and groups of six or more usually do better with a private boat. See our <a href="{best}">full ranking</a>.'),
         ('How much does a boat tour on the Amalfi Coast cost?', 'Shared full-day tours to Capri typically cost €80–180 per person depending on the starting town and season. Private boats start around €450 for a few hours on the coast and reach €900–2,200 per boat for a full day to Capri. Details in our <a href="{guide:prices}">price guide</a>.'),
@@ -72,7 +72,7 @@ L = {
     'title': 'Best Amalfi Coast Boat Tours 2027: Capri, Private & Luxury, Ranked',
     'desc': 'Our ranking of Amalfi Coast and Capri boat tours, scored on scenery, value, time, comfort and family-friendliness. Transparent method, no fake reviews.',
     'h1': 'The best Amalfi Coast and Capri boat tours, ranked',
-    'lead': 'We scored the eight types of boat tour you can book on the Amalfi Coast on five criteria. Here is the ranking, who each tour suits and what to watch out for.',
+    'lead': 'We scored the nine types of boat tour you can book on the Amalfi Coast on five criteria. Here is the ranking, who each tour suits and what to watch out for.',
     'method_short': 'Scores out of 10 are editorial judgements based on routes, inclusions, typical group sizes and prices across listings, weighted as explained on our method page. They are not customer reviews.',
     'live_h2': 'Verified customer ratings', 'live_p': 'Want to see what travellers say? These live listings show verified ratings and prices for your dates.',
     'live_q': 'Capri boat tour',
@@ -509,7 +509,7 @@ L = {
           'h1': 'How we rate boat tours',
           'body': '''<p>Amalfi Coast Boat Guide is an independent comparison guide. We are not a tour operator and we do not run boats. Our job is to explain the options clearly so you can choose the right day at sea.</p>
 <h2>What we score</h2>
-<p>We do not score individual listings that change every week. We score the <b>eight types of boat tour</b> that actually exist on the Amalfi Coast and Capri, based on their routes, typical inclusions, group sizes and price ranges across many listings. Each type gets a score out of 10 on five criteria, combined with fixed weights.</p>
+<p>We do not score individual listings that change every week. We score the <b>nine types of boat tour</b> that actually exist on the Amalfi Coast and Capri, based on their routes, typical inclusions, group sizes and price ranges across many listings. Each type gets a score out of 10 on five criteria, combined with fixed weights.</p>
 <h2>No fake reviews</h2>
 <p>We never write or invent customer reviews. Where you see customer ratings, they come directly from our booking partners' live listings of verified bookings.</p>
 <h2>How we earn money</h2>
@@ -554,7 +554,7 @@ L['home'].update({
 <p>Many people spend a few days in Rome before heading south. If you want to see Rome's main sights without walking all day, our sister site <a href="https://romegolfcartguide.com/">Rome Golf Cart Guide</a> compares golf cart tours in Rome: private or shared, prices and hotel pickup.</p>''',
 })
 L['best'].update({
-    'lead': 'Eight kinds of boat day, ranked. Scores are ours, the reasons are written out under each one.',
+    'lead': 'Nine kinds of boat day, ranked. Scores are ours, the reasons are written out under each one.',
     'body': '''<h2>If you just want an answer</h2>
 <ul><li>First time here, normal budget: a shared Capri trip from wherever you are staying.</li>
 <li>Kids, a group of six or more, or a special occasion: a private boat. Capri if you have the whole day, the coast if you do not.</li>
@@ -565,7 +565,7 @@ L['best'].update({
 <tr><td><a href="{tour:private-coast}">Coast cruise</a>: Praiano, Furore, Emerald Grotto</td><td>3–4 h</td><td>€450–900</td><td>Calm water and swimming in a half day</td></tr>
 <tr><td><a href="{tour:private-capri}">Full day to Capri</a></td><td>6–8 h</td><td>€900–2,200</td><td>Faraglioni, grottoes and lunch on the island at your pace</td></tr>
 <tr><td><a href="{tour:sunset-positano}">Sunset off Positano</a></td><td>2–3 h</td><td>€300–700</td><td>Couples, a proposal, one free evening</td></tr>
-<tr><td>Motor yacht with crew</td><td>full day</td><td>from about €2,000</td><td>Cabin, toilet and more space for a bigger group</td></tr></table>
+<tr><td><a href="{tour:yacht-charter}">Motor yacht with crew</a></td><td>full day</td><td>from about €2,000</td><td>Cabin, toilet and more space for a bigger group</td></tr></table>
 <p>The price is for the whole boat, so a private gozzo shared by six people often costs about the same per head as a good small-group tour. For two people a shared small-group boat is usually better value, unless it is a special occasion.</p>
 <h2>Luxury boat tours on the Amalfi Coast</h2>
 <p>"Luxury" here usually means a private boat with a skipper, not a bigger shared one. The top end is a motor yacht with a cabin, toilet and crew, from about €2,000 a day; a classic wooden gozzo with a sun canopy and lunch at a beach club in Capri or Nerano gives a similar feel for less. Ask what is included: fuel, drinks, towels and snorkel gear are standard on good private boats, lunch and the Blue Grotto entry are usually extra. Start with our <a href="{tour:private-capri}">private boat to Capri</a> or the <a href="{tour:private-coast}">private coast cruise</a>, ending at sunset off Positano.</p>''',
@@ -575,7 +575,7 @@ L['guides']['with-kids']['lead'] = 'Children usually love the boat and hate the 
 L['guides']['best-time']['lead'] = 'Boats run from about April to October, but May and September are a different experience from August.'
 L['about']['body'] = '''<p>amalficoastboatguide.com is a small independent site. We are not a tour operator and we do not own boats. We put this together because booking a boat day here is more confusing than it should be: the same trip is sold under dozens of names at very different prices.</p>
 <h2>What we score</h2>
-<p>Listings change every week, so we do not score them one by one. We score the eight kinds of trip that actually exist on the Amalfi Coast and around Capri, looking at the route, what is usually included, typical group size and the prices we see across many listings. Each kind gets a mark out of 10 on five criteria, and a fixed weighting turns those into one score.</p>
+<p>Listings change every week, so we do not score them one by one. We score the nine kinds of trip that actually exist on the Amalfi Coast and around Capri, looking at the route, what is usually included, typical group size and the prices we see across many listings. Each kind gets a mark out of 10 on five criteria, and a fixed weighting turns those into one score.</p>
 <h2>Reviews</h2>
 <p>We do not write or invent customer reviews. Customer ratings on this site come only from our booking partners' live listings, which are tied to real bookings.</p>
 <h2>Money</h2>
@@ -613,3 +613,35 @@ L['home']['faq'] += [
     ('How long is a boat tour on the Amalfi Coast?', 'A sunset cruise lasts two to three hours, a half-day private trip along the coast three to four, and a full day to Capri seven to nine hours depending on where you start.'),
     ('When is the boat season on the Amalfi Coast?', 'Most tours run from April to October. May, June and September give the best mix of warm sea, calm water and fewer boats; in winter only a few private boats go out on calm days.'),
 ]
+
+# New tour type added 2026-12-17 (GSC: yacht charter cost / luxury queries)
+L['tours']['yacht-charter'] = {'slug': 'private-yacht-charter-amalfi-coast',
+ 'name': 'Private yacht charter with crew (Capri & the coast)',
+ 'title': 'Amalfi Coast Yacht Charter with Crew (2027): Cost, Boats & Day Plan',
+ 'desc': 'Private yacht charter on the Amalfi Coast and Capri: day cost from about €2,000 per boat, what is included, yacht vs gozzo, and how to plan the day.',
+ 'short': 'A motor yacht with skipper and crew for the day, with a cabin, toilet and room for a bigger group.',
+ 'long': '<p>A yacht charter is the top end of a private boat day. You get a motor yacht, usually 12 to 20 metres, with a skipper and often a second crew member, a shaded deck, a cabin and a toilet '
+         'on board. The usual day leaves Positano, Amalfi or Sorrento in the morning, laps Capri with long swim stops at the Faraglioni and the grottoes, and comes back along the coast past Nerano '
+         'and Li Galli.</p><p>It costs more than a wooden gozzo, but it is more comfortable on a long day, steadier when the sea picks up and roomy enough for groups of 10 to 12.</p>',
+ 'more': '<h3>How much does a yacht charter cost on the Amalfi Coast?</h3>\n'
+         '<table><tr><th>Boat</th><th>Typical day price per boat</th><th>Good for</th></tr>\n'
+         '<tr><td>Wooden gozzo, 8–10 m</td><td>€900–2,200</td><td>Couples and families up to about 8, classic look</td></tr>\n'
+         '<tr><td>Motor yacht, 12–15 m</td><td>about €2,000–3,500</td><td>Groups up to 10–12 who want a cabin and a toilet</td></tr>\n'
+         '<tr><td>Larger yacht, 18 m and up</td><td>from about €4,000</td><td>Celebrations, more crew, more space</td></tr></table>\n'
+         '<p>Fuel for a normal Capri day is often included on day charters, but check it: some quote the boat only and add fuel at the end. Drinks, lunch ashore, the Blue Grotto entry and the crew '
+         'tip are usually extra. These are indicative ranges for the season; check the price for your date.</p>\n'
+         '<h3>Yacht or gozzo?</h3>\n'
+         '<p>For two to six people on a calm summer day, a good gozzo gives you the same sights for less money and is easier to bring close to the rocks. Choose a yacht if you are more than eight, '
+         'if anyone needs a proper toilet and shade, or if you want lunch served on board. The yacht also copes better with the afternoon wind on the way back.</p>\n'
+         '<h3>How to plan the day</h3>\n'
+         '<p>Ask to leave early, around 9, so you reach the Faraglioni and the Blue Grotto before the shared boats. Book a table for lunch in Marina Piccola, Nerano or a beach club, or ask the crew '
+         'to serve lunch on board. June and September give the best mix of warm water and availability; in July and August the best yachts go weeks ahead.</p>',
+ 'faq': [('How much does it cost to charter a yacht on the Amalfi Coast?',
+          'Roughly €2,000–3,500 a day for a 12 to 15 metre motor yacht with skipper, and from about €4,000 for larger yachts. A wooden gozzo costs €900–2,200. Check whether fuel is included.'),
+         ('Can you hire a yacht with a captain for a day?',
+          'Yes. Almost all day charters on the Amalfi Coast come with a skipper, and you do not need a licence. Bareboat hire is only for small boats up to 40 hp.'),
+         ('How many people fit on a day charter yacht?', 'Usually 10 to 12 on a 12 to 15 metre yacht. For bigger groups, book a larger yacht or two boats travelling together.'),
+         ('When is the best time to charter a yacht on the Amalfi Coast?', 'June and September: warm sea, settled weather and better availability than July and August.')],
+ 'highlights': ['Cabin, toilet and shade on board', 'Long swims at the Faraglioni and grottoes', 'Steadier and roomier than a small boat'],
+ 'watch': ['The most expensive way to see Capri', 'Fuel and lunch are sometimes extra', 'Bigger boat, less close to the rocks'],
+ 'best_for': 'groups, celebrations and anyone who wants comfort on a long day'}

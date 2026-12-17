@@ -5,7 +5,7 @@ const LANGS = { en: 'en-US', it: 'it-IT', es: 'es-ES', de: 'de-DE', fr: 'fr-FR' 
 const QUERIES = new Set([
   'Capri boat tour from Positano', 'Capri boat tour from Amalfi', 'Capri boat tour from Sorrento',
   'Amalfi Coast boat tour from Sorrento', 'private boat tour Capri', 'private boat tour Amalfi Coast',
-  'Positano sunset boat tour', 'Capri island boat tour Blue Grotto',
+  'Positano sunset boat tour', 'Capri island boat tour Blue Grotto', 'Amalfi Coast yacht charter',
 ]);
 const DAY = 86400;
 
