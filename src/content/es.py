@@ -59,7 +59,7 @@ L = {
 <p>Casi todos los días en barco son una variante de dos rutas. La primera va hacia el oeste hasta <b>Capri</b>: se pasa junto a las islas Li Galli y Punta Campanella, se rodea la isla (los Farallones, las grutas Verde y Blanca, el faro de Punta Carena, la <b>Gruta Azul</b> cuando está abierta) y se baja a tierra unas horas. La segunda se queda en <b>la propia costa</b>: Positano, Praiano, el fiordo de Furore, la Gruta Esmeralda, Amalfi y Atrani, con paradas para bañarse en calas a las que no se llega por carretera.</p>
 <p>Las decisiones reales son tres. <b>Compartida o privada</b>: una plaza compartida cuesta mucho menos por persona; un barco privado te deja marcar el ritmo y, para grupos de seis o más, a menudo sale casi igual por cabeza. <b>Desde dónde sales</b>: Sorrento es la más cercana a Capri, Positano es el punto intermedio clásico y desde Amalfi se suma una hora de navegación por trayecto. <b>Cuánto tiempo</b>: dos horas al atardecer, media jornada por la costa o un día completo en Capri.</p>
 <h2>Por qué existe esta guía</h2>
-<p>Los resultados de búsqueda están llenos de anuncios casi idénticos. Los agrupamos en los ocho tipos de excursión que existen de verdad, explicamos qué incluye cada uno, los puntuamos con cinco criterios públicos y mostramos la ruta en un mapa. No escribimos reseñas falsas: las valoraciones de clientes que ves vienen directamente de reservas verificadas.</p>''',
+<p>Los resultados de búsqueda están llenos de anuncios casi idénticos. Los agrupamos en los nueve tipos de excursión que existen de verdad, explicamos qué incluye cada uno, los puntuamos con cinco criterios públicos y mostramos la ruta en un mapa. No escribimos reseñas falsas: las valoraciones de clientes que ves vienen directamente de reservas verificadas.</p>''',
     'faq': [
         ('¿Cuál es la mejor excursión en barco por la Costa Amalfitana?', 'Para quien va por primera vez, una excursión a Capri en grupo reducido desde Positano ofrece el mejor equilibrio entre lugares, baños y precio. Familias y grupos de seis o más suelen estar mejor en un barco privado. Consulta el <a href="{best}">ranking completo</a>.'),
         ('¿Cuánto cuesta una excursión en barco por la Costa Amalfitana?', 'Las excursiones compartidas de día completo a Capri suelen costar 80–180 € por persona según el puerto de salida y la temporada. Los barcos privados empiezan en unos 450 € por unas horas en la costa y llegan a 900–2.200 € por barco para un día en Capri. Más detalles en la <a href="{guide:prices}">guía de precios</a>.'),
@@ -71,7 +71,7 @@ L = {
     'title': 'Mejores excursiones en barco por la Costa Amalfitana 2027: ranking',
     'desc': 'Ranking de excursiones en barco por la Costa Amalfitana y Capri: notas por paisajes, precio, tiempo, comodidad y familias. Sin reseñas falsas.',
     'h1': 'Las mejores excursiones en barco por la Costa Amalfitana y Capri',
-    'lead': 'Hemos puntuado los ocho tipos de excursión en barco que se pueden reservar en la Costa Amalfitana con cinco criterios. Este es el ranking, a quién le conviene cada una y qué tener en cuenta.',
+    'lead': 'Hemos puntuado los nueve tipos de excursión en barco que se pueden reservar en la Costa Amalfitana con cinco criterios. Este es el ranking, a quién le conviene cada una y qué tener en cuenta.',
     'method_short': 'Las notas sobre 10 son valoraciones editoriales basadas en rutas, servicios incluidos, tamaño habitual de los grupos y precios observados en los anuncios, ponderadas como explicamos en la página del método. No son reseñas de clientes.',
     'live_h2': 'Valoraciones verificadas de clientes', 'live_p': '¿Quieres saber qué opinan los viajeros? Estos anuncios en directo muestran valoraciones verificadas y los precios para tus fechas.',
     'live_q': 'excursión en barco Capri',
@@ -402,7 +402,7 @@ L = {
           'h1': 'Cómo valoramos las excursiones en barco',
           'body': '''<p>Amalfi Coast Boat Guide es una guía comparativa independiente. No somos un operador turístico ni gestionamos barcos. Nuestro trabajo es explicar las opciones con claridad para que elijas el día en el mar que más te conviene.</p>
 <h2>Qué puntuamos</h2>
-<p>No puntuamos anuncios concretos que cambian cada semana. Puntuamos los <b>ocho tipos de excursión en barco</b> que existen realmente en la Costa Amalfitana y Capri, según sus rutas, servicios habituales, tamaño de los grupos y rangos de precio observados en muchos anuncios. Cada tipo recibe una nota sobre 10 en cinco criterios, combinados con pesos fijos.</p>
+<p>No puntuamos anuncios concretos que cambian cada semana. Puntuamos los <b>nueve tipos de excursión en barco</b> que existen realmente en la Costa Amalfitana y Capri, según sus rutas, servicios habituales, tamaño de los grupos y rangos de precio observados en muchos anuncios. Cada tipo recibe una nota sobre 10 en cinco criterios, combinados con pesos fijos.</p>
 <h2>Sin reseñas falsas</h2>
 <p>Nunca escribimos ni inventamos reseñas de clientes. Cuando ves valoraciones de clientes, proceden directamente de los anuncios en directo de nuestros socios, de reservas verificadas.</p>
 <h2>Cómo ganamos dinero</h2>
@@ -447,7 +447,7 @@ L['home'].update({
 <p>Muchos pasan unos días en Roma antes de bajar a la costa. Si queréis ver los monumentos principales sin caminar todo el día, nuestra web hermana <a href="https://romegolfcartguide.com/es/">Rome Golf Cart Guide</a> compara los tours en carrito de golf por Roma: privados o compartidos, precios y recogida en el hotel.</p>''',
 })
 L['best'].update({
-    'lead': 'Ocho tipos de día en barco, ordenados. Las notas son nuestras y debajo de cada una explicamos por qué.',
+    'lead': 'Nueve tipos de día en barco, ordenados. Las notas son nuestras y debajo de cada una explicamos por qué.',
     'body': '''<h2>Si solo quieres una respuesta</h2>
 <ul><li>Primera vez, presupuesto normal: excursión compartida a Capri desde donde te alojes.</li>
 <li>Niños, grupo de seis o más, o una ocasión especial: barco privado. Capri si tienes el día entero, la costa si no.</li>
@@ -459,7 +459,7 @@ L['guides']['with-kids']['lead'] = 'A los niños casi siempre les encanta el bar
 L['guides']['best-time']['lead'] = 'Los barcos salen más o menos de abril a octubre, pero mayo y septiembre no tienen nada que ver con agosto.'
 L['about']['body'] = '''<p>amalficoastboatguide.com es una web pequeña e independiente. No somos un operador turístico ni tenemos barcos. La hicimos porque reservar un día en barco aquí es más lío de lo que debería: la misma excursión se vende con decenas de nombres y a precios muy distintos.</p>
 <h2>Qué puntuamos</h2>
-<p>Los anuncios cambian cada semana, así que no los puntuamos uno a uno. Puntuamos los ocho tipos de excursión que existen de verdad en la Costa Amalfitana y alrededor de Capri, mirando la ruta, lo que suele incluir, el tamaño habitual del grupo y los precios que vemos en muchos anuncios. Cada tipo recibe una nota sobre 10 en cinco criterios, y un peso fijo los combina en una sola nota.</p>
+<p>Los anuncios cambian cada semana, así que no los puntuamos uno a uno. Puntuamos los nueve tipos de excursión que existen de verdad en la Costa Amalfitana y alrededor de Capri, mirando la ruta, lo que suele incluir, el tamaño habitual del grupo y los precios que vemos en muchos anuncios. Cada tipo recibe una nota sobre 10 en cinco criterios, y un peso fijo los combina en una sola nota.</p>
 <h2>Reseñas</h2>
 <p>No escribimos ni inventamos reseñas. Las valoraciones de clientes de esta web vienen solo de los anuncios en directo de nuestros socios, ligados a reservas reales.</p>
 <h2>Dinero</h2>
@@ -479,3 +479,37 @@ L['ui'].update({'book_now': 'Reservar ahora', 'compare_prices': 'Comparar precio
     'widget_consent': 'Aquí aparecen fotos reales, precios para tus fechas y valoraciones verificadas de viajeros de nuestro socio de reservas, cuando aceptas sus cookies.',
     'live_options': 'Fotos, precios y valoraciones de viajeros',
     'live_options_p': 'Las versiones reservables de esta excursión, con las fotos de los operadores y valoraciones de reservas verificadas.'})
+
+# New tour type added 2026-12-17 (GSC: yacht charter cost / luxury queries)
+L['tours']['yacht-charter'] = {'slug': 'alquiler-yate-con-tripulacion-costa-amalfitana',
+ 'name': 'Yate privado con tripulación (Capri y la costa)',
+ 'title': 'Alquiler de yate en la Costa Amalfitana con tripulación (2027): precios',
+ 'desc': 'Yate privado con patrón en la Costa Amalfitana y Capri: precio por día desde unos 2.000 € por barco, qué incluye, yate o gozzo y cómo organizar el día.',
+ 'short': 'Un yate a motor con patrón y tripulación para el día, con camarote, baño y sitio para un grupo grande.',
+ 'long': '<p>El yate es lo más alto de un día en barco privado. Tienes un yate a motor, normalmente de 12 a 20 metros, con patrón y a menudo un marinero, cubierta con sombra, camarote y baño a '
+         'bordo. El día típico sale por la mañana de Positano, Amalfi o Sorrento, da la vuelta a Capri con baños largos en los Farallones y las grutas, y vuelve por la costa pasando por Nerano y Li '
+         'Galli.</p><p>Cuesta más que un gozzo de madera, pero es más cómodo en un día largo, más estable cuando sube el mar y cabe un grupo de 10 o 12 personas.</p>',
+ 'more': '<h3>¿Cuánto cuesta alquilar un yate en la Costa Amalfitana?</h3>\n'
+         '<table><tr><th>Barco</th><th>Precio habitual por día y barco</th><th>Ideal para</th></tr>\n'
+         '<tr><td>Gozzo de madera, 8–10 m</td><td>900–2.200 €</td><td>Parejas y familias hasta unas 8 personas</td></tr>\n'
+         '<tr><td>Yate a motor, 12–15 m</td><td>unos 2.000–3.500 €</td><td>Grupos de hasta 10–12 que quieren camarote y baño</td></tr>\n'
+         '<tr><td>Yate más grande, desde 18 m</td><td>desde unos 4.000 €</td><td>Celebraciones, más tripulación, más espacio</td></tr></table>\n'
+         '<p>En las salidas de un día el combustible para una vuelta normal a Capri suele estar incluido, pero pregúntalo: algunos cotizan solo el barco y suman el combustible al final. Bebidas, '
+         'comida en tierra, Gruta Azul y propina suelen ir aparte. Son rangos orientativos de temporada: consulta el precio para tu fecha.</p>\n'
+         '<h3>¿Yate o gozzo?</h3>\n'
+         '<p>Para dos a seis personas en un día tranquilo de verano, un buen gozzo te enseña lo mismo por menos dinero y se acerca mejor a las rocas. Elige el yate si sois más de ocho, si alguien '
+         'necesita un baño de verdad y sombra, o si queréis comer a bordo. El yate aguanta mejor el viento de la tarde a la vuelta.</p>\n'
+         '<h3>Cómo organizar el día</h3>\n'
+         '<p>Pide salir pronto, hacia las 9, para llegar a los Farallones y a la Gruta Azul antes que los barcos compartidos. Reserva mesa en Marina Piccola, Nerano o un club de playa, o pide a la '
+         'tripulación que sirva la comida a bordo. Junio y septiembre son el mejor equilibrio entre agua templada y disponibilidad; en julio y agosto los mejores yates se reservan con semanas de '
+         'antelación.</p>',
+ 'faq': [('¿Cuánto cuesta alquilar un yate en la Costa Amalfitana?',
+          'Unos 2.000–3.500 € al día por un yate a motor de 12–15 metros con patrón, y desde unos 4.000 € los más grandes. Un gozzo de madera cuesta 900–2.200 €. Comprueba si incluye el '
+          'combustible.'),
+         ('¿Se puede alquilar un yate con patrón por un día?',
+          'Sí. Casi todas las salidas de un día en la costa incluyen patrón y no necesitas licencia. Sin patrón solo se alquilan barcos pequeños de hasta 40 caballos.'),
+         ('¿Cuántas personas caben en un yate de un día?', 'Normalmente 10–12 en un yate de 12–15 metros. Para grupos mayores, un yate más grande o dos barcos juntos.'),
+         ('¿Cuál es la mejor época para alquilar un yate en la Costa Amalfitana?', 'Junio y septiembre: mar templado, tiempo estable y más disponibilidad que en julio y agosto.')],
+ 'highlights': ['Camarote, baño y sombra a bordo', 'Baños largos en los Farallones y las grutas', 'Más estable y amplio que un barco pequeño'],
+ 'watch': ['La forma más cara de ver Capri', 'Combustible y comida a veces aparte', 'Barco grande, menos cerca de las rocas'],
+ 'best_for': 'grupos, celebraciones y quien busca comodidad en un día largo'}

@@ -59,7 +59,7 @@ L = {
 <p>Fast jeder Bootstag hier ist eine Variante von zwei Routen. Die erste führt nach Westen bis <b>Capri</b>: vorbei an den Li-Galli-Inseln und der Punta Campanella, einmal rund um die Insel (Faraglioni-Felsen, Grüne und Weiße Grotte, der Leuchtturm Punta Carena, die <b>Blaue Grotte</b>, wenn sie geöffnet ist) und ein paar Stunden an Land. Die zweite bleibt <b>an der Küste selbst</b>: Positano, Praiano, der Fjord von Furore, die Smaragdgrotte, Amalfi und Atrani, mit Badestopps in Buchten, die man über die Straße nicht erreicht.</p>
 <p>Wirklich entscheiden musst du drei Dinge. <b>Gruppe oder privat</b>: Ein Platz auf einer Gruppentour kostet pro Person viel weniger, ein Privatboot lässt dich das Tempo bestimmen und ist für Gruppen ab sechs Personen pro Kopf oft kaum teurer. <b>Wo du startest</b>: Sorrent liegt Capri am nächsten, Positano ist der klassische Mittelweg, ab Amalfi kommt pro Strecke etwa eine Stunde Fahrt hinzu. <b>Wie lange</b>: zwei Stunden zum Sonnenuntergang, ein halber Tag an der Küste oder ein ganzer Tag auf Capri.</p>
 <h2>Warum es diesen Ratgeber gibt</h2>
-<p>Die Suchergebnisse sind voller nahezu identischer Angebote. Wir ordnen sie den acht Tourarten zu, die es wirklich gibt, erklären, was jede beinhaltet, bewerten sie nach fünf veröffentlichten Kriterien und zeigen die Route auf einer Karte. Wir schreiben keine erfundenen Bewertungen: Kundenbewertungen, die du siehst, stammen direkt aus verifizierten Buchungen.</p>''',
+<p>Die Suchergebnisse sind voller nahezu identischer Angebote. Wir ordnen sie den neun Tourarten zu, die es wirklich gibt, erklären, was jede beinhaltet, bewerten sie nach fünf veröffentlichten Kriterien und zeigen die Route auf einer Karte. Wir schreiben keine erfundenen Bewertungen: Kundenbewertungen, die du siehst, stammen direkt aus verifizierten Buchungen.</p>''',
     'faq': [
         ('Welche ist die beste Bootstour an der Amalfiküste?', 'Für den ersten Besuch bietet eine Capri-Bootstour in kleiner Gruppe ab Positano die beste Mischung aus Sehenswürdigkeiten, Badestopps und Preis. Familien und Gruppen ab sechs Personen fahren mit einem Privatboot meist besser. Siehe unser <a href="{best}">komplettes Ranking</a>.'),
         ('Was kostet eine Bootstour an der Amalfiküste?', 'Ganztägige Gruppentouren nach Capri kosten je nach Abfahrtsort und Saison meist 80–180 € pro Person. Privatboote beginnen bei etwa 450 € für ein paar Stunden an der Küste und erreichen 900–2.200 € pro Boot für einen ganzen Tag nach Capri. Details im <a href="{guide:prices}">Preis-Ratgeber</a>.'),
@@ -71,7 +71,7 @@ L = {
     'title': 'Bootstour Amalfiküste: die besten Touren 2027 mit Preisen (Capri, privat)',
     'desc': 'Ranking der Bootstouren an der Amalfiküste und nach Capri mit Preisen: Noten für Landschaft, Preis, Zeit, Komfort und Familien. Keine Fake-Bewertungen.',
     'h1': 'Die besten Bootstouren an der Amalfiküste und nach Capri',
-    'lead': 'Wir haben die acht buchbaren Arten von Bootstouren an der Amalfiküste nach fünf Kriterien bewertet. Hier das Ranking, für wen sich jede Tour eignet und worauf man achten sollte.',
+    'lead': 'Wir haben die neun buchbaren Arten von Bootstouren an der Amalfiküste nach fünf Kriterien bewertet. Hier das Ranking, für wen sich jede Tour eignet und worauf man achten sollte.',
     'method_short': 'Die Noten von 10 sind redaktionelle Einschätzungen auf Basis von Routen, Leistungen, üblichen Gruppengrößen und Preisen aus vielen Angeboten, gewichtet wie auf unserer Methodenseite erklärt. Es sind keine Kundenbewertungen.',
     'live_h2': 'Verifizierte Kundenbewertungen', 'live_p': 'Du willst wissen, was Reisende sagen? Diese Live-Angebote zeigen verifizierte Bewertungen und Preise für deine Reisedaten.',
     'live_q': 'Bootstour Capri',
@@ -381,7 +381,7 @@ L = {
 <ul><li><b>Erster Besuch, normales Budget:</b> eine <a href="{tour:capri-positano}">Capri-Gruppentour ab Positano</a> oder <a href="{tour:capri-sorrento}">ab Sorrent</a>.</li>
 <li><b>Familie oder Gruppe ab sechs Personen:</b> ein <a href="{tour:private-coast}">Privatboot entlang der Küste</a> oder ein <a href="{tour:private-capri}">Privatboot nach Capri</a>.</li>
 <li><b>Nur ein freier Abend:</b> die <a href="{tour:sunset-positano}">Sonnenuntergangsfahrt ab Positano</a> für etwa 50–95 € pro Person.</li></ul>
-<p>Unsere Bewertung aller acht Tourarten findest du in der <a href="{best}">Rangliste der besten Bootstouren</a>.</p>''',
+<p>Unsere Bewertung aller neun Tourarten findest du in der <a href="{best}">Rangliste der besten Bootstouren</a>.</p>''',
     'faq': [('Was kostet eine Bootstour an der Amalfiküste?', 'Gruppentouren nach Capri kosten meist 80–180 € pro Person, eine Sonnenuntergangsfahrt ab Positano etwa 50–95 €. Ein Privatboot kostet an der Küste ab etwa 450 € und für einen Capri-Tag 900–2.200 € pro Boot.'),
             ('Lohnt sich ein Privatboot zu zweit?', 'Meist nur für einen besonderen Anlass. Zu zweit zahlt man für einen halben Tag an der Küste etwa 300 € pro Person, für einen Capri-Tag rund 700 €. Ab sechs Personen wird es deutlich günstiger pro Kopf.'),
             ('Ist es günstiger, Bootstouren direkt in Positano zu buchen?', 'Manchmal am selben Tag, aber in der Hochsaison sind die besten Boote ausgebucht. Online mit kostenloser Stornierung buchen sichert dir den Platz.'),
@@ -417,7 +417,7 @@ L = {
           'h1': 'So bewerten wir Bootstouren',
           'body': '''<p>Amalfi Coast Boat Guide ist ein unabhängiger Vergleichsratgeber. Wir sind kein Reiseveranstalter und betreiben keine Boote. Unsere Aufgabe ist es, die Möglichkeiten klar zu erklären, damit du den passenden Tag auf dem Meer wählst.</p>
 <h2>Was wir bewerten</h2>
-<p>Wir bewerten keine einzelnen Angebote, die sich jede Woche ändern. Wir bewerten die <b>acht Arten von Bootstouren</b>, die es an der Amalfiküste und auf Capri tatsächlich gibt, anhand ihrer Routen, üblichen Leistungen, Gruppengrößen und Preisspannen aus vielen Angeboten. Jede Art erhält in fünf Kriterien eine Note von 10, die mit festen Gewichten kombiniert werden.</p>
+<p>Wir bewerten keine einzelnen Angebote, die sich jede Woche ändern. Wir bewerten die <b>neun Arten von Bootstouren</b>, die es an der Amalfiküste und auf Capri tatsächlich gibt, anhand ihrer Routen, üblichen Leistungen, Gruppengrößen und Preisspannen aus vielen Angeboten. Jede Art erhält in fünf Kriterien eine Note von 10, die mit festen Gewichten kombiniert werden.</p>
 <h2>Keine erfundenen Bewertungen</h2>
 <p>Wir schreiben oder erfinden niemals Kundenbewertungen. Wo du Kundenbewertungen siehst, stammen sie direkt aus den Live-Angeboten unserer Partner zu verifizierten Buchungen.</p>
 <h2>Wie wir Geld verdienen</h2>
@@ -462,7 +462,7 @@ L['home'].update({
 <p>Viele verbringen ein paar Tage in Rom, bevor sie in den Süden fahren. Wer die wichtigsten Sehenswürdigkeiten sehen will, ohne den ganzen Tag zu laufen: Unsere Schwesterseite <a href="https://romegolfcartguide.com/de/">Rome Golf Cart Guide</a> vergleicht Golfcart-Touren in Rom, privat oder in der Gruppe, mit Preisen und Hotelabholung.</p>''',
 })
 L['best'].update({
-    'lead': 'Acht Arten von Bootstagen in einer Rangliste. Die Noten sind unsere, die Begründung steht jeweils darunter.',
+    'lead': 'Neun Arten von Bootstagen in einer Rangliste. Die Noten sind unsere, die Begründung steht jeweils darunter.',
     'body': '''<h2>Wenn du nur eine Antwort willst</h2>
 <ul><li>Zum ersten Mal hier, normales Budget: Gruppentour nach Capri ab deinem Urlaubsort.</li>
 <li>Kinder, Gruppe ab sechs Personen oder ein besonderer Anlass: Privatboot. Capri, wenn du den ganzen Tag hast, sonst die Küste.</li>
@@ -474,7 +474,7 @@ L['guides']['with-kids']['lead'] = 'Kinder lieben das Boot fast immer und hassen
 L['guides']['best-time']['lead'] = 'Boote fahren etwa von April bis Oktober, aber Mai und September sind etwas ganz anderes als August.'
 L['about']['body'] = '''<p>amalficoastboatguide.com ist eine kleine, unabhängige Website. Wir sind kein Reiseveranstalter und haben keine Boote. Wir haben sie gemacht, weil die Buchung eines Bootstags hier unnötig kompliziert ist: Dieselbe Tour wird unter Dutzenden Namen und zu sehr unterschiedlichen Preisen verkauft.</p>
 <h2>Was wir bewerten</h2>
-<p>Angebote ändern sich jede Woche, deshalb bewerten wir sie nicht einzeln. Wir bewerten die acht Tourarten, die es an der Amalfiküste und rund um Capri tatsächlich gibt, und schauen dabei auf Route, übliche Leistungen, typische Gruppengröße und die Preise aus vielen Angeboten. Jede Art bekommt in fünf Kriterien eine Note von 10, eine feste Gewichtung macht daraus eine Gesamtnote.</p>
+<p>Angebote ändern sich jede Woche, deshalb bewerten wir sie nicht einzeln. Wir bewerten die neun Tourarten, die es an der Amalfiküste und rund um Capri tatsächlich gibt, und schauen dabei auf Route, übliche Leistungen, typische Gruppengröße und die Preise aus vielen Angeboten. Jede Art bekommt in fünf Kriterien eine Note von 10, eine feste Gewichtung macht daraus eine Gesamtnote.</p>
 <h2>Bewertungen</h2>
 <p>Wir schreiben oder erfinden keine Kundenbewertungen. Kundenbewertungen auf dieser Seite stammen nur aus den Live-Angeboten unserer Partner und gehören zu echten Buchungen.</p>
 <h2>Geld</h2>
@@ -506,3 +506,36 @@ L['best']['body'] += """
 <tr><td><a href="{tour:private-capri}">Privatboot nach Capri</a></td><td>6–8 Std.</td><td>900–2.200 € pro Boot</td></tr></table>
 <p>Richtwerte für die Saison von April bis Oktober. Mehr Details im <a href="{guide:prices}">Preis-Ratgeber</a>.</p>"""
 L['best']['faq'] = L['best']['faq'] + [('Welche Bootstour an der Amalfiküste lohnt sich am meisten?', 'Für die meisten eine Gruppentour nach Capri ab Positano oder Sorrent: Faraglioni, Grotten, Badestopps und freie Zeit auf der Insel für 80–170 € pro Person. Ab sechs Personen lohnt sich ein Privatboot.')]
+
+# New tour type added 2026-12-17 (GSC: yacht charter cost / luxury queries)
+L['tours']['yacht-charter'] = {'slug': 'yachtcharter-mit-crew-amalfikueste',
+ 'name': 'Private Yacht mit Crew (Capri und Küste)',
+ 'title': 'Yachtcharter an der Amalfiküste mit Crew (2027): Preise & Ablauf',
+ 'desc': 'Private Yacht mit Skipper an der Amalfiküste und Capri: Tagespreis ab etwa 2.000 € pro Boot, was enthalten ist, Yacht oder Gozzo und Tagesplanung.',
+ 'short': 'Eine Motoryacht mit Skipper und Crew für den Tag, mit Kabine, Toilette und Platz für eine größere Gruppe.',
+ 'long': '<p>Die Yacht ist die oberste Stufe des privaten Bootstags. Du hast eine Motoryacht, meist 12 bis 20 Meter, mit Skipper und oft einem Matrosen, schattigem Deck, Kabine und Toilette an Bord. '
+         'Der typische Tag startet morgens in Positano, Amalfi oder Sorrent, umrundet Capri mit langen Badestopps an den Faraglioni und den Grotten und kehrt entlang der Küste über Nerano und Li '
+         'Galli zurück.</p><p>Sie kostet mehr als ein Holz-Gozzo, ist aber an einem langen Tag bequemer, ruhiger bei Wellengang und bietet Platz für Gruppen von 10 bis 12 Personen.</p>',
+ 'more': '<h3>Was kostet ein Yachtcharter an der Amalfiküste?</h3>\n'
+         '<table><tr><th>Boot</th><th>Üblicher Tagespreis pro Boot</th><th>Gut für</th></tr>\n'
+         '<tr><td>Holz-Gozzo, 8–10 m</td><td>900–2.200 €</td><td>Paare und Familien bis etwa 8 Personen</td></tr>\n'
+         '<tr><td>Motoryacht, 12–15 m</td><td>etwa 2.000–3.500 €</td><td>Gruppen bis 10–12, die Kabine und Toilette wollen</td></tr>\n'
+         '<tr><td>Größere Yacht ab 18 m</td><td>ab etwa 4.000 €</td><td>Feiern, mehr Crew, mehr Platz</td></tr></table>\n'
+         '<p>Bei Tagescharter ist der Treibstoff für eine normale Capri-Runde oft enthalten, frag aber nach: Manche nennen nur den Bootspreis und rechnen den Treibstoff am Ende ab. Getränke, '
+         'Mittagessen an Land, Blaue Grotte und Trinkgeld für die Crew kommen meist dazu. Richtwerte für die Saison, prüfe den Preis für dein Datum.</p>\n'
+         '<h3>Yacht oder Gozzo?</h3>\n'
+         '<p>Für zwei bis sechs Personen an einem ruhigen Sommertag zeigt dir ein guter Gozzo dasselbe für weniger Geld und kommt näher an die Felsen. Nimm die Yacht, wenn ihr mehr als acht seid, '
+         'wenn jemand eine richtige Toilette und Schatten braucht oder ihr an Bord essen wollt. Die Yacht steckt auch den Nachmittagswind auf der Rückfahrt besser weg.</p>\n'
+         '<h3>So planst du den Tag</h3>\n'
+         '<p>Bitte um einen frühen Start gegen 9 Uhr, dann bist du vor den Gruppenbooten an den Faraglioni und der Blauen Grotte. Reserviere einen Tisch in Marina Piccola, Nerano oder einem Beach '
+         'Club, oder lass die Crew an Bord servieren. Juni und September sind der beste Mix aus warmem Wasser und Verfügbarkeit; im Juli und August sind die besten Yachten Wochen vorher gebucht.</p>',
+ 'faq': [('Was kostet ein Yachtcharter an der Amalfiküste?',
+          'Etwa 2.000–3.500 € pro Tag für eine 12 bis 15 Meter lange Motoryacht mit Skipper, größere Yachten ab etwa 4.000 €. Ein Holz-Gozzo kostet 900–2.200 €. Prüfe, ob der Treibstoff enthalten '
+          'ist.'),
+         ('Kann man eine Yacht mit Skipper für einen Tag mieten?',
+          'Ja. Fast alle Tagescharter an der Amalfiküste haben einen Skipper, ein Bootsführerschein ist nicht nötig. Ohne Skipper gibt es nur kleine Boote bis 40 PS.'),
+         ('Wie viele Personen passen auf eine Tagesyacht?', 'Meist 10 bis 12 auf einer 12 bis 15 Meter langen Yacht. Größere Gruppen brauchen eine größere Yacht oder zwei Boote.'),
+         ('Wann ist die beste Zeit für einen Yachtcharter an der Amalfiküste?', 'Juni und September: warmes Meer, stabiles Wetter und bessere Verfügbarkeit als im Juli und August.')],
+ 'highlights': ['Kabine, Toilette und Schatten an Bord', 'Lange Badestopps an den Faraglioni und Grotten', 'Ruhiger und geräumiger als ein kleines Boot'],
+ 'watch': ['Die teuerste Art, Capri zu sehen', 'Treibstoff und Essen teils extra', 'Größeres Boot, weniger nah an den Felsen'],
+ 'best_for': 'Gruppen, Feiern und alle, die an einem langen Tag Komfort wollen'}

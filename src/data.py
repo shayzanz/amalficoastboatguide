@@ -99,10 +99,16 @@ TOURS = [
                'w_capri_n', 'capri_port'],
      'scores': {'scenery': 8.5, 'value': 9.5, 'efficiency': 9.0, 'comfort': 6.0, 'family': 7.5},
      'related': ['capri-sorrento', 'capri-positano', 'private-capri']},
+    {'id': 'yacht-charter', 'from': ['positano', 'amalfi', 'sorrento'], 'private': True, 'capri': True, 'grotto': True,
+     'kids': True, 'hours': (6, 8), 'price': (2000, 4500, 'boat'), 'q': 'Amalfi Coast yacht charter',
+     'route': ['positano', 'li_galli', 'w_nerano', 'campanella', 'w_capri_e', 'faraglioni', 'marina_piccola', 'w_capri_s',
+               'punta_carena', 'w_capri_w', 'grotto', 'w_capri_n', 'capri_port', 'w_campanella', 'nerano', 'li_galli', 'positano'],
+     'scores': {'scenery': 10.0, 'value': 5.5, 'efficiency': 9.0, 'comfort': 10.0, 'family': 9.0},
+     'related': ['private-capri', 'private-coast', 'sunset-positano']},
 ]
 
 GUIDES = [
-    {'id': 'private-vs-group', 'tours': ['private-capri', 'private-coast', 'capri-positano', 'capri-sorrento'],
+    {'id': 'private-vs-group', 'tours': ['private-capri', 'private-coast', 'yacht-charter', 'capri-positano', 'capri-sorrento'],
      'q': 'Amalfi Coast private boat tour'},
     {'id': 'from-positano', 'tours': ['capri-positano', 'sunset-positano', 'private-capri', 'private-coast'],
      'q': 'boat tour from Positano'},
@@ -114,7 +120,7 @@ GUIDES = [
      'q': 'Capri Blue Grotto boat tour'},
     {'id': 'with-kids', 'tours': ['private-coast', 'sunset-positano', 'capri-island', 'private-capri'],
      'q': 'Amalfi Coast family boat tour'},
-    {'id': 'prices', 'tours': ['capri-island', 'capri-sorrento', 'capri-positano', 'private-capri'],
+    {'id': 'prices', 'tours': ['capri-island', 'capri-sorrento', 'capri-positano', 'private-capri', 'yacht-charter'],
      'q': 'Amalfi Coast boat tour'},
     {'id': 'best-time', 'tours': ['capri-positano', 'sunset-positano', 'private-coast'],
      'q': 'Amalfi Coast boat tour'},
@@ -134,6 +140,7 @@ TOUR_PARTNER = {
     'private-coast': 'viator',
     'sunset-positano': 'gyg',
     'capri-island': 'viator',
+    'yacht-charter': 'viator',
 }
 PARTNER_NAME = {'gyg': 'GetYourGuide', 'viator': 'Viator'}
 
@@ -172,5 +179,6 @@ IMAGES = {
         'private-coast': {'src': 'img/amalfi-beach.webp', 'credit': 'Chalo Gallardo / Unsplash', 'link': 'https://unsplash.com/photos/DSOMIJFfLIM'},
         'sunset-positano': {'src': 'img/positano-gozzo.webp', 'credit': 'Louise Krause / Unsplash', 'link': 'https://unsplash.com/photos/5ennCEKDiRQ'},
         'capri-island': {'src': 'img/capri-marina-grande.webp', 'credit': 'Julia Worthington / Unsplash', 'link': 'https://unsplash.com/photos/qsZzCxorDF4'},
+        'yacht-charter': {'src': 'img/capri-marina-grande-boats.webp', 'credit': 'Ian Badenhorst / Unsplash', 'link': 'https://unsplash.com/photos/PlyP_eFY6jk'},
     },
 }

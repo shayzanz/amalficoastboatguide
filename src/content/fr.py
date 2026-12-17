@@ -59,7 +59,7 @@ L = {
 <p>Presque toutes les journées en bateau sont une variante de deux itinéraires. Le premier part vers l'ouest jusqu'à <b>Capri</b> : on longe les îles Li Galli et la Punta Campanella, on fait le tour de l'île (les Faraglioni, les grottes Verte et Blanche, le phare de Punta Carena, la <b>Grotte Bleue</b> quand elle est ouverte) et on passe quelques heures à terre. Le second reste sur <b>la côte elle-même</b> : Positano, Praiano, le fjord de Furore, la grotte d'Émeraude, Amalfi et Atrani, avec des baignades dans des criques inaccessibles par la route.</p>
 <p>Les vrais choix sont au nombre de trois. <b>Partagée ou privée</b> : une place partagée coûte bien moins cher par personne ; un bateau privé vous laisse choisir le rythme et, dès six personnes, revient souvent presque au même prix par tête. <b>D'où vous partez</b> : Sorrente est la plus proche de Capri, Positano est le compromis classique, et depuis Amalfi il faut compter environ une heure de navigation de plus par trajet. <b>Combien de temps</b> : deux heures au coucher du soleil, une demi-journée sur la côte ou une journée entière à Capri.</p>
 <h2>Pourquoi ce guide existe</h2>
-<p>Les résultats de recherche sont remplis d'offres presque identiques. Nous les regroupons en huit types d'excursion qui existent réellement, expliquons ce que comprend chacun, les notons selon cinq critères publiés et montrons l'itinéraire sur une carte. Nous n'écrivons pas de faux avis : les avis clients que vous voyez proviennent directement de réservations vérifiées.</p>''',
+<p>Les résultats de recherche sont remplis d'offres presque identiques. Nous les regroupons en neuf types d'excursion qui existent réellement, expliquons ce que comprend chacun, les notons selon cinq critères publiés et montrons l'itinéraire sur une carte. Nous n'écrivons pas de faux avis : les avis clients que vous voyez proviennent directement de réservations vérifiées.</p>''',
     'faq': [
         ('Quelle est la meilleure excursion en bateau sur la côte amalfitaine ?', 'Pour une première visite, une excursion à Capri en petit groupe au départ de Positano offre le meilleur équilibre entre sites, baignades et prix. Les familles et les groupes de six personnes ou plus seront souvent mieux en bateau privé. Voir notre <a href="{best}">classement complet</a>.'),
         ('Combien coûte une excursion en bateau sur la côte amalfitaine ?', 'Les excursions partagées d\'une journée à Capri coûtent généralement 80 à 180 € par personne selon le port de départ et la saison. Les bateaux privés commencent vers 450 € pour quelques heures sur la côte et atteignent 900 à 2 200 € par bateau pour une journée à Capri. Détails dans notre <a href="{guide:prices}">guide des prix</a>.'),
@@ -71,7 +71,7 @@ L = {
     'title': 'Meilleures excursions en bateau côte amalfitaine 2027 : classement',
     'desc': 'Classement des excursions en bateau côte amalfitaine et Capri : notes paysages, prix, temps, confort, familles. Méthode transparente, aucun faux avis.',
     'h1': 'Les meilleures excursions en bateau sur la côte amalfitaine et à Capri',
-    'lead': 'Nous avons noté les huit types d\'excursion en bateau réservables sur la côte amalfitaine selon cinq critères. Voici le classement, à qui chaque excursion convient et ce qu\'il faut savoir.',
+    'lead': 'Nous avons noté les neuf types d\'excursion en bateau réservables sur la côte amalfitaine selon cinq critères. Voici le classement, à qui chaque excursion convient et ce qu\'il faut savoir.',
     'method_short': 'Les notes sur 10 sont des jugements éditoriaux fondés sur les itinéraires, les prestations incluses, la taille habituelle des groupes et les prix relevés sur de nombreuses offres, pondérés comme expliqué sur notre page méthode. Ce ne sont pas des avis clients.',
     'live_h2': 'Avis clients vérifiés', 'live_p': 'Vous voulez savoir ce qu\'en disent les voyageurs ? Ces offres en direct affichent leurs avis vérifiés et les prix pour vos dates.',
     'live_q': 'excursion bateau Capri',
@@ -383,7 +383,7 @@ L = {
           'h1': 'Comment nous notons les excursions en bateau',
           'body': '''<p>Amalfi Coast Boat Guide est un guide comparatif indépendant. Nous ne sommes pas un tour-opérateur et n'exploitons aucun bateau. Notre rôle est d'expliquer clairement les options pour que vous choisissiez la bonne journée en mer.</p>
 <h2>Ce que nous notons</h2>
-<p>Nous ne notons pas des offres individuelles qui changent chaque semaine. Nous notons les <b>huit types d'excursion en bateau</b> qui existent réellement sur la côte amalfitaine et à Capri, d'après leurs itinéraires, leurs prestations habituelles, la taille des groupes et les fourchettes de prix relevées sur de nombreuses offres. Chaque type reçoit une note sur 10 selon cinq critères, combinés avec des pondérations fixes.</p>
+<p>Nous ne notons pas des offres individuelles qui changent chaque semaine. Nous notons les <b>neuf types d'excursion en bateau</b> qui existent réellement sur la côte amalfitaine et à Capri, d'après leurs itinéraires, leurs prestations habituelles, la taille des groupes et les fourchettes de prix relevées sur de nombreuses offres. Chaque type reçoit une note sur 10 selon cinq critères, combinés avec des pondérations fixes.</p>
 <h2>Aucun faux avis</h2>
 <p>Nous n'écrivons ni n'inventons jamais d'avis clients. Les avis clients que vous voyez proviennent directement des offres en direct de nos partenaires, issues de réservations vérifiées.</p>
 <h2>Comment nous gagnons de l'argent</h2>
@@ -428,7 +428,7 @@ L['home'].update({
 <p>Beaucoup passent quelques jours à Rome avant de descendre vers la côte. Pour voir les principaux monuments sans marcher toute la journée, notre site jumeau <a href="https://romegolfcartguide.com/">Rome Golf Cart Guide</a> compare les visites de Rome en voiturette de golf (en anglais).</p>''',
 })
 L['best'].update({
-    'lead': 'Huit types de journée en bateau, classés. Les notes sont les nôtres, et la raison est écrite sous chacune.',
+    'lead': 'Neuf types de journée en bateau, classés. Les notes sont les nôtres, et la raison est écrite sous chacune.',
     'body': '''<h2>Si vous voulez juste une réponse</h2>
 <ul><li>Première fois, budget normal : sortie partagée à Capri depuis votre lieu de séjour.</li>
 <li>Des enfants, un groupe de six ou plus, ou une occasion spéciale : bateau privé. Capri si vous avez la journée, la côte sinon.</li>
@@ -440,7 +440,7 @@ L['guides']['with-kids']['lead'] = 'Les enfants adorent presque toujours le bate
 L['guides']['best-time']['lead'] = 'Les bateaux sortent à peu près d\'avril à octobre, mais mai et septembre n\'ont rien à voir avec août.'
 L['about']['body'] = '''<p>amalficoastboatguide.com est un petit site indépendant. Nous ne sommes pas un tour-opérateur et nous n'avons pas de bateaux. Nous l'avons créé parce que réserver une journée en bateau ici est plus compliqué que nécessaire : la même sortie est vendue sous des dizaines de noms et à des prix très différents.</p>
 <h2>Ce que nous notons</h2>
-<p>Les offres changent chaque semaine, alors nous ne les notons pas une par une. Nous notons les huit types de sortie qui existent vraiment sur la côte amalfitaine et autour de Capri, en regardant l'itinéraire, ce qui est inclus d'habitude, la taille habituelle des groupes et les prix relevés sur de nombreuses offres. Chaque type reçoit une note sur 10 pour cinq critères, et une pondération fixe en fait une note unique.</p>
+<p>Les offres changent chaque semaine, alors nous ne les notons pas une par une. Nous notons les neuf types de sortie qui existent vraiment sur la côte amalfitaine et autour de Capri, en regardant l'itinéraire, ce qui est inclus d'habitude, la taille habituelle des groupes et les prix relevés sur de nombreuses offres. Chaque type reçoit une note sur 10 pour cinq critères, et une pondération fixe en fait une note unique.</p>
 <h2>Avis</h2>
 <p>Nous n'écrivons ni n'inventons d'avis clients. Les avis clients de ce site viennent uniquement des offres en direct de nos partenaires, liées à de vraies réservations.</p>
 <h2>Argent</h2>
@@ -460,3 +460,38 @@ L['ui'].update({'book_now': 'Réserver', 'compare_prices': 'Comparer les prix', 
     'widget_consent': 'Ici s\'affichent de vraies photos, les prix pour vos dates et les avis vérifiés des voyageurs de notre partenaire de réservation, une fois ses cookies acceptés.',
     'live_options': 'Photos, prix et avis des voyageurs',
     'live_options_p': 'Les versions réservables de cette sortie, avec les photos des opérateurs et les avis issus de réservations vérifiées.'})
+
+# New tour type added 2026-12-17 (GSC: yacht charter cost / luxury queries)
+L['tours']['yacht-charter'] = {'slug': 'location-yacht-avec-equipage-cote-amalfitaine',
+ 'name': 'Yacht privé avec équipage (Capri et la côte)',
+ 'title': 'Location de yacht avec équipage, côte amalfitaine (2027) : prix',
+ 'desc': 'Yacht privé avec skipper sur la côte amalfitaine et à Capri : prix à la journée dès 2 000 € environ par bateau, ce qui est inclus, yacht ou gozzo, déroulé.',
+ 'short': 'Un yacht à moteur avec skipper et équipage pour la journée, avec cabine, toilettes et de la place pour un groupe.',
+ 'long': '<p>Le yacht est le haut de gamme de la journée en bateau privé. Vous avez un yacht à moteur, en général de 12 à 20 mètres, avec skipper et souvent un matelot, un pont ombragé, une cabine '
+         'et des toilettes à bord. La journée type part le matin de Positano, Amalfi ou Sorrente, fait le tour de Capri avec de longues baignades aux Faraglioni et dans les grottes, puis rentre le '
+         "long de la côte par Nerano et Li Galli.</p><p>Il coûte plus cher qu'un gozzo en bois, mais il est plus confortable sur une longue journée, plus stable quand la mer se lève et assez grand "
+         'pour un groupe de 10 à 12 personnes.</p>',
+ 'more': "<h3>Combien coûte la location d'un yacht sur la côte amalfitaine ?</h3>\n"
+         '<table><tr><th>Bateau</th><th>Prix habituel par jour et par bateau</th><th>Idéal pour</th></tr>\n'
+         "<tr><td>Gozzo en bois, 8–10 m</td><td>900–2 200 €</td><td>Couples et familles jusqu'à 8 personnes environ</td></tr>\n"
+         "<tr><td>Yacht à moteur, 12–15 m</td><td>environ 2 000–3 500 €</td><td>Groupes jusqu'à 10–12 qui veulent cabine et toilettes</td></tr>\n"
+         "<tr><td>Grand yacht, dès 18 m</td><td>dès 4 000 € environ</td><td>Fêtes, plus d'équipage, plus d'espace</td></tr></table>\n"
+         '<p>À la journée, le carburant pour un tour normal de Capri est souvent inclus, mais demandez-le : certains annoncent le bateau seul et ajoutent le carburant à la fin. Boissons, déjeuner à '
+         "terre, Grotte bleue et pourboire de l'équipage sont en général en plus. Ce sont des fourchettes indicatives de saison : vérifiez le prix pour votre date.</p>\n"
+         '<h3>Yacht ou gozzo ?</h3>\n'
+         "<p>De deux à six personnes par une journée calme d'été, un bon gozzo montre les mêmes endroits pour moins cher et s'approche mieux des rochers. Prenez le yacht si vous êtes plus de huit, "
+         "si quelqu'un a besoin de vraies toilettes et d'ombre, ou si vous voulez déjeuner à bord. Le yacht encaisse aussi mieux le vent de l'après-midi au retour.</p>\n"
+         '<h3>Organiser la journée</h3>\n'
+         '<p>Demandez à partir tôt, vers 9 h, pour arriver aux Faraglioni et à la Grotte bleue avant les bateaux partagés. Réservez une table à Marina Piccola, Nerano ou dans un club de plage, ou '
+         "demandez à l'équipage de servir le déjeuner à bord. Juin et septembre offrent le meilleur équilibre entre eau chaude et disponibilité ; en juillet et août, les meilleurs yachts partent des "
+         "semaines à l'avance.</p>",
+ 'faq': [("Combien coûte la location d'un yacht sur la côte amalfitaine ?",
+          'Environ 2 000–3 500 € par jour pour un yacht à moteur de 12 à 15 mètres avec skipper, et dès 4 000 € environ pour les plus grands. Un gozzo en bois coûte 900–2 200 €. Vérifiez si le '
+          'carburant est inclus.'),
+         ('Peut-on louer un yacht avec skipper pour une journée ?',
+          "Oui. Presque toutes les sorties à la journée sur la côte incluent le skipper et aucun permis n'est nécessaire. Sans skipper, on ne loue que de petits bateaux jusqu'à 40 chevaux."),
+         ('Combien de personnes sur un yacht à la journée ?', 'En général 10 à 12 sur un yacht de 12 à 15 mètres. Pour plus de monde, un yacht plus grand ou deux bateaux ensemble.'),
+         ('Quelle est la meilleure période pour louer un yacht sur la côte amalfitaine ?', "Juin et septembre : mer chaude, météo stable et plus de disponibilité qu'en juillet et août.")],
+ 'highlights': ['Cabine, toilettes et ombre à bord', 'Longues baignades aux Faraglioni et dans les grottes', "Plus stable et spacieux qu'un petit bateau"],
+ 'watch': ['La façon la plus chère de voir Capri', 'Carburant et repas parfois en plus', 'Grand bateau, moins près des rochers'],
+ 'best_for': 'groupes, fêtes et ceux qui veulent du confort sur une longue journée'}
