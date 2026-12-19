@@ -125,8 +125,24 @@ L = {
             ('What happens if the weather is bad?', 'Operators cancel when the sea is too rough and normally offer another date or a full refund. Ask about the policy before you book.')]},
  'capri-amalfi': {
     'slug': 'capri-boat-tour-from-amalfi', 'name': 'Capri boat tour from Amalfi (shared)',
-    'title': 'Capri Boat Tour from Amalfi: Route, Price & Tips (2027)',
-    'desc': 'Shared boat tour from Amalfi to Capri: the full coast plus Capri in one day. Route map, price range, Blue Grotto and timing tips.',
+    'title': 'Capri Boat Tour from Amalfi (2027): Ferry or Tour, Times & Price',
+    'desc': 'Amalfi to Capri by boat: shared tour or ferry, about 75 to 90 minutes each way, €100–180 per person, the Blue Grotto and how the long day goes.',
+    'more': '''<h3>Amalfi to Capri: ferry, boat tour or private boat?</h3>
+<table><thead><tr><th></th><th>Ferry (in season)</th><th>Shared boat tour</th><th>Private speedboat</th></tr></thead><tbody>
+<tr><td>Time each way</td><td>about 1 to 1.5 h</td><td>about 75–90 min, along the coast</td><td>about 45–60 min</td></tr>
+<tr><td>Lap of Capri</td><td>No</td><td>Yes, with swim stops</td><td>Yes, at your pace</td></tr>
+<tr><td>Typical price</td><td>around €25–30 each way</td><td>€100–180 per person</td><td>€1,100–2,000 per boat</td></tr>
+<tr><td>Good</td><td>Cheapest, fixed timetable</td><td>The whole coast from the sea plus Capri in one ticket</td><td>Shorter crossing, early start before the crowds</td></tr>
+<tr><td>Less good</td><td>Nothing from the sea, few winter departures</td><td>Long day, about three hours on the water in total</td><td>Only good value for a group</td></tr>
+</tbody></table>
+<p>If you only want to walk around Capri town and Anacapri, the ferry is enough. The tour is worth it if you want to see Positano and the coast from the water on the way, then the Faraglioni and the grottoes.</p>
+<h3>How the day goes</h3>
+<p>Boarding at Amalfi harbour around 8:30 to 9. The boat runs west past Conca dei Marini, Praiano and Positano, often with a swim stop near Li Galli, then crosses to Capri. After the lap of the island you get two to three hours ashore from Marina Grande. Back in Amalfi around 6 pm.</p>
+<h3>What is included</h3>
+<p>The boat, the skipper and usually water and snorkel masks. The Blue Grotto entry (around €20, cash), the funicular and lunch are extra. Starting from Positano gains you about an hour on the island: see <a href="{guide:from-amalfi}">boat tours from Amalfi</a> for the options.</p>''',
+    'faq': [('How long is the boat from Amalfi to Capri?', 'About 75 to 90 minutes on a tour boat, 1 to 1.5 hours on the ferry and 45 to 60 minutes on a private speedboat.'),
+            ('How much is a boat tour from Amalfi to Capri?', 'About €100–180 per person on a shared boat. A private speedboat for the day costs roughly €1,100–2,000.'),
+            ('Is there a ferry from Amalfi to Capri?', 'Yes, in season, usually from about April to October. It is cheaper but skips the lap of the island and the swim stops.')],
     'short': 'A longer day that shows the whole coast on the way to Capri.',
     'long': '<p>From Amalfi the boat first runs west along the coast past Conca dei Marini, Praiano and Positano, so you see the coast from the water before even reaching Capri. Expect about an hour and a half of sailing each way. On Capri the programme is similar to tours from Positano: a lap of the island with swim stops, the Blue Grotto if open, and free time ashore.</p><p>It is the right choice if you are staying in Amalfi, Atrani, Ravello or Minori and want Capri without first travelling to Positano. If you are flexible, starting from Positano shortens the day.</p>',
     'highlights': ['Sees the whole coastline from the sea', 'No need to travel to Positano first', 'Usually includes swim stops on both legs'],
@@ -315,14 +331,21 @@ L = {
  'from-amalfi': {
     'slug': 'boat-tours-from-amalfi', 'nav': 'Boat tours from Amalfi',
     'teaser': 'Capri day trips and private coast cruises from Amalfi harbour.',
-    'title': 'Boat Tours from Amalfi: Capri Day Trips & Private Cruises',
-    'desc': 'Boat tours from Amalfi compared: Capri day trips, private coast cruises to Furore and the Emerald Grotto, prices and tips.',
+    'title': 'Boat Tours from Amalfi (2027): Capri Day Trips, Private Cruises & Prices',
+    'desc': 'Boat tours from Amalfi compared: Capri day trips (€100–180 per person), private cruises to Furore and the Emerald Grotto, ferry vs tour and tips.',
     'h1': 'Boat tours from Amalfi', 'lead': 'Amalfi is the eastern hub of the coast, ideal if you stay in Amalfi, Atrani, Ravello, Minori or Maiori.',
     'answer': 'From Amalfi, take the shared Capri tour for a full classic day, or a private three to four hour cruise to the Emerald Grotto, Furore and Praiano if you prefer calm water and swimming.',
     'body': '''<h2>Where boats leave from</h2>
 <p>Tours start from Amalfi harbour, next to the ferry piers on the seafront by Piazza Flavio Gioia. Guests from Ravello usually take a bus or taxi down, so allow for traffic in summer.</p>
 <h2>Capri from Amalfi</h2>
 <p>The crossing to Capri is longer than from Positano or Sorrento, roughly an hour and a half each way, but you see the entire coast on the way. Shared tours make it a long but rich day. <a href="{tour:capri-amalfi}">See route</a>. On a private boat, a speedboat makes the distance much easier.</p>
+<h2>Boat trips from Amalfi: prices and duration</h2>
+<table><tr><th>Trip</th><th>Duration</th><th>Typical price</th></tr>
+<tr><td><a href="{tour:capri-amalfi}">Capri boat tour from Amalfi</a> (shared)</td><td>8–9 h</td><td>€100–180 per person</td></tr>
+<tr><td><a href="{tour:private-coast}">Private coast cruise</a>: Emerald Grotto, Furore, Praiano</td><td>3–4 h</td><td>€450–900 per boat</td></tr>
+<tr><td><a href="{tour:private-capri}">Private boat to Capri</a></td><td>7–8 h</td><td>€1,100–2,200 per boat</td></tr>
+<tr><td>Public ferry to Capri (in season)</td><td>1–1.5 h each way</td><td>around €25–30 each way</td></tr></table>
+<p>Indicative ranges for the season; check the live price for your date.</p>
 <h2>The coast from Amalfi</h2>
 <p>The stretch between Amalfi and Positano holds the coast's best sights by sea: the Emerald Grotto, the Furore fjord and the beaches of Praiano. A <a href="{tour:private-coast}">private half-day cruise</a> covers it comfortably and can include Positano from the water.</p>
 <h2>Tips</h2>
