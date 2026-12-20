@@ -228,8 +228,8 @@ L = {
  'from-positano': {
     'slug': 'excursions-bateau-depuis-positano', 'nav': 'Excursions en bateau depuis Positano',
     'teaser': 'Capri, coucher du soleil et bateaux privés au départ de la plage de Positano.',
-    'title': 'Excursions en bateau depuis Positano : Capri, coucher du soleil, privé',
-    'desc': 'Toutes les excursions en bateau depuis Positano comparées : journées à Capri, sorties au coucher du soleil, bateaux privés, prix, point de départ et conseils.',
+    'title': 'Excursions en bateau depuis Positano (2027) : Capri, coucher du soleil et prix',
+    'desc': 'Excursions en bateau depuis Positano comparées : Capri (95–170 € par personne), coucher du soleil, bateau privé, ferry, durée et point de départ.',
     'h1': 'Excursions en bateau depuis Positano', 'lead': 'Positano est la base la plus prisée pour les journées en bateau, avec des départs directement depuis la plage.',
     'answer': 'Depuis Positano, la meilleure option à la journée est une excursion à Capri en petit groupe ; avec une seule soirée, prenez la sortie au coucher du soleil vers Li Galli. Groupes et familles devraient demander le prix d\'un gozzo privé.',
     'body': '''<h2>D'où partent les bateaux</h2>
@@ -239,16 +239,31 @@ L = {
 <li><b>Sortie au coucher du soleil</b> (2–3 heures) : Li Galli, une baignade et un apéritif. <a href="{tour:sunset-positano}">Détails</a>.</li>
 <li><b>Bateau privé à Capri</b> : même itinéraire, à votre rythme. <a href="{tour:private-capri}">Détails</a>.</li>
 <li><b>Balade privée sur la côte</b> : Praiano, Furore et la grotte d'Émeraude en une demi-journée. <a href="{tour:private-coast}">Détails</a>.</li></ul>
+<h2>Prix et durée depuis Positano</h2>
+<table><tr><th>Sortie</th><th>Durée</th><th>Prix habituel</th></tr>
+<tr><td><a href="{tour:capri-positano}">Capri en petit groupe</a></td><td>7–8 h</td><td>95–170 € par personne</td></tr>
+<tr><td><a href="{tour:sunset-positano}">Coucher du soleil vers Li Galli</a></td><td>2–3 h</td><td>50–95 € par personne</td></tr>
+<tr><td><a href="{tour:private-coast}">Balade privée sur la côte</a></td><td>3–4 h</td><td>450–900 € par bateau</td></tr>
+<tr><td><a href="{tour:private-capri}">Bateau privé à Capri</a></td><td>6–8 h</td><td>900–2 200 € par bateau</td></tr>
+<tr><td>Ferry pour Capri (en saison)</td><td>environ 40–60 min par trajet</td><td>environ 25–30 € par trajet</td></tr></table>
+<p>Fourchettes indicatives pour la saison : vérifiez le prix du jour au moment de réserver.</p>
+<h2>Petit groupe, grand bateau ou bateau privé ?</h2>
+<table><tr><th></th><th>Petit groupe (10–20 pers.)</th><th>Grand bateau (40 pers. et plus)</th><th>Bateau privé</th></tr>
+<tr><td>Prix</td><td>moyen</td><td>le plus bas</td><td>le plus haut, partagé entre vous</td></tr>
+<tr><td>Baignades</td><td>oui, plusieurs</td><td>rares ou aucune</td><td>quand vous voulez</td></tr>
+<tr><td>Grottes</td><td>le bateau entre dans les petites</td><td>vues de loin</td><td>selon la mer et le skipper</td></tr>
+<tr><td>Pour qui</td><td>couples et voyageurs seuls</td><td>petit budget, mer agitée</td><td>familles et groupes de six ou plus</td></tr></table>
 <h2>Conseils</h2>
 <p>Réservez la journée à Capri en début de séjour pour garder une journée de secours si la mer est agitée. Prévoyez des espèces pour la Grotte Bleue et le funiculaire, un chapeau et une crème solaire respectueuse des océans. Si vous êtes sujet au mal de mer, asseyez-vous à l'arrière et choisissez un départ le matin, quand la mer est généralement plus calme.</p>''',
     'faq': [('Combien de temps dure la traversée de Positano à Capri ?', 'Environ 45 à 60 minutes sur un bateau d\'excursion classique, selon le bateau et la mer.'),
             ('Peut-on aller de Positano à Capri sans excursion ?', 'Oui, en ferry régulier pendant la saison. L\'excursion ajoute le tour de l\'île et les baignades que le ferry ne fait pas.'),
-            ('Y a-t-il des excursions en bateau depuis Positano en hiver ?', 'Très peu. La saison va à peu près d\'avril à octobre.')]},
+            ('Y a-t-il des excursions en bateau depuis Positano en hiver ?', 'Très peu. La saison va à peu près d\'avril à octobre.'),
+            ('Combien coûte une excursion en bateau depuis Positano ?', 'Environ 95–170 € par personne pour Capri en petit groupe, 50–95 € pour le coucher du soleil, et à partir d\'environ 450 € par bateau pour quelques heures en privé.')]},
  'from-amalfi': {
     'slug': 'excursions-bateau-depuis-amalfi', 'nav': 'Excursions en bateau depuis Amalfi',
     'teaser': 'Journées à Capri et balades privées sur la côte depuis le port d\'Amalfi.',
-    'title': 'Excursions en bateau depuis Amalfi : Capri et balades privées',
-    'desc': 'Excursions en bateau depuis Amalfi comparées : journées à Capri, balades privées vers Furore et la grotte d\'Émeraude, prix et conseils.',
+    'title': 'Excursions en bateau depuis Amalfi (2027) : Capri, balades privées et prix',
+    'desc': 'Excursions en bateau depuis Amalfi comparées : Capri (100–180 € par personne), balades privées vers Furore et la grotte d\'Émeraude, ferry ou excursion.',
     'h1': 'Excursions en bateau depuis Amalfi', 'lead': 'Amalfi est le port oriental de la côte, idéal si vous logez à Amalfi, Atrani, Ravello, Minori ou Maiori.',
     'answer': 'Depuis Amalfi, prenez l\'excursion partagée à Capri pour une journée classique complète, ou une balade privée de trois à quatre heures vers la grotte d\'Émeraude, Furore et Praiano si vous préférez une mer calme et la baignade.',
     'body': '''<h2>D'où partent les bateaux</h2>
@@ -257,6 +272,13 @@ L = {
 <p>La traversée vers Capri est plus longue que depuis Positano ou Sorrente, environ une heure et demie par trajet, mais vous voyez toute la côte en chemin. Les excursions partagées en font une longue journée très riche. <a href="{tour:capri-amalfi}">Voir l'itinéraire</a>. En bateau privé, un bateau rapide rend la distance bien plus confortable.</p>
 <h2>La côte depuis Amalfi</h2>
 <p>Le tronçon entre Amalfi et Positano concentre les plus beaux sites à voir depuis la mer : la grotte d'Émeraude, le fjord de Furore et les plages de Praiano. Une <a href="{tour:private-coast}">balade privée d'une demi-journée</a> les couvre tranquillement et peut inclure Positano vue de la mer.</p>
+<h2>Prix et durée depuis Amalfi</h2>
+<table><tr><th>Sortie</th><th>Durée</th><th>Prix habituel</th></tr>
+<tr><td><a href="{tour:capri-amalfi}">Capri en excursion partagée</a></td><td>8–9 h</td><td>100–180 € par personne</td></tr>
+<tr><td><a href="{tour:private-coast}">Balade privée : grotte d'Émeraude, Furore, Praiano</a></td><td>3–4 h</td><td>450–900 € par bateau</td></tr>
+<tr><td><a href="{tour:private-capri}">Bateau privé à Capri</a></td><td>7–8 h</td><td>1 100–2 200 € par bateau</td></tr>
+<tr><td>Ferry pour Capri (en saison)</td><td>1 h à 1 h 30 par trajet</td><td>environ 25–30 € par trajet</td></tr></table>
+<p>Fourchettes indicatives pour la saison : vérifiez le prix du jour au moment de réserver.</p>
 <h2>Conseils</h2>
 <p>Si Capri est votre priorité et que vous êtes flexible, partez plutôt de Positano pour gagner une heure sur l'île. En juillet et août, les excursions au départ d'Amalfi sont souvent moins chargées que celles de Positano.</p>''',
     'faq': [('Quelle distance entre Amalfi et Capri en bateau ?', 'Environ 35 km de mer, soit 75 à 90 minutes en bateau d\'excursion et moins en bateau rapide.'),
