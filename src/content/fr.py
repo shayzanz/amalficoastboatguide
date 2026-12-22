@@ -287,21 +287,35 @@ L = {
  'from-sorrento': {
     'slug': 'excursions-bateau-depuis-sorrente', 'nav': 'Excursions en bateau depuis Sorrente',
     'teaser': 'Le chemin le plus court vers Capri, plus les journées en bateau vers Positano et Amalfi.',
-    'title': 'Excursions en bateau depuis Sorrente : Capri, Positano et Amalfi',
-    'desc': 'Excursions en bateau depuis Sorrente comparées : journées à Capri, balades sur la côte amalfitaine jusqu\'à Positano et Amalfi, bateaux privés, prix et conseils.',
+    'title': 'Excursions en bateau depuis Sorrente (2027) : Capri, côte amalfitaine et prix',
+    'desc': 'Excursions en bateau depuis Sorrente comparées : Capri (80–150 € par personne), Positano et Amalfi par la mer, bateau privé, ferry et durée.',
     'h1': 'Excursions en bateau depuis Sorrente', 'lead': 'Sorrente offre le plus de départs et la traversée la plus courte vers Capri.',
     'answer': 'Depuis Sorrente, une excursion partagée à Capri donne le plus de temps sur l\'île pour le prix. Si vous voulez voir la côte amalfitaine elle-même, choisissez la journée en bateau vers Positano et Amalfi plutôt que la route côtière.',
     'body': '''<h2>D'où partent les bateaux</h2>
 <p>La plupart des excursions partent de Marina Piccola, sous le centre-ville, accessible par des escaliers ou l'ascenseur de la Villa Comunale. Certaines incluent la prise en charge dans les hôtels de la péninsule sorrentine.</p>
 <h2>Deux journées très différentes</h2>
 <p><b>Capri</b> est à moins d'une heure : une <a href="{tour:capri-sorrento}">excursion à Capri depuis Sorrente</a> passe donc plus de temps autour de l'île. <b>La côte amalfitaine</b> se trouve de l'autre côté de la péninsule : une <a href="{tour:coast-sorrento}">journée en bateau vers Positano et Amalfi</a> contourne la Punta Campanella et évite la lente route côtière.</p>
+<h2>Prix et durée depuis Sorrente</h2>
+<table><tr><th>Sortie</th><th>Durée</th><th>Prix habituel</th></tr>
+<tr><td><a href="{tour:capri-sorrento}">Capri en petit groupe</a></td><td>7–8 h</td><td>80–150 € par personne</td></tr>
+<tr><td><a href="{tour:coast-sorrento}">Positano et Amalfi en bateau</a></td><td>7–8 h</td><td>90–160 € par personne</td></tr>
+<tr><td><a href="{tour:private-capri}">Bateau privé à Capri</a></td><td>6–8 h</td><td>900–2 200 € par bateau</td></tr>
+<tr><td>Ferry rapide pour Capri</td><td>20–30 min par trajet</td><td>environ 25–30 € par trajet</td></tr></table>
+<p>Fourchettes indicatives pour la saison : vérifiez le prix du jour au moment de réserver.</p>
+<h2>Capri ou la côte amalfitaine ?</h2>
+<table><tr><th></th><th>Capri</th><th>Positano et Amalfi</th></tr>
+<tr><td>Navigation</td><td>courte, plus de temps sur l'île</td><td>plus longue, autour de la Punta Campanella</td></tr>
+<tr><td>À voir</td><td>Faraglioni, grottes, Marina Grande</td><td>Positano depuis la mer, Li Galli, Amalfi</td></tr>
+<tr><td>Baignades</td><td>oui, autour de l'île</td><td>oui, souvent à Ieranto ou Li Galli</td></tr>
+<tr><td>Pour qui</td><td>une seule journée en bateau</td><td>ceux qui veulent éviter la route côtière</td></tr></table>
 <h2>Laquelle d'abord ?</h2>
 <p>Avec une seule journée, la plupart choisissent Capri. Avec deux, faites les deux, Capri d'abord au cas où il faudrait une journée de secours pour la météo.</p>
 <h2>Conseils</h2>
 <p>Sorrente compte de nombreux opérateurs : comparez bien la taille des groupes et les prestations. Vérifiez que l'itinéraire passe par la réserve marine de Punta Campanella et la baie de Ieranto : ce sont parmi les plus beaux spots de baignade du secteur.</p>''',
     'faq': [('Combien de temps faut-il de Sorrente à Capri en bateau ?', 'Environ 30 à 50 minutes selon le bateau.'),
             ('Mieux vaut voir la côte amalfitaine en bateau ou en bus depuis Sorrente ?', 'En bateau si possible : pas d\'embouteillages, et la vue classique de Positano depuis la mer.'),
-            ('Les excursions depuis Sorrente incluent-elles la prise en charge à l\'hôtel ?', 'Certaines oui. Vérifiez le détail de l\'offre avant de réserver.')]},
+            ('Les excursions depuis Sorrente incluent-elles la prise en charge à l\'hôtel ?', 'Certaines oui. Vérifiez le détail de l\'offre avant de réserver.'),
+            ('Combien coûte une excursion en bateau depuis Sorrente ?', 'Environ 80–150 € par personne pour Capri en petit groupe et 90–160 € pour Positano et Amalfi. Un bateau privé coûte environ 900–2 200 € la journée.')]},
  'capri-blue-grotto': {
     'slug': 'capri-grotte-bleue-en-bateau', 'nav': 'Capri et la Grotte Bleue en bateau',
     'teaser': 'Comment fonctionne vraiment la Grotte Bleue, et comment éviter les déceptions.',

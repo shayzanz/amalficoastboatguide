@@ -238,8 +238,8 @@ L = {
  'from-positano': {
     'slug': 'excursiones-en-barco-desde-positano', 'nav': 'Excursiones en barco desde Positano',
     'teaser': 'Capri, atardeceres y barcos privados que salen de la playa de Positano.',
-    'title': 'Excursiones en barco desde Positano: Capri, atardecer y privadas',
-    'desc': 'Todas las excursiones en barco desde Positano comparadas: días en Capri, paseos al atardecer, barcos privados, precios, punto de salida y consejos.',
+    'title': 'Excursiones en barco desde Positano (2027): Capri, atardecer y precios',
+    'desc': 'Excursiones en barco desde Positano comparadas: Capri (95–170 € por persona), atardecer, barco privado, ferry, duración y punto de salida.',
     'h1': 'Excursiones en barco desde Positano', 'lead': 'Positano es la base más popular para los días en barco, con salidas directamente desde la playa.',
     'answer': 'Desde Positano, la mejor opción de día completo es una excursión a Capri en grupo reducido; si solo tienes una tarde, elige el paseo al atardecer hacia Li Galli. Grupos y familias deberían pedir precio de un gozzo privado.',
     'body': '''<h2>Desde dónde salen los barcos</h2>
@@ -249,11 +249,26 @@ L = {
 <li><b>Paseo al atardecer</b> (2–3 horas): Li Galli, un baño y un aperitivo. <a href="{tour:sunset-positano}">Detalles</a>.</li>
 <li><b>Barco privado a Capri</b>: la misma ruta, a tu ritmo. <a href="{tour:private-capri}">Detalles</a>.</li>
 <li><b>Paseo privado por la costa</b>: Praiano, Furore y la Gruta Esmeralda en media jornada. <a href="{tour:private-coast}">Detalles</a>.</li></ul>
+<h2>Precios y duración desde Positano</h2>
+<table><tr><th>Salida</th><th>Duración</th><th>Precio habitual</th></tr>
+<tr><td><a href="{tour:capri-positano}">Capri en grupo reducido</a></td><td>7–8 h</td><td>95–170 € por persona</td></tr>
+<tr><td><a href="{tour:sunset-positano}">Atardecer hacia Li Galli</a></td><td>2–3 h</td><td>50–95 € por persona</td></tr>
+<tr><td><a href="{tour:private-coast}">Paseo privado por la costa</a></td><td>3–4 h</td><td>450–900 € por barco</td></tr>
+<tr><td><a href="{tour:private-capri}">Barco privado a Capri</a></td><td>6–8 h</td><td>900–2.200 € por barco</td></tr>
+<tr><td>Ferry a Capri (en temporada)</td><td>unos 40–60 min por trayecto</td><td>unos 25–30 € por trayecto</td></tr></table>
+<p>Rangos orientativos de temporada: comprueba el precio del día al reservar.</p>
+<h2>¿Grupo reducido, barco grande o barco privado?</h2>
+<table><tr><th></th><th>Grupo reducido (10–20 pers.)</th><th>Barco grande (40 pers. o más)</th><th>Barco privado</th></tr>
+<tr><td>Precio</td><td>medio</td><td>el más bajo</td><td>el más alto, repartido entre vosotros</td></tr>
+<tr><td>Baños</td><td>sí, varios</td><td>pocos o ninguno</td><td>cuando queráis</td></tr>
+<tr><td>Grutas</td><td>entra en las pequeñas</td><td>se ven de lejos</td><td>según el mar y el patrón</td></tr>
+<tr><td>Para quién</td><td>parejas y viajeros solos</td><td>presupuesto ajustado, mar movido</td><td>familias y grupos de seis o más</td></tr></table>
 <h2>Consejos</h2>
 <p>Reserva el día en Capri al principio de tu estancia para tener un día de reserva si el mar está movido. Lleva efectivo para la Gruta Azul y el funicular, un sombrero y protector solar respetuoso con el mar. Si te mareas, siéntate en la popa y elige una salida de mañana, cuando el mar suele estar más tranquilo.</p>''',
     'faq': [('¿Cuánto dura el trayecto en barco de Positano a Capri?', 'Unos 45–60 minutos en un barco de excursión típico, según el barco y el mar.'),
             ('¿Se puede ir de Positano a Capri sin excursión?', 'Sí, en ferry regular durante la temporada. La excursión añade la vuelta a la isla y los baños que el ferry no hace.'),
-            ('¿Hay excursiones en barco desde Positano en invierno?', 'Muy pocas. La temporada va aproximadamente de abril a octubre.')]},
+            ('¿Hay excursiones en barco desde Positano en invierno?', 'Muy pocas. La temporada va aproximadamente de abril a octubre.'),
+            ('¿Cuánto cuesta una excursión en barco desde Positano?', 'Unos 95–170 € por persona para Capri en grupo reducido, 50–95 € al atardecer y desde unos 450 € por barco para unas horas en privado.')]},
  'from-amalfi': {
     'slug': 'excursiones-en-barco-desde-amalfi', 'nav': 'Excursiones en barco desde Amalfi',
     'teaser': 'Días en Capri y paseos privados por la costa desde el puerto de Amalfi.',
