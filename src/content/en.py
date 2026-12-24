@@ -294,7 +294,7 @@ L = {
     'slug': 'boat-tours-from-positano', 'nav': 'Boat tours from Positano',
     'teaser': 'Capri, sunset cruises and private boats leaving from Positano beach.',
     'title': 'Positano Boat Tours (2027): Best Small-Group & Private Trips to Capri',
-    'desc': 'Positano boat tours compared: the Capri boat tour from Positano (7–8 hours, about €95–170 per person), sunset cruises, private boats and where they leave.',
+    'desc': 'Positano boat tours compared: Capri day trips (7–8 h, €95–170 per person), half-day options, sunset cruises, private boats and where they leave.',
     'h1': 'Boat tours from Positano', 'lead': 'Positano is the most popular base for boat days, with tours leaving straight from the beach.',
     'answer': 'From Positano the best full-day option is a small-group Capri boat tour: 7 to 8 hours, about 45 to 60 minutes each way, usually €95–170 per person. With only an evening, take the sunset cruise to Li Galli (€50–95). Groups and families should price a private gozzo, roughly €900–2,200 per boat.',
     'body': '''<h2>Where boats leave from</h2>
@@ -320,6 +320,15 @@ L = {
 <tr><td>Larger shared boat</td><td>about 20–40</td><td>€95–130 per person</td><td>Cheapest way to do the full lap of Capri, more stable in a swell, more departures</td><td>Slower boarding at each stop, fixed timings, busy deck</td></tr>
 <tr><td>Private boat</td><td>your group only</td><td>€900–2,200 per boat</td><td>You choose the stops and the lunch spot, early start before the crowds</td><td>Only good value from about six people</td></tr></table>
 <p>For two people we would pick a small-group boat: the price gap with a big boat is often only €20–40 each and the day is calmer. Before booking, check three things in the listing: the maximum group size, whether the Blue Grotto stop is included or depends on the sea, and how long you get ashore on Capri. A families' view is in our <a href="{guide:private-vs-group}">private vs shared guide</a>.</p>
+<h2>Half-day Capri boat tour from Positano</h2>
+<p>Most Capri tours from Positano are full days, because the crossing alone takes 45 to 60 minutes each way. A half day is still possible in two ways.</p>
+<table><tr><th></th><th>Short shared tour</th><th>Private half day</th></tr>
+<tr><td>Length</td><td>about 4–5 hours</td><td>about 4–5 hours, your start time</td></tr>
+<tr><td>What you see</td><td>the lap of Capri from the sea: Faraglioni, grottoes, lighthouse</td><td>the same, or Capri on the way out and the Positano coast on the way back</td></tr>
+<tr><td>Time ashore</td><td>little or none</td><td>an hour or so if you ask for it</td></tr>
+<tr><td>Price</td><td>usually a bit under the full-day shared price</td><td>often close to a full private day, since most of the cost is the crossing</td></tr>
+<tr><td>Good for</td><td>a morning at sea, then the afternoon on the beach</td><td>families with small children, couples who want an early start</td></tr></table>
+<p>Fewer operators run the short shared version, so check the listing for the real time on Capri and whether the Blue Grotto stop is included. If you mostly want the island from the water, the half day is enough. If you want lunch in the Piazzetta or Anacapri, book the full <a href="{tour:capri-positano}">Capri day</a>. For a half day without the long crossing, the <a href="{tour:private-coast}">private coast cruise</a> toward Praiano and Furore stays in calmer water.</p>
 <h2>Tips</h2>
 <p>Book the Capri day for early in your stay so you have a spare day if the sea is rough. Pack cash for the Blue Grotto and the funicular, a hat and reef-safe sunscreen. If you are prone to seasickness, sit at the back of the boat and choose a morning departure, when the sea is usually calmer.</p>''',
     'faq': [('How much is a boat tour from Positano to Capri?', 'A shared small-group Capri boat tour from Positano usually costs €95–170 per person. A private gozzo for the day is roughly €900–2,200 for the whole boat. The Blue Grotto entry is paid separately on the spot.'),
@@ -327,6 +336,7 @@ L = {
             ('Can I go from Positano to Capri without a tour?', 'Yes, by public ferry in season. A tour adds the lap of the island and swim stops that the ferry does not.'),
             ('What is the best boat tour from Positano to Capri?', 'For most couples and small families, a small-group tour of about 8 to 15 people: the full lap of Capri, swim stops and two to four hours ashore for €120–170 per person. Groups of six or more often pay less each on a private boat.'),
             ('Is a small group boat tour from Positano to Capri worth it?', 'Usually yes. It costs about €20–40 more per person than a large shared boat, but stops are quicker, the boat gets closer to the grottoes and the day feels less rushed.'),
+            ('Is there a half-day boat tour from Positano to Capri?', 'Yes, but fewer of them. Short shared tours of about 4 to 5 hours do the lap of Capri from the sea with little or no time ashore. A private boat can do a half day at your own start time.'),
             ('Do Positano boat tours run in winter?', 'Very few. The season runs roughly from April to October.')]},
  'from-amalfi': {
     'slug': 'boat-tours-from-amalfi', 'nav': 'Boat tours from Amalfi',
@@ -499,8 +509,8 @@ L = {
  'best-time': {
     'slug': 'best-time-for-amalfi-coast-boat-tour', 'nav': 'When to go',
     'teaser': 'Best months, best time of day and what happens if the weather turns.',
-    'title': 'Best Time for an Amalfi Coast Boat Tour (2027): Month by Month',
-    'desc': 'When to book a boat tour on the Amalfi Coast and Capri: best months, sea temperature, crowds, time of day and weather cancellations.',
+    'title': 'Best Time for an Amalfi Coast Boat Tour (2027): Months, Sea Temp & Crowds',
+    'desc': 'June and September are the sweet spot: sea at 21–24 °C and fewer crowds than August. Month by month guide for Amalfi Coast and Capri boat tours.',
     'h1': 'Best time for an Amalfi Coast boat tour', 'lead': 'The boat season is long, but not every month gives the same day at sea.',
     'answer': 'Late May, June and September are the sweet spot: the sea is around 21–24 °C, days are long and Capri is less crowded than in July and August. The season runs from about April to October. Book a morning departure for calmer sea and shorter Blue Grotto queues.',
     'body': '''<h2>Month by month</h2>
