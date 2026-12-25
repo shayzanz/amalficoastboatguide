@@ -218,7 +218,9 @@ L = {
     'desc': 'Positano sunset cruise to the Li Galli islands: departure times by month, 2 to 3 hours, about €50–95 per person, swim stop, aperitivo, private option and tips.',
     'short': 'Two hours at golden hour, usually with a swim and an aperitivo off Positano.',
     'long': '<p>Short evening cruises leave Positano in the late afternoon, sail toward the Li Galli islands for a swim and return as the sun drops behind the coast, so you see Positano light up from the water. Most include a glass of prosecco or limoncello and snacks.</p><p>It is the best boat option if you only have an evening, and an easy first time on a boat for children or anyone unsure about seasickness.</p>',
-    'more': '''<h3>What time does the sunset cruise leave?</h3>
+    'more': '''<h3>Sunset boat tour with Faraglioni views from Positano?</h3>
+<p>Short answer: not on the standard sunset cruise. The shared two to three hour trip goes to the Li Galli islands and back, and the Faraglioni are off Capri, about 45 minutes away. For a sunset with the Faraglioni you need a longer private boat that leaves Positano in the afternoon, reaches Capri for golden hour and comes back after dark. It is priced like a private half day or more, so it suits a couple's special evening or a group that splits the cost. If you just want the evening light on the water, the normal cruise is the easy, cheaper choice.</p>
+<h3>What time does the sunset cruise leave?</h3>
 <p>Boats usually leave Positano about two hours before sunset, so the time moves through the season. As a rough guide: around 18:00 in May, 18:30 in June and July, 17:30 in early September and about 16:30 in October. Operators confirm the exact time the day before.</p>
 <h3>Price and what is included</h3>
 <p>Shared sunset cruises cost about €50–95 per person for two to three hours. That normally covers a swim stop near the Li Galli islands, a glass of prosecco or limoncello and a few snacks. A private boat at sunset is priced per boat, roughly €300–700 depending on the boat and the length, and is often the nicer choice for a couple or a proposal.</p>
@@ -236,7 +238,7 @@ L = {
 <p>They do different jobs. The sunset trip is short, calm and relaxed, perfect for a free evening or as a first time on the water. If you want to see Capri, the Faraglioni and the Blue Grotto, you need a full day: see the <a href="{tour:capri-positano}">Capri boat tour from Positano</a>. Many visitors do both on different days.</p>''',
     'faq': [('How long is the Positano sunset boat tour?', 'Usually two to three hours, including a swim stop and an aperitivo on board.'),
             ('How much is a sunset boat tour in Positano?', 'About €50–95 per person on a shared boat. A private sunset boat costs roughly €300–700 for the whole boat.'),
-            ('Does a Positano sunset cruise go to the Faraglioni?', 'Not normally. Two to three hour sunset trips stay around Li Galli and the Positano coast. Only a longer private boat reaches the Faraglioni off Capri at sunset.'),
+            ('Is there a sunset boat tour with Faraglioni views from Positano?', 'Not as a standard shared cruise. Two to three hour sunset trips stay around Li Galli and the Positano coast. To see the Faraglioni at sunset, book a longer private boat that reaches Capri in the late afternoon and returns after dark.'),
             ('Can you see the sun set into the sea from Positano?', 'Not always. In early summer the sun sets behind the hills toward Sorrento. The best part is the warm light on Positano and the islands.')],
     'highlights': ['Short and easy to fit in', 'Best light of the day', 'Good introduction for children'],
     'watch': ['Exact sunset view depends on the season', 'Shared versions can feel crowded', 'Not a sightseeing tour'],
