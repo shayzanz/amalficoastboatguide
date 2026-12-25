@@ -539,3 +539,22 @@ L['tours']['yacht-charter'] = {'slug': 'yachtcharter-mit-crew-amalfikueste',
  'highlights': ['Kabine, Toilette und Schatten an Bord', 'Lange Badestopps an den Faraglioni und Grotten', 'Ruhiger und geräumiger als ein kleines Boot'],
  'watch': ['Die teuerste Art, Capri zu sehen', 'Treibstoff und Essen teils extra', 'Größeres Boot, weniger nah an den Felsen'],
  'best_for': 'Gruppen, Feiern und alle, die an einem langen Tag Komfort wollen'}
+
+L['home']['body'] += '''
+<h2>Bootstour Amalfiküste: alle Touren auf einen Blick</h2>
+<table><thead><tr><th>Tour</th><th>Dauer</th><th>Üblicher Preis</th></tr></thead><tbody>
+<tr><td><a href="{tour:capri-positano}">Capri ab Positano</a> (Gruppe)</td><td>7–8 Std.</td><td>95–170 € pro Person</td></tr>
+<tr><td><a href="{tour:capri-sorrento}">Capri ab Sorrent</a> (Gruppe)</td><td>7–8 Std.</td><td>80–150 € pro Person</td></tr>
+<tr><td><a href="{tour:capri-amalfi}">Capri ab Amalfi</a> (Gruppe)</td><td>8–9 Std.</td><td>100–180 € pro Person</td></tr>
+<tr><td><a href="{tour:coast-sorrento}">Positano und Amalfi ab Sorrent</a> (Gruppe)</td><td>7–8 Std.</td><td>90–160 € pro Person</td></tr>
+<tr><td><a href="{tour:sunset-positano}">Sonnenuntergang ab Positano</a></td><td>2–3 Std.</td><td>50–95 € pro Person</td></tr>
+<tr><td><a href="{tour:capri-island}">Rund um Capri ab Marina Grande</a></td><td>1–2 Std.</td><td>20–45 € pro Person</td></tr>
+<tr><td><a href="{tour:private-coast}">Privatboot entlang der Küste</a></td><td>3–8 Std.</td><td>450–1.500 € pro Boot</td></tr>
+<tr><td><a href="{tour:private-capri}">Privatboot nach Capri</a></td><td>6–8 Std.</td><td>900–2.200 € pro Boot</td></tr>
+<tr><td><a href="{tour:yacht-charter}">Yacht mit Crew</a></td><td>6–8 Std.</td><td>2.000–4.500 € pro Boot</td></tr>
+</tbody></table>
+<p>Übliche Spannen aus vielen Angeboten in der Saison. Die Boote fahren etwa von April bis Oktober, Mai, Juni und September sind ruhiger als der August. Mehr dazu in unserem <a href="{guide:best-time}">Ratgeber zur besten Reisezeit</a>.</p>'''
+L['home']['faq'] += [
+    ('Wie lange dauert eine Bootstour an der Amalfiküste?', 'Eine Sonnenuntergangsfahrt dauert zwei bis drei Stunden, ein halber Tag mit Privatboot an der Küste drei bis vier, ein ganzer Tag nach Capri je nach Abfahrtsort sieben bis neun Stunden.'),
+    ('Wann ist die Saison für Bootstouren an der Amalfiküste?', 'Die meisten Touren fahren von April bis Oktober. Mai, Juni und September bieten warmes Meer, ruhigere See und weniger Boote. Im Winter fahren nur wenige Privatboote an ruhigen Tagen.'),
+]
