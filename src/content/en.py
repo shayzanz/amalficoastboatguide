@@ -586,7 +586,8 @@ L['home'].update({
 <h2>About the scores</h2>
 <p>We score tour types, not individual listings, using the criteria on our <a href="{about}">method page</a>. We do not write reviews. The customer ratings you see in the live listings come from verified bookings.</p>
 <h2>Coming from Rome?</h2>
-<p>Many people spend a few days in Rome before heading south. If you want to see Rome's main sights without walking all day, our sister site <a href="https://romegolfcartguide.com/">Rome Golf Cart Guide</a> compares golf cart tours in Rome: private or shared, prices and hotel pickup.</p>''',
+<p>Many people spend a few days in Rome before heading south. If you want to see Rome's main sights without walking all day, our sister site <a href="https://romegolfcartguide.com/">Rome Golf Cart Guide</a> compares golf cart tours in Rome: private or shared, prices and hotel pickup.</p>
+<p>Driving out of Rome in a hire car? Most of the city centre is a limited traffic zone (ZTL) with camera gates. <a href="https://gianoztl.eu/en">Giano</a> shows whether they are active right now, so you can plan when to leave.</p>''',
 })
 L['best'].update({
     'lead': 'Nine kinds of boat day, ranked. Scores are ours, the reasons are written out under each one.',
