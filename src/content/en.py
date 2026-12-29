@@ -368,8 +368,8 @@ L = {
  'from-sorrento': {
     'slug': 'boat-tours-from-sorrento', 'nav': 'Boat tours from Sorrento',
     'teaser': 'The shortest way to Capri, plus boat days to Positano and Amalfi.',
-    'title': 'Boat Tours from Sorrento: Capri, Positano & Amalfi by Sea',
-    'desc': 'Boat tours from Sorrento compared: Capri day trips, Amalfi Coast cruises to Positano and Amalfi, private boats, prices and tips.',
+    'title': 'Boat Trips from Sorrento (2027): Capri, Positano & Amalfi Tours, Prices',
+    'desc': 'Boat trips from Sorrento compared: Capri (€80–150 per person), Positano and Amalfi by sea, Capri and Positano in one day, short trips and private boats.',
     'h1': 'Boat tours from Sorrento', 'lead': 'Sorrento has the most departures and the shortest crossing to Capri.',
     'answer': 'From Sorrento, a shared Capri tour gives the most island time for the money. If you want to see the Amalfi Coast itself, take the boat day to Positano and Amalfi instead of the coast road.',
     'body': '''<h2>Where boats leave from</h2>
@@ -392,11 +392,18 @@ L = {
 <tr><td><a href="{tour:private-capri}">Private boat to Capri</a></td><td>6–8 h</td><td>€900–2,200 per boat</td></tr>
 <tr><td><a href="{tour:private-coast}">Private coast cruise</a></td><td>3–8 h</td><td>€450–1,500 per boat</td></tr></table>
 <p>Indicative ranges for the season; check the live price for your date.</p>
+<h2>Capri and Positano in one day from Sorrento?</h2>
+<p>It can be done, but it is a long and rushed day. A few operators sell a combined boat trip that rounds Punta Campanella to Positano, then crosses to Capri, with about an hour in Positano and two hours on Capri. You see a lot from the water and have little time ashore in either place. A private boat does the same loop at your pace and is the better way to try it with a group. If you have two days, split them: Capri one day, the <a href="{tour:coast-sorrento}">Positano and Amalfi boat day</a> the other.</p>
+<h2>Short boat trips from Sorrento</h2>
+<p>If a full day is too much, there are shorter ways onto the water:</p>
+<ul><li><b>A private boat for three to four hours</b> toward Punta Campanella and the Bay of Ieranto, with a swim in the marine reserve. See the <a href="{tour:private-coast}">private coast cruise</a>.</li>
+<li><b>The ferry to Capri, then a round-the-island boat</b> from Marina Grande (1–2 hours, about €20–45 per person): the Faraglioni and the grottoes without booking a whole day. <a href="{tour:capri-island}">Details</a>.</li></ul>
 <h2>Tips</h2>
 <p>Sorrento has many operators, so compare group size and inclusions carefully. Check whether the Punta Campanella marine reserve and the Bay of Ieranto are on the route: they are some of the most beautiful swim spots in the area.</p>''',
     'faq': [('How long does it take to get from Sorrento to Capri by boat?', 'About 30 to 50 minutes depending on the boat.'),
             ('Is it better to see the Amalfi Coast by boat or by bus from Sorrento?', 'By boat if you can: it avoids traffic and gives the classic views of Positano from the sea.'),
             ('Should I do Capri or the Amalfi Coast from Sorrento?', 'With one day, Capri: the crossing is short and you get the grottoes, swim stops and time on the island. Pick the Amalfi Coast boat day if you mainly want to see Positano and Amalfi without the coast road.'),
+            ('Can you visit Capri and Positano in one day from Sorrento?', 'Yes, on a combined boat trip or a private boat, but you get only about an hour in Positano and two on Capri. With two days, do them separately.'),
             ('Do Sorrento boat tours include hotel pickup?', 'Some do. Check the listing details before booking.')]},
  'capri-blue-grotto': {
     'slug': 'capri-blue-grotto-boat-tour', 'nav': 'Capri & the Blue Grotto by boat',
