@@ -152,3 +152,16 @@ h1{font-size:clamp(2rem,4.4vw,3rem);margin:.15em 0 .3em}h2{font-size:clamp(1.45r
 @media(max-width:860px){.card-side .rv{align-items:flex-start;text-align:left}.card-side .rv-pop{left:0;right:auto}}
 .card.rv-on{overflow:visible;position:relative;z-index:5}.card.rv-on .card-img{border-radius:var(--r) 0 0 var(--r)}
 @media(max-width:600px){.card.rv-on .card-img{border-radius:var(--r) var(--r) 0 0}}
+
+/* Quick picks under the answer on guide pages */
+.qpicks{border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:18px 0 26px;background:var(--card)}
+.qpicks h2{font-size:1.05rem;margin:0 0 8px}
+.qpicks ul{list-style:none;margin:0;padding:0}
+.qpicks li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.qpicks li:first-child{border-top:0}
+.qpicks .qp-info{min-width:0}.qpicks .qp-info a{font-weight:700;display:block}
+.qpicks .qp-info span{font-size:.88rem;color:var(--muted,#5b6472)}
+.qpicks .btn{white-space:nowrap;flex-shrink:0}
+@media (max-width:560px){.qpicks li{flex-direction:column;align-items:stretch}.qpicks .btn{text-align:center;justify-content:center}}
+/* Smaller cookie banner on phones, so it does not hide half the page */
+@media (max-width:640px){.consent{left:8px;right:8px;bottom:8px;padding:10px 12px}.consent p{font-size:.8rem;line-height:1.35;margin-bottom:8px}.consent .btn{padding:8px 14px;font-size:.9rem}}
