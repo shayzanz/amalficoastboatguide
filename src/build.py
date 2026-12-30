@@ -508,7 +508,7 @@ def tour_page(l, t):
 <div class="tour-head"><div>
 <h1>{esc(tt['name'])}</h1>
 <p class="lead">{esc(tt['short'])}</p></div>
-<div class="rv" data-rq="{esc(t['q'])}" data-lang="{l}" data-cmp="tour-reviews-{t['id']}"><div class="score-big" title="{u['our_score']}"><span>{score_word(l, overall(t))}<small>{X[l]['score_short']}</small></span><b>{overall(t):.1f}</b></div></div></div>
+<div class="rv" data-rq="{esc(t['q'])}" data-lang="{l}" data-cmp="{l}-tour-reviews-{t['id']}"><div class="score-big" title="{u['our_score']}"><span>{score_word(l, overall(t))}<small>{X[l]['score_short']}</small></span><b>{overall(t):.1f}</b></div></div></div>
 <div class="tour-grid">
 <div>
   <section class="photos"><h2>{u['live_options']}</h2><p>{u['live_options_p']}</p>
