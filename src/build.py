@@ -41,31 +41,31 @@ esc = lambda s: html.escape(str(s), quote=True)
 
 # Redesign (2026-12): neutral call-to-action labels, Booking-style score words.
 X = {
-    'en': {'see': 'See availability', 'check': 'Check availability', 'price_from': 'From', 'show': 'Show tours',
+    'en': {'quick_h': "The tours we'd look at first", 'see': 'See availability', 'check': 'Check availability', 'price_from': 'From', 'show': 'Show tours',
            'score_short': 'Our score', 'words': ('Excellent', 'Very good', 'Good'), 'top': 'Our top pick',
            'leaving': 'Leaving from', 'boat': 'Type of boat', 'anywhere': 'Anywhere', 'either': 'Shared or private',
            'list_h2': 'Amalfi Coast boat tours', 'route_details': 'Route and details',
            'private_lbl': 'Only your group', 'shared_lbl': 'Shared boat',
            'live_intro': 'Real listings with prices for your dates and ratings from verified bookings.'},
-    'it': {'see': 'Vedi disponibilità', 'check': 'Verifica disponibilità', 'price_from': 'Da', 'show': 'Mostra i tour',
+    'it': {'quick_h': "I tour da guardare per primi", 'see': 'Vedi disponibilità', 'check': 'Verifica disponibilità', 'price_from': 'Da', 'show': 'Mostra i tour',
            'score_short': 'Il nostro voto', 'words': ('Eccellente', 'Molto buono', 'Buono'), 'top': 'La nostra scelta',
            'leaving': 'Partenza da', 'boat': 'Tipo di barca', 'anywhere': 'Ovunque', 'either': 'Condivisa o privata',
            'list_h2': 'Gite in barca in Costiera Amalfitana', 'route_details': 'Percorso e dettagli',
            'private_lbl': 'Solo il tuo gruppo', 'shared_lbl': 'Barca condivisa',
            'live_intro': 'Annunci reali con i prezzi per le tue date e le valutazioni di prenotazioni verificate.'},
-    'es': {'see': 'Ver disponibilidad', 'check': 'Comprobar disponibilidad', 'price_from': 'Desde', 'show': 'Ver excursiones',
+    'es': {'quick_h': "Las excursiones que miraríamos primero", 'see': 'Ver disponibilidad', 'check': 'Comprobar disponibilidad', 'price_from': 'Desde', 'show': 'Ver excursiones',
            'score_short': 'Nuestra nota', 'words': ('Excelente', 'Muy bueno', 'Bueno'), 'top': 'Nuestra favorita',
            'leaving': 'Salida desde', 'boat': 'Tipo de barco', 'anywhere': 'Cualquiera', 'either': 'Compartido o privado',
            'list_h2': 'Excursiones en barco por la Costa Amalfitana', 'route_details': 'Ruta y detalles',
            'private_lbl': 'Solo tu grupo', 'shared_lbl': 'Barco compartido',
            'live_intro': 'Anuncios reales con precios para tus fechas y valoraciones de reservas verificadas.'},
-    'de': {'see': 'Verfügbarkeit ansehen', 'check': 'Verfügbarkeit prüfen', 'price_from': 'Ab', 'show': 'Touren anzeigen',
+    'de': {'quick_h': "Die Touren, die wir uns zuerst ansehen würden", 'see': 'Verfügbarkeit ansehen', 'check': 'Verfügbarkeit prüfen', 'price_from': 'Ab', 'show': 'Touren anzeigen',
            'score_short': 'Unsere Note', 'words': ('Hervorragend', 'Sehr gut', 'Gut'), 'top': 'Unser Favorit',
            'leaving': 'Abfahrt ab', 'boat': 'Art des Boots', 'anywhere': 'Überall', 'either': 'Geteilt oder privat',
            'list_h2': 'Bootstouren an der Amalfiküste', 'route_details': 'Route und Details',
            'private_lbl': 'Nur eure Gruppe', 'shared_lbl': 'Geteiltes Boot',
            'live_intro': 'Echte Angebote mit Preisen für deine Reisedaten und Bewertungen aus verifizierten Buchungen.'},
-    'fr': {'see': 'Voir les disponibilités', 'check': 'Vérifier les disponibilités', 'price_from': 'À partir de', 'show': 'Voir les excursions',
+    'fr': {'quick_h': "Les excursions à regarder en premier", 'see': 'Voir les disponibilités', 'check': 'Vérifier les disponibilités', 'price_from': 'À partir de', 'show': 'Voir les excursions',
            'score_short': 'Notre note', 'words': ('Excellent', 'Très bien', 'Bien'), 'top': 'Notre coup de cœur',
            'leaving': 'Départ de', 'boat': 'Type de bateau', 'anywhere': 'Partout', 'either': 'Partagé ou privé',
            'list_h2': 'Excursions en bateau sur la côte amalfitaine', 'route_details': 'Itinéraire et détails',
@@ -163,6 +163,7 @@ def score_bar(v):
 def widget(l, q, cmp, n=3, tour=None):
     u = C[l]['ui']
     ids = GYG_TOUR_IDS.get(tour, '') if tour else ''
+    cmp = f'{l}-{cmp}'
     W = VIATOR_WIDGETS.get(l, {})
     vi = W.get(tour) or W.get('default') if tour else W.get('default')
     vi_html = f'<template class="viator-tpl">{vi}</template>' if vi else ''
@@ -176,6 +177,7 @@ def widget(l, q, cmp, n=3, tour=None):
 
 
 def partner_links(l, q, cmp, tid=None):
+    cmp = f'{l}-{cmp}'  # language first, so partner reports split EN/IT/ES/DE/FR
     ps = [TOUR_PARTNER[tid]] if tid in TOUR_PARTNER else PARTNER_ORDER[:1]
     return [(p, gyg_link(l, q, cmp) if p == 'gyg' else viator_link(q, cmp)) for p in ps]
 
@@ -242,7 +244,7 @@ def tour_card(l, t, cmp='card'):
   <p class="card-desc">{esc(tt['short'])}</p>
   <ul class="feat">{''.join(f'<li>{x}</li>' for x in feats)}</ul>
   </div>
-  <div class="card-side"><div class="rv" data-rq="{esc(t['q'])}" data-lang="{l}" data-cmp="{cmp}-reviews-{t['id']}">{sc_html(l, v)}</div>
+  <div class="card-side"><div class="rv" data-rq="{esc(t['q'])}" data-lang="{l}" data-cmp="{l}-{cmp}-reviews-{t['id']}">{sc_html(l, v)}</div>
   {price_html(l, t)}
   {btn}<a class="det" href="{url(l, 'tour', t['id'])}">{X[l]['route_details']}</a></div>
 </article>'''
@@ -554,6 +556,20 @@ def tour_page(l, t):
     return page(l, 'tour', t['id'], tt['title'], tt['desc'], body, sch, 'article')
 
 
+def quick_picks(l, g, n=3):
+    # Short list right under the direct answer: most visitors read the answer and leave before the cards.
+    rows = []
+    for tid in g['tours'][:n]:
+        t = next(x for x in TOURS if x['id'] == tid)
+        tt = C[l]['tours'][tid]
+        v, unit = price_from(l, t['price'][0], t['price'][2])
+        href = partner_links(l, t['q'], f'guide-{g["id"]}-top-{tid}', tid)[0][1]
+        rows.append(f'''<li><div class="qp-info"><a href="{url(l, 'tour', tid)}">{esc(tt['name'])}</a>
+  <span>{dur(l, *t['hours'])} · {X[l]['price_from']} {v} {unit} · {overall(t):.1f}/10</span></div>
+  <a class="btn btn-primary btn-partner" rel="sponsored nofollow noopener" target="_blank" href="{esc(href)}">{X[l]['see']}{ICON['out']}</a></li>''')
+    return f'<div class="qpicks"><h2>{X[l]["quick_h"]}</h2><ul>{"".join(rows)}</ul></div>'
+
+
 def guide_page(l, g):
     L = C[l]; u = L['ui']; gg = L['guides'][g['id']]
     crumbs, bsch = breadcrumbs(l, [(u['nav_guides'], url(l, 'guides')), (gg['nav'], url(l, 'guide', g['id']))])
@@ -565,6 +581,7 @@ def guide_page(l, g):
 <p class="lead">{gg['lead']}</p>
 <p class="updated">{u['updated']} {hdate(l)} · {u['byline']}</p>
 <p class="answer">{gg['answer']}</p>
+{quick_picks(l, g)}
 <div class="prose">{gg['body']}</div>
 <h2>{u['tours_for_this']}</h2>
 </div>
