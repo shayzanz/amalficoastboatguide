@@ -660,7 +660,7 @@ L['home']['faq'] += [
 # New tour type added 2026-12-17 (GSC: yacht charter cost / luxury queries)
 L['tours']['yacht-charter'] = {'slug': 'private-yacht-charter-amalfi-coast',
  'name': 'Private yacht charter with crew (Capri & the coast)',
- 'title': 'Amalfi Coast Yacht Charter with Crew (2027): Cost, Boats & Day Plan',
+ 'title': 'Amalfi Coast Yacht Charter with Crew (2027): Luxury Day Cost & Plan',
  'desc': 'Private yacht charter on the Amalfi Coast and Capri: day cost from about €2,000 per boat, what is included, yacht vs gozzo, and how to plan the day.',
  'short': 'A motor yacht with skipper and crew for the day, with a cabin, toilet and room for a bigger group.',
  'long': '<p>A yacht charter is the top end of a private boat day. You get a motor yacht, usually 12 to 20 metres, with a skipper and often a second crew member, a shaded deck, a cabin and a toilet '
@@ -678,13 +678,27 @@ L['tours']['yacht-charter'] = {'slug': 'private-yacht-charter-amalfi-coast',
          'if anyone needs a proper toilet and shade, or if you want lunch served on board. The yacht also copes better with the afternoon wind on the way back.</p>\n'
          '<h3>How to plan the day</h3>\n'
          '<p>Ask to leave early, around 9, so you reach the Faraglioni and the Blue Grotto before the shared boats. Book a table for lunch in Marina Piccola, Nerano or a beach club, or ask the crew '
-         'to serve lunch on board. June and September give the best mix of warm water and availability; in July and August the best yachts go weeks ahead.</p>',
+         'to serve lunch on board. June and September give the best mix of warm water and availability; in July and August the best yachts go weeks ahead.</p>\n'
+         '<h3>Best time to charter, and how to avoid the crowds</h3>\n'
+         '<p>Late May, June and September are the sweet spot: the sea is around 21–24 °C, prices are often a little lower than in August and the yachts you want are still free. '
+         'To avoid the crowds on any date, start early, reach Capri before 10:30 and do the island first, then come back along the coast in the afternoon when the shared boats are heading to Capri. '
+         'Weekdays are quieter than Saturdays and Sundays.</p>\n'
+         '<h3>Extras people ask about: chef, guide, transfers, big groups</h3>\n'
+         '<table><tr><th>Extra</th><th>How it usually works</th></tr>\n'
+         '<tr><td>Chef or lunch on board</td><td>Possible on most yachts of 15 m and up, for an extra charge. On smaller yachts the crew serves a cold lunch or books a table ashore.</td></tr>\n'
+         '<tr><td>Guide</td><td>The skipper explains the coast as you go. A licensed guide for Capri or Positano on land is booked separately.</td></tr>\n'
+         '<tr><td>Transfers</td><td>Many charters can arrange a car or minivan from your hotel to the pier, or pick you up at the nearest jetty. Ask when you book.</td></tr>\n'
+         '<tr><td>Large groups</td><td>Above about 12 people, book a larger yacht or two boats travelling together on the same plan, which is often cheaper and still reaches the smaller coves.</td></tr></table>\n'
+         '<p>Everything above is priced per charter, so ask for one written quote that lists what is included.</p>',
  'faq': [('How much does it cost to charter a yacht on the Amalfi Coast?',
           'Roughly €2,000–3,500 a day for a 12 to 15 metre motor yacht with skipper, and from about €4,000 for larger yachts. A wooden gozzo costs €900–2,200. Check whether fuel is included.'),
          ('Can you hire a yacht with a captain for a day?',
           'Yes. Almost all day charters on the Amalfi Coast come with a skipper, and you do not need a licence. Bareboat hire is only for small boats up to 40 hp.'),
          ('How many people fit on a day charter yacht?', 'Usually 10 to 12 on a 12 to 15 metre yacht. For bigger groups, book a larger yacht or two boats travelling together.'),
-         ('When is the best time to charter a yacht on the Amalfi Coast?', 'June and September: warm sea, settled weather and better availability than July and August.')],
+         ('When is the best time to charter a yacht on the Amalfi Coast?', 'June and September: warm sea, settled weather and better availability than July and August. Start early and visit Capri first to avoid the crowds.'),
+         ('Can you charter a yacht with a chef on the Amalfi Coast?', 'Yes, on most yachts of about 15 metres and up, as an extra. Smaller yachts usually offer a cold lunch on board or book a restaurant ashore.'),
+         ('How do you book a yacht charter for a large group?', 'For more than about 12 people, ask for a larger yacht or two boats travelling together on the same route. Get one quote for both boats so the plan and timing match.'),
+         ('Are hotel transfers included in a yacht charter?', 'Sometimes. Many charters can add a car or minivan from your hotel to the pier, or pick you up at a nearby jetty. Check it in the quote.')],
  'highlights': ['Cabin, toilet and shade on board', 'Long swims at the Faraglioni and grottoes', 'Steadier and roomier than a small boat'],
  'watch': ['The most expensive way to see Capri', 'Fuel and lunch are sometimes extra', 'Bigger boat, less close to the rocks'],
  'best_for': 'groups, celebrations and anyone who wants comfort on a long day'}
