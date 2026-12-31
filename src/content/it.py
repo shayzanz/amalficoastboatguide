@@ -354,8 +354,8 @@ L = {
  'prices': {
     'slug': 'prezzi-gite-in-barca-costiera-amalfitana', 'nav': 'Prezzi delle gite in barca',
     'teaser': 'Quanto costano le gite in barca nel 2027 e cosa fa variare il prezzo.',
-    'title': 'Prezzi gite in barca Costiera Amalfitana 2027: condivise e private',
-    'desc': 'Quanto costano le gite in barca in Costiera Amalfitana e a Capri: gite condivise a persona, barche private al giorno, extra come la Grotta Azzurra.',
+    'title': 'Giro in barca Costiera Amalfitana: prezzi 2027 di gite condivise e private',
+    'desc': 'Prezzi delle gite in barca in Costiera Amalfitana e a Capri: 80–180 € a persona in gruppo, barche private da 450 € a barca, tramonto da 50 €, extra.',
     'h1': 'Quanto costa una gita in barca in Costiera Amalfitana?', 'lead': 'Fasce di prezzo tipiche rilevate sugli annunci, cosa è incluso e gli extra che spesso si dimenticano.',
     'answer': 'Le gite condivise di un giorno a Capri costano di solito 80–180 € a persona. Le barche private costano circa 450–1.500 € in costiera e 900–2.200 € per una giornata a Capri, a barca. Le brevi uscite al tramonto costano circa 50–95 € a persona.',
     'body': '''<h2>Fasce tipiche</h2>
@@ -382,7 +382,8 @@ L = {
 <p>In Italia si può noleggiare senza patente una piccola barca a motore (fino a 40 cavalli). In stagione si spende all'incirca 150–350 € al giorno, carburante di solito escluso. È il modo più economico per avere una barca tutta per sé, ma il percorso e l'ancoraggio sono a carico tuo e non si va lontano: Capri di solito è troppo distante per queste barche. Con bambini o poca esperienza è meglio una barca con skipper.</p>
 <h2>Come risparmiare</h2>
 <p>Viaggia in bassa stagione, parti da Sorrento per Capri, dividi una barca privata con amici e prenota presto opzioni rimborsabili prima che le barche migliori siano esaurite.</p>''',
-    'faq': [('Quanto costa una gita in barca privata per due persone?', 'La barca privata costa uguale in due o in otto: circa 450–1.500 € per una crociera in costiera e 900–2.200 € per una giornata a Capri. In due una gita condivisa (80–180 € a testa) costa molto meno.'),
+    'faq': [('Quanto costa un giro in barca in Costiera Amalfitana?', 'In gruppo circa 80–180 € a persona per una giornata a Capri e 50–95 € per il tramonto da Positano. Una barca privata costa circa 450–1.500 € in costiera e 900–2.200 € per Capri, a barca. Ingresso alla Grotta Azzurra e pranzo sono a parte.'),
+            ('Quanto costa una gita in barca privata per due persone?', 'La barca privata costa uguale in due o in otto: circa 450–1.500 € per una crociera in costiera e 900–2.200 € per una giornata a Capri. In due una gita condivisa (80–180 € a testa) costa molto meno.'),
             ('Quanto costa un taxi del mare in Costiera Amalfitana?', 'All\'incirca 100–300 € a barca per un breve trasferimento privato tra due paesi, di più per Capri. Dipende da distanza, barca e stagione.'),
             ('Conviene prenotare le gite in barca direttamente a Positano?', 'A volte sul momento, ma in alta stagione le barche migliori sono esaurite. Prenotare online con cancellazione gratuita ti garantisce il posto.'),
             ('Si lascia la mancia in una gita in barca in Italia?', 'Non è obbligatoria. Sulle barche private un 5–10% per uno skipper eccellente è apprezzato.'),

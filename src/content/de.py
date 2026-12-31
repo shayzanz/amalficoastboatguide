@@ -103,8 +103,8 @@ L = {
     'best_for': 'Erstbesucher mit Unterkunft in Positano'},
  'capri-amalfi': {
     'slug': 'capri-bootstour-ab-amalfi', 'name': 'Capri-Bootstour ab Amalfi (Gruppe)',
-    'title': 'Capri-Bootstour ab Amalfi: Route, Preis & Tipps',
-    'desc': 'Gruppentour per Boot von Amalfi nach Capri: die ganze Küste plus Capri an einem Tag. Routenkarte, Preisrahmen, Blaue Grotte und Zeittipps.',
+    'title': 'Capri-Bootstour ab Amalfi (2027): Fähre oder Tour, Dauer & Preis',
+    'desc': 'Von Amalfi nach Capri per Boot: Gruppentour oder Fähre, etwa 75 bis 90 Minuten pro Strecke, 100–180 € pro Person, Blaue Grotte und Tagesablauf.',
     'short': 'Ein längerer Tag, der auf dem Weg nach Capri die ganze Küste zeigt.',
     'long': '<p>Ab Amalfi fährt das Boot zuerst westwärts an der Küste entlang, vorbei an Conca dei Marini, Praiano und Positano. So siehst du die Amalfiküste vom Wasser aus, noch bevor du Capri erreichst. Rechne mit etwa anderthalb Stunden Fahrt pro Strecke. Auf Capri ähnelt das Programm den Touren ab Positano: Inselrundfahrt mit Badestopps, Blaue Grotte wenn geöffnet und freie Zeit an Land.</p><p>Die richtige Wahl, wenn du in Amalfi, Atrani, Ravello oder Minori wohnst und nach Capri willst, ohne erst nach Positano zu fahren. Wer flexibel ist, verkürzt den Tag mit einem Start in Positano.</p>',
     'highlights': ['Die gesamte Küste vom Meer aus', 'Keine Anfahrt nach Positano nötig', 'Meist Badestopps auf Hin- und Rückweg'],
@@ -557,4 +557,23 @@ L['home']['body'] += '''
 L['home']['faq'] += [
     ('Wie lange dauert eine Bootstour an der Amalfiküste?', 'Eine Sonnenuntergangsfahrt dauert zwei bis drei Stunden, ein halber Tag mit Privatboot an der Küste drei bis vier, ein ganzer Tag nach Capri je nach Abfahrtsort sieben bis neun Stunden.'),
     ('Wann ist die Saison für Bootstouren an der Amalfiküste?', 'Die meisten Touren fahren von April bis Oktober. Mai, Juni und September bieten warmes Meer, ruhigere See und weniger Boote. Im Winter fahren nur wenige Privatboote an ruhigen Tagen.'),
+]
+
+L['tours']['capri-amalfi']['more'] = '''<h3>Vom Startpunkt Amalfi zum Ausflugsziel Capri: Fähre, Tour oder Privatboot?</h3>
+<table><thead><tr><th></th><th>Fähre (in der Saison)</th><th>Gruppentour</th><th>Privates Speedboot</th></tr></thead><tbody>
+<tr><td>Fahrzeit pro Strecke</td><td>etwa 1 bis 1,5 Std.</td><td>etwa 75–90 Min., an der Küste entlang</td><td>etwa 45–60 Min.</td></tr>
+<tr><td>Rundfahrt um Capri</td><td>nein</td><td>ja, mit Badestopps</td><td>ja, in deinem Tempo</td></tr>
+<tr><td>Üblicher Preis</td><td>etwa 25–30 € pro Strecke</td><td>100–180 € pro Person</td><td>1.100–2.000 € pro Boot</td></tr>
+<tr><td>Gut</td><td>am günstigsten, fester Fahrplan</td><td>die ganze Küste vom Meer und Capri mit einem Ticket</td><td>kürzere Überfahrt, früh vor dem Andrang</td></tr>
+<tr><td>Weniger gut</td><td>nichts vom Meer aus, im Winter kaum Abfahrten</td><td>langer Tag, insgesamt etwa drei Stunden auf dem Wasser</td><td>lohnt sich nur für eine Gruppe</td></tr>
+</tbody></table>
+<p>Wer nur durch Capri und Anacapri bummeln will, nimmt die Fähre. Die Tour lohnt sich, wenn du auf dem Weg Positano und die Küste vom Wasser aus sehen willst und danach die Faraglioni und die Grotten.</p>
+<h3>So läuft der Tag</h3>
+<p>Einstieg am Hafen von Amalfi gegen 8:30 bis 9 Uhr. Das Boot fährt westwärts an Conca dei Marini, Praiano und Positano vorbei, oft mit einem Badestopp bei Li Galli, und setzt dann nach Capri über. Nach der Inselrundfahrt hast du zwei bis drei Stunden an Land ab Marina Grande. Zurück in Amalfi gegen 18 Uhr.</p>
+<h3>Was inklusive ist</h3>
+<p>Boot, Skipper und meist Wasser und Schnorchelmasken. Eintritt in die Blaue Grotte (etwa 20 €, bar), Standseilbahn und Mittagessen kosten extra. Mit einem Start in Positano gewinnst du etwa eine Stunde auf der Insel: alle Optionen im <a href="{guide:from-amalfi}">Ratgeber Bootstouren ab Amalfi</a>.</p>'''
+L['tours']['capri-amalfi']['faq'] = [
+    ('Wie lange fährt das Boot von Amalfi nach Capri?', 'Etwa 75 bis 90 Minuten mit dem Tourboot, 1 bis 1,5 Stunden mit der Fähre und 45 bis 60 Minuten mit einem privaten Speedboot.'),
+    ('Was kostet eine Bootstour von Amalfi nach Capri?', 'Etwa 100–180 € pro Person in der Gruppe. Ein privates Speedboot für den Tag kostet etwa 1.100–2.000 €.'),
+    ('Gibt es eine Fähre von Amalfi nach Capri?', 'Ja, in der Saison, meist etwa von April bis Oktober. Sie ist günstiger, fährt aber nicht um die Insel und macht keine Badestopps.'),
 ]
